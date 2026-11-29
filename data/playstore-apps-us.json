@@ -3,18 +3,6 @@
   "rankings": [
     {
       "rank": 1,
-      "app_id": "com.ss.android.ugc.tiktok.pro",
-      "app_name": "TikTok Pro - Events",
-      "developer": "TikTok Pte. Ltd.",
-      "icon_url": "https://play-lh.googleusercontent.com/PKSZ5KxriEBiLm1_LyNrOMANu7sI59pfIxwzmv2-9NXqf3IaK1kRW13rj_J8PtrW72dcDdN9BzYsjs02Tge0OA",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 2,
       "app_id": "com.facebook.katana",
       "app_name": "Facebook",
       "developer": "Meta Platforms, Inc.",
@@ -22,11 +10,11 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 3,
+      "rank": 2,
       "app_id": "com.zhiliaoapp.musically",
       "app_name": "TikTok - Videos, Shop & LIVE",
       "developer": "TikTok Pte. Ltd.",
@@ -34,11 +22,11 @@
       "installs": "",
       "rating": 3.9,
       "rating_count": 0,
-      "change": "-2",
-      "change_val": -2
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 4,
+      "rank": 3,
       "app_id": "com.wejoy.weplay.ar",
       "app_name": "WePlay(ويبلاي) - Game & Chat",
       "developer": "WEJOY Pte. Ltd.",
@@ -46,11 +34,11 @@
       "installs": "",
       "rating": 4.2,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 5,
+      "rank": 4,
       "app_id": "juo.nko.lio",
       "app_name": "Junko - Voice Chat Room",
       "developer": "St Mira Inc",
@@ -58,35 +46,11 @@
       "installs": "",
       "rating": 4.2,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 6,
-      "app_id": "cn.gem.android",
-      "app_name": "PopUp - Chat, Friend, Fun",
-      "developer": "Fantastic SG PTE. LTD.",
-      "icon_url": "https://play-lh.googleusercontent.com/xdobEMsAey1PzgkmGnNi_WqU8dznlsYm_JFHacjkNQRmq_kqeiH5QrtIbk4ylPG5WmR77dCMIdaDVqAfQq_PdQ",
-      "installs": "",
-      "rating": 4.2,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 7,
-      "app_id": "com.taka.vhgyk",
-      "app_name": "Taka - Chat, Live, Games room",
-      "developer": "Taka Group",
-      "icon_url": "https://play-lh.googleusercontent.com/D_O3amz-xVQVBcN4PCN9koMt-PV8nYft5UOzDKz6kR-FQmgvGscLHZxnomLmHyulKlQrIPO6mYE0Ek04cBIJNw",
-      "installs": "",
-      "rating": 3.9,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "app_id": "com.instagram.barcelona",
       "app_name": "Threads",
       "developer": "Instagram",
@@ -94,47 +58,23 @@
       "installs": "",
       "rating": 4.0,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+3",
+      "change_val": 3
     },
     {
-      "rank": 9,
-      "app_id": "sg.partying.lcb.android",
-      "app_name": "Party Star: Live, Chat & Games",
-      "developer": "GUMDROP ENTERTAINMENT PTE. LTD.",
-      "icon_url": "https://play-lh.googleusercontent.com/bsZVt54VVogAsUl0b9bnUSEvoBWoGphKDRPPbgOCBSPK9iH4cP1ygCpjww5HmowaqWAOEUQSeDQCuaJgvw6a",
+      "rank": 6,
+      "app_id": "com.aliiparty.pkg",
+      "app_name": "Alii-Elite Streamers, Vibes!",
+      "developer": "Alii Global Limited",
+      "icon_url": "https://play-lh.googleusercontent.com/46JbbQJANoCrB2Q5dqM0q0K8XJasrT9dv4TdPBG4M_87g69WZhsa8ltE2K0MSLlhNcMVWxF3Wk9wGHe0abD2KQ",
       "installs": "",
-      "rating": 3.6,
+      "rating": 4.1,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
     },
     {
-      "rank": 10,
-      "app_id": "com.waig.nalo",
-      "app_name": "ZaffaLive - Voice Chat Room",
-      "developer": "JIASho24",
-      "icon_url": "https://play-lh.googleusercontent.com/Zw3vGn-KZlkveGbVs-zjpmxU5h_8hzt4x4vWcXXPU1ePRa5ZqqZo5tlO3EgICNypTzoavAaLciTaKTStd-aj2A",
-      "installs": "",
-      "rating": 3.6,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 11,
-      "app_id": "com.vv51.vvsing",
-      "app_name": "HappyVV - Karaoke, Chat, Party",
-      "developer": "voh",
-      "icon_url": "https://play-lh.googleusercontent.com/PxIUn8alA9dTSOpMHZb39gSjROgP8bGhanl7v-e8yalHmCGI4jdgHo84mlJZ3zOe_exktZadqujHBIqikOSj",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 12,
+      "rank": 7,
       "app_id": "com.global.habi",
       "app_name": "Habi - Group Voice Chat",
       "developer": "AURORE PTE. LTD.",
@@ -142,23 +82,47 @@
       "installs": "",
       "rating": 4.1,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+5",
+      "change_val": 5
     },
     {
-      "rank": 13,
-      "app_id": "com.hubolabs.hubo",
-      "app_name": "purp - Make new friends",
-      "developer": "hubo Labs",
-      "icon_url": "https://play-lh.googleusercontent.com/eg2NeyzBdi8lsttI3VqJDtkKmr2b1TmH_nUrohtRfZ60iZ1DMTbUSuWweXBY8rpRJNn-9ZiYRSDxQj4LERljhQ",
+      "rank": 8,
+      "app_id": "com.vv51.vvsing",
+      "app_name": "HappyVV - Karaoke, Chat, Party",
+      "developer": "voh",
+      "icon_url": "https://play-lh.googleusercontent.com/PxIUn8alA9dTSOpMHZb39gSjROgP8bGhanl7v-e8yalHmCGI4jdgHo84mlJZ3zOe_exktZadqujHBIqikOSj",
       "installs": "",
-      "rating": 4.1,
+      "rating": 4.5,
+      "rating_count": 0,
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 9,
+      "app_id": "com.substack.app",
+      "app_name": "Substack",
+      "developer": "Substack Inc.",
+      "icon_url": "https://play-lh.googleusercontent.com/UBlh59gph7xdRxHnZ91yDDsLxBuxYS69366uiFGHRBzoZz6subQzVJDcyyHN8BlqKJ49M21NKbmkKkSBb5rcdls",
+      "installs": "",
+      "rating": 4.8,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
     },
     {
-      "rank": 14,
+      "rank": 10,
+      "app_id": "com.luckyshow.live",
+      "app_name": "DesParty",
+      "developer": "PT JOYFULL FLYING TECHNOLOGY",
+      "icon_url": "https://play-lh.googleusercontent.com/xmhpdtxgAcqC6y-ZzMa4AkPdtELuzTPJ6Om_ArihE7CmV-sH8_4brDBMFzoIQGAVgtpwgtWLIV1L-O9w6ls9",
+      "installs": "",
+      "rating": 3.9,
+      "rating_count": 0,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 11,
       "app_id": "de.tellonym.app",
       "app_name": "Tellonym: anonymous questions",
       "developer": "Callosum Software",
@@ -166,17 +130,29 @@
       "installs": "",
       "rating": 4.3,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+3",
+      "change_val": 3
     },
     {
-      "rank": 15,
+      "rank": 12,
       "app_id": "com.funup.app",
       "app_name": "FunUp-Games, Chat & Party",
       "developer": "FUCONNECT PTE. LTD.",
       "icon_url": "https://play-lh.googleusercontent.com/W1WegLSHEwhoaX5vqP79rqTIluqt8TuiCeSv-9vvSTyB9idW5mhZV-yXSWFhnfjtG9cQRPrqJxWeThSJIPlYBA",
       "installs": "",
       "rating": 3.2,
+      "rating_count": 0,
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 13,
+      "app_id": "io.stayge.youmeonapp",
+      "app_name": "LiNC(링크)",
+      "developer": "STAYGE Labs",
+      "icon_url": "https://play-lh.googleusercontent.com/vpsTPpHJ2SYU7TffkZ8RBDY1NgKyarZEAyYLoh4qUDN_xe3ujQJ1sFpXUA9o4qN0x_JyBj6QoIVi8RRXN14SqAE",
+      "installs": "",
+      "rating": 2.9,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
