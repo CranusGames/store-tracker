@@ -1,20 +1,8 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "rankings": [
     {
       "rank": 1,
-      "app_id": "6831317859",
-      "app_name": "Tidy Room!",
-      "developer": "Circle Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/7f/5e/6f7f5ec0-7bf8-cec6-f7f9-29642e63c0d9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 3836,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 2,
       "app_id": "6761760135",
       "app_name": "Meowdoku!",
       "developer": "Oakever Games",
@@ -22,8 +10,20 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 471995,
-      "change": "=",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 2,
+      "app_id": "6831317859",
+      "app_name": "Tidy Room!",
+      "developer": "Circle Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/7f/5e/6f7f5ec0-7bf8-cec6-f7f9-29642e63c0d9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 3836,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 3,
@@ -51,15 +51,15 @@
     },
     {
       "rank": 5,
-      "app_id": "431946152",
-      "app_name": "Roblox",
-      "developer": "Roblox Corporation",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/b8/b8/05b8b8cc-1410-a32b-eb2c-3e24acd99189/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "app_id": "6744975195",
+      "app_name": "Sled Surfers",
+      "developer": "Crazy Labs",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/91/32/a7913239-5fc8-29d9-c1fd-c0716fe58eca/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
       "installs": "",
-      "rating": 4.5,
-      "rating_count": 20798310,
-      "change": "+2",
-      "change_val": 2
+      "rating": 4.6,
+      "rating_count": 92059,
+      "change": "+3",
+      "change_val": 3
     },
     {
       "rank": 6,
@@ -70,11 +70,23 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 96979,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 7,
+      "app_id": "431946152",
+      "app_name": "Roblox",
+      "developer": "Roblox Corporation",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/b8/b8/05b8b8cc-1410-a32b-eb2c-3e24acd99189/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 20798310,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 8,
       "app_id": "6499209744",
       "app_name": "Magic Sort!",
       "developer": "Grand Games A.Ş.",
@@ -86,31 +98,7 @@
       "change_val": -1
     },
     {
-      "rank": 8,
-      "app_id": "6744975195",
-      "app_name": "Sled Surfers",
-      "developer": "Crazy Labs",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/91/32/a7913239-5fc8-29d9-c1fd-c0716fe58eca/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 92059,
-      "change": "+2",
-      "change_val": 2
-    },
-    {
       "rank": 9,
-      "app_id": "329218549",
-      "app_name": "Chess.com - Play and Learn",
-      "developer": "Chess.com",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/50/16/44501639-a95d-ce17-6336-1627dc9e8de7/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 919599,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 10,
       "app_id": "6483539426",
       "app_name": "Fortnite",
       "developer": "Epic Games Inc.",
@@ -118,6 +106,18 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 462355,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 10,
+      "app_id": "329218549",
+      "app_name": "Chess.com - Play and Learn",
+      "developer": "Chess.com",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/50/16/44501639-a95d-ce17-6336-1627dc9e8de7/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 919599,
       "change": "-1",
       "change_val": -1
     },
@@ -130,11 +130,23 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 2890539,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 12,
+      "app_id": "6818465459",
+      "app_name": "Tank Busters: Cannon Battle",
+      "developer": "SayGames LTD",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/d1/3f/3dd13f35-3659-a8f6-dafb-cd64142975c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 5931,
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 13,
       "app_id": "6746743297",
       "app_name": "Bus Fever Party!",
       "developer": "Lumi Games",
@@ -146,18 +158,6 @@
       "change_val": -1
     },
     {
-      "rank": 13,
-      "app_id": "6793924927",
-      "app_name": "Rotate Rings",
-      "developer": "Nebula Studio",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/2a/62/282a62f6-4a75-3e53-2c42-3ff2071ee932/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 117492,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
       "rank": 14,
       "app_id": "1423046460",
       "app_name": "Paper.io 2",
@@ -166,35 +166,23 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 3054269,
-      "change": "+2",
-      "change_val": 2
-    },
-    {
-      "rank": 15,
-      "app_id": "6818465459",
-      "app_name": "Tank Busters: Cannon Battle",
-      "developer": "SayGames LTD",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/d1/3f/3dd13f35-3659-a8f6-dafb-cd64142975c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 5931,
       "change": "=",
       "change_val": 0
     },
     {
-      "rank": 16,
-      "app_id": "6745120053",
-      "app_name": "Imposter Game - Party Edition",
-      "developer": "Sven Vucak",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/6e/13/da6e137d-1244-3a65-9245-c9d209602e6f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rank": 15,
+      "app_id": "6793924927",
+      "app_name": "Rotate Rings",
+      "developer": "Nebula Studio",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/2a/62/282a62f6-4a75-3e53-2c42-3ff2071ee932/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
-      "rating_count": 100375,
-      "change": "-3",
-      "change_val": -3
+      "rating_count": 117492,
+      "change": "-2",
+      "change_val": -2
     },
     {
-      "rank": 17,
+      "rank": 16,
       "app_id": "6468921495",
       "app_name": "Vita Mahjong",
       "developer": "Vita Studio",
@@ -202,23 +190,11 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 1845787,
-      "change": "=",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 18,
-      "app_id": "6812166638",
-      "app_name": "Sort Streak: Color Puzzle",
-      "developer": "Oakever Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/51/e4/2451e4ff-8992-420a-d67e-bd3bbb358955/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 23052,
-      "change": "+2",
-      "change_val": 2
-    },
-    {
-      "rank": 19,
+      "rank": 17,
       "app_id": "1443446174",
       "app_name": "Magic Tiles 3™: Piano Game",
       "developer": "Amanotes Pte. Ltd.",
@@ -226,18 +202,42 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 865352,
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 18,
+      "app_id": "6745120053",
+      "app_name": "Imposter Game - Party Edition",
+      "developer": "Sven Vucak",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/6e/13/da6e137d-1244-3a65-9245-c9d209602e6f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 100375,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 19,
+      "app_id": "6812166638",
+      "app_name": "Sort Streak: Color Puzzle",
+      "developer": "Oakever Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/51/e4/2451e4ff-8992-420a-d67e-bd3bbb358955/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 23052,
       "change": "-1",
       "change_val": -1
     },
     {
       "rank": 20,
-      "app_id": "6747492600",
-      "app_name": "Mahjong Blast",
-      "developer": "Nebula Studio",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/f5/4f/43f54fb8-5e00-ed6e-d1cb-0e546dca9159/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "app_id": "638689075",
+      "app_name": "Township",
+      "developer": "Playrix",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/1b/52/311b52d8-1de2-5561-cad2-4c4643ac1fb0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.9,
-      "rating_count": 688403,
+      "rating": 4.7,
+      "rating_count": 2245157,
       "change": "new",
       "change_val": 0
     }

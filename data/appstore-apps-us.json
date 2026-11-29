@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "rankings": [
     {
       "rank": 1,
@@ -46,8 +46,8 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 1109441,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 5,
@@ -58,8 +58,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 277437,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 6,
@@ -87,18 +87,6 @@
     },
     {
       "rank": 8,
-      "app_id": "314855255",
-      "app_name": "Best Buy: Tech Deals & Savings",
-      "developer": "Best Buy Co., Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/2d/eb/e22deba6-5bdc-c103-af18-10095f8ad9ca/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 1833587,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 9,
       "app_id": "1605170923",
       "app_name": "GoWish - Your Digital Wishlist",
       "developer": "Onskeskyen ApS",
@@ -110,19 +98,19 @@
       "change_val": 1
     },
     {
-      "rank": 10,
-      "app_id": "1223471316",
-      "app_name": "Shop: Track, Pay, Discover",
-      "developer": "Shopify Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/cd/ce/05cdcea9-8c32-122a-e45f-a146767ca476/AppIconProduction-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "rank": 9,
+      "app_id": "314855255",
+      "app_name": "Best Buy: Tech Deals & Savings",
+      "developer": "Best Buy Co., Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/2d/eb/e22deba6-5bdc-c103-af18-10095f8ad9ca/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.8,
-      "rating_count": 7281761,
-      "change": "+2",
-      "change_val": 2
+      "rating": 4.9,
+      "rating_count": 1833587,
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 11,
+      "rank": 10,
       "app_id": "1054033219",
       "app_name": "VIZIO Remote (Official)",
       "developer": "VIZIO",
@@ -130,20 +118,32 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 74290,
-      "change": "-2",
-      "change_val": -2
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 11,
+      "app_id": "1223471316",
+      "app_name": "Shop: Track, Pay, Discover",
+      "developer": "Shopify Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/cd/ce/05cdcea9-8c32-122a-e45f-a146767ca476/AppIconProduction-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 7281761,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 12,
-      "app_id": "457954781",
-      "app_name": "Lowe's Home Improvement",
-      "developer": "Lowe's Companies, Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/85/f3/1785f3a8-2a0f-1fa2-f857-43f1ae40ba7a/Lowes_Logo_App-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "app_id": "338137227",
+      "app_name": "Walmart: Shopping & Savings",
+      "developer": "Walmart",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/74/54/09745460-dd1f-11b7-aeab-7c9822e6e759/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
-      "rating_count": 1983185,
-      "change": "-1",
-      "change_val": -1
+      "rating_count": 19291398,
+      "change": "+2",
+      "change_val": 2
     },
     {
       "rank": 13,
@@ -154,23 +154,11 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 216880,
-      "change": "+2",
-      "change_val": 2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 14,
-      "app_id": "338137227",
-      "app_name": "Walmart: Shopping & Savings",
-      "developer": "Walmart",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/74/54/09745460-dd1f-11b7-aeab-7c9822e6e759/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 19291398,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 15,
       "app_id": "6473753684",
       "app_name": "Claude by Anthropic",
       "developer": "Anthropic PBC",
@@ -178,11 +166,11 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 319902,
-      "change": "-1",
-      "change_val": -1
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 16,
+      "rank": 15,
       "app_id": "6477489729",
       "app_name": "Google Gemini",
       "developer": "Google",
@@ -194,7 +182,7 @@
       "change_val": 1
     },
     {
-      "rank": 17,
+      "rank": 16,
       "app_id": "1641486558",
       "app_name": "Temu: Shop Like a Billionaire",
       "developer": "Temu",
@@ -202,35 +190,23 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 2271810,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 18,
-      "app_id": "284815942",
-      "app_name": "Google",
-      "developer": "Google",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/57/23/6e5723af-4edb-7971-583f-5e8f21291082/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 5426085,
       "change": "+1",
       "change_val": 1
     },
     {
-      "rank": 19,
-      "app_id": "342792281",
-      "app_name": "Old Navy: Shop for New Clothes",
-      "developer": "Gap Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/a3/ab/52a3abeb-24b0-e9e2-5996-7db66c5fab14/AppIcon-Release-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rank": 17,
+      "app_id": "457954781",
+      "app_name": "Lowe's Home Improvement",
+      "developer": "Lowe's Companies, Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/85/f3/1785f3a8-2a0f-1fa2-f857-43f1ae40ba7a/Lowes_Logo_App-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.9,
-      "rating_count": 1550056,
-      "change": "new",
-      "change_val": 0
+      "rating": 4.8,
+      "rating_count": 1983185,
+      "change": "-5",
+      "change_val": -5
     },
     {
-      "rank": 20,
+      "rank": 18,
       "app_id": "1632713844",
       "app_name": "Kalshi: Trade Sports & Events",
       "developer": "KalshiEX LLC",
@@ -238,8 +214,32 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 729543,
-      "change": "-2",
-      "change_val": -2
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 19,
+      "app_id": "284815942",
+      "app_name": "Google",
+      "developer": "Google",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/57/23/6e5723af-4edb-7971-583f-5e8f21291082/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 5426085,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 20,
+      "app_id": "342792281",
+      "app_name": "Old Navy: Shop for New Clothes",
+      "developer": "Gap Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/a3/ab/52a3abeb-24b0-e9e2-5996-7db66c5fab14/AppIcon-Release-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 1550056,
+      "change": "-1",
+      "change_val": -1
     }
   ]
 }

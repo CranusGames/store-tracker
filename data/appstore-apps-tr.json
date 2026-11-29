@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "rankings": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 445670,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 2,
@@ -22,8 +22,8 @@
       "installs": "",
       "rating": 4.4,
       "rating_count": 84717,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 3,
@@ -34,8 +34,8 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 501961,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 4,
@@ -46,8 +46,8 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 1302166,
-      "change": "+3",
-      "change_val": 3
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 5,
@@ -75,66 +75,6 @@
     },
     {
       "rank": 7,
-      "app_id": "585027354",
-      "app_name": "Google Maps",
-      "developer": "Google",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/f6/2f/17f62fbc-d010-5a9e-e5ce-a2a3e4b7ab8b/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 177548,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 8,
-      "app_id": "1644664646",
-      "app_name": "A101: Tek Uygulama",
-      "developer": "YENİ MAĞAZACILIK ANONİM ŞİRKETİ",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/c9/93/b6c993cc-aa84-ae35-852c-6b6749e68c66/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 23303,
-      "change": "+3",
-      "change_val": 3
-    },
-    {
-      "rank": 9,
-      "app_id": "373034841",
-      "app_name": "Yemeksepeti: Food & Grocery",
-      "developer": "YEMEK SEPETI ELEKTRONIK ILETISIM PERAKENDE GIDA LOJISTIK ANONIM SIRKETI",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/b4/50/00b45037-2a49-295f-6ae3-2a6eeb4c62c9/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 1918572,
-      "change": "+9",
-      "change_val": 9
-    },
-    {
-      "rank": 10,
-      "app_id": "547951480",
-      "app_name": "ZARA",
-      "developer": "Industria de Diseno Textil, S.A.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/e3/a9/87e3a9d2-5e5a-330c-28aa-ad9b8b56f596/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 172162,
-      "change": "-7",
-      "change_val": -7
-    },
-    {
-      "rank": 11,
-      "app_id": "472650686",
-      "app_name": "Yandex Go: Taxi Food Delivery",
-      "developer": "Mikromobilnost doo",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/b3/93/95b393aa-71db-7d4d-3d3d-add84f7d32b3/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 169240,
-      "change": "+3",
-      "change_val": 3
-    },
-    {
-      "rank": 12,
       "app_id": "545519333",
       "app_name": "Amazon Prime Video",
       "developer": "AMZN Mobile LLC",
@@ -142,35 +82,47 @@
       "installs": "",
       "rating": 4.3,
       "rating_count": 16003,
-      "change": "+3",
-      "change_val": 3
+      "change": "+5",
+      "change_val": 5
     },
     {
-      "rank": 13,
-      "app_id": "1463201795",
-      "app_name": "Bubilet: Konser & Tiyatro",
-      "developer": "BUBILET BILET BASIM VE DAGITIM ANONIM SIRKETI",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/4c/ce/814cce95-4693-0a4d-6d4d-7ea450114945/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rank": 8,
+      "app_id": "373034841",
+      "app_name": "Yemeksepeti: Food & Grocery",
+      "developer": "YEMEK SEPETI ELEKTRONIK ILETISIM PERAKENDE GIDA LOJISTIK ANONIM SIRKETI",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/b4/50/00b45037-2a49-295f-6ae3-2a6eeb4c62c9/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.4,
-      "rating_count": 27791,
-      "change": "=",
-      "change_val": 0
+      "rating": 4.6,
+      "rating_count": 1918572,
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 14,
-      "app_id": "1234494259",
-      "app_name": "Cepte Şok",
-      "developer": "Şok Marketler Tic. A.Ş.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/9b/99/749b9965-83f8-63b7-36cb-93bada1b6c6e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rank": 9,
+      "app_id": "585027354",
+      "app_name": "Google Maps",
+      "developer": "Google",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/f6/2f/17f62fbc-d010-5a9e-e5ce-a2a3e4b7ab8b/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.5,
-      "rating_count": 69431,
-      "change": "new",
-      "change_val": 0
+      "rating_count": 177548,
+      "change": "-2",
+      "change_val": -2
     },
     {
-      "rank": 15,
+      "rank": 10,
+      "app_id": "472650686",
+      "app_name": "Yandex Go: Taxi Food Delivery",
+      "developer": "Mikromobilnost doo",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/b3/93/95b393aa-71db-7d4d-3d3d-add84f7d32b3/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 169240,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 11,
       "app_id": "1500855883",
       "app_name": "CapCut: Video & Photo Editor",
       "developer": "Bytedance Pte. Ltd",
@@ -182,7 +134,43 @@
       "change_val": 4
     },
     {
-      "rank": 16,
+      "rank": 12,
+      "app_id": "547951480",
+      "app_name": "ZARA",
+      "developer": "Industria de Diseno Textil, S.A.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/e3/a9/87e3a9d2-5e5a-330c-28aa-ad9b8b56f596/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 172162,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 13,
+      "app_id": "1644664646",
+      "app_name": "A101: Tek Uygulama",
+      "developer": "YENİ MAĞAZACILIK ANONİM ŞİRKETİ",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/c9/93/b6c993cc-aa84-ae35-852c-6b6749e68c66/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 23303,
+      "change": "-5",
+      "change_val": -5
+    },
+    {
+      "rank": 14,
+      "app_id": "1463201795",
+      "app_name": "Bubilet: Konser & Tiyatro",
+      "developer": "BUBILET BILET BASIM VE DAGITIM ANONIM SIRKETI",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/4c/ce/814cce95-4693-0a4d-6d4d-7ea450114945/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 27791,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 15,
       "app_id": "6670430706",
       "app_name": "DramaWave - Dramas & Reels",
       "developer": "SKYWORK AI PTE LTD",
@@ -190,11 +178,11 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 33383,
-      "change": "-7",
-      "change_val": -7
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 17,
+      "rank": 16,
       "app_id": "1454358771",
       "app_name": "MARTI: Mobility Super-App",
       "developer": "MARTİ TEKNOLOJİ LİMİTED ŞİRKETİ",
@@ -202,35 +190,11 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 407251,
-      "change": "+3",
-      "change_val": 3
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 18,
-      "app_id": "6762183647",
-      "app_name": "Masterpass",
-      "developer": "Mastercard International Incorporated",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/c9/09/efc9096b-b2a4-6eac-67d5-b2dcf3195a6c/AppIconMasterpass-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 3.4,
-      "rating_count": 39,
-      "change": "-8",
-      "change_val": -8
-    },
-    {
-      "rank": 19,
-      "app_id": "6448709670",
-      "app_name": "İşler Cepte - Harcadıkça Kazan",
-      "developer": "ISLER EGITIM VE BILISIM TEKNOLOJILERI TICARET LIMITED SIRKETI",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/83/f6/8f83f611-6c79-88f2-3821-8a0d39ab764d/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 3439,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 20,
+      "rank": 17,
       "app_id": "524362642",
       "app_name": "Trendyol: Online Shopping",
       "developer": "trendyol.com",
@@ -238,6 +202,42 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 4747507,
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 18,
+      "app_id": "297606951",
+      "app_name": "Amazon - Shopping made easy",
+      "developer": "AMZN Mobile LLC",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/2c/05/872c0572-ddd5-ee40-23af-41860e79bf16/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 47289,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 19,
+      "app_id": "6762183647",
+      "app_name": "Masterpass",
+      "developer": "Mastercard International Incorporated",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/c9/09/efc9096b-b2a4-6eac-67d5-b2dcf3195a6c/AppIconMasterpass-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 3.4,
+      "rating_count": 39,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 20,
+      "app_id": "284815942",
+      "app_name": "Google - More ways to search",
+      "developer": "Google",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/57/23/6e5723af-4edb-7971-583f-5e8f21291082/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 382119,
       "change": "new",
       "change_val": 0
     }
