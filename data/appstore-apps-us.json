@@ -63,18 +63,6 @@
     },
     {
       "rank": 6,
-      "app_id": "6448311069",
-      "app_name": "ChatGPT",
-      "developer": "OpenAI OpCo, LLC",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/d8/a7/04d8a7fa-77ca-bf40-12e4-5f32c94b8824/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 12656148,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 7,
       "app_id": "632064380",
       "app_name": "Vinted: Pre-loved marketplace",
       "developer": "Vinted Limited",
@@ -82,35 +70,23 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 895178,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 8,
-      "app_id": "1605170923",
-      "app_name": "GoWish - Your Digital Wishlist",
-      "developer": "Onskeskyen ApS",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/a8/92/2ea892da-03d1-f2cc-0968-049e3debb3a2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 269722,
       "change": "+1",
       "change_val": 1
     },
     {
-      "rank": 9,
-      "app_id": "314855255",
-      "app_name": "Best Buy: Tech Deals & Savings",
-      "developer": "Best Buy Co., Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/2d/eb/e22deba6-5bdc-c103-af18-10095f8ad9ca/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rank": 7,
+      "app_id": "6448311069",
+      "app_name": "ChatGPT",
+      "developer": "OpenAI OpCo, LLC",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/d8/a7/04d8a7fa-77ca-bf40-12e4-5f32c94b8824/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.9,
-      "rating_count": 1833587,
+      "rating": 4.8,
+      "rating_count": 12656148,
       "change": "-1",
       "change_val": -1
     },
     {
-      "rank": 10,
+      "rank": 8,
       "app_id": "1054033219",
       "app_name": "VIZIO Remote (Official)",
       "developer": "VIZIO",
@@ -118,11 +94,23 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 74290,
-      "change": "+1",
-      "change_val": 1
+      "change": "+2",
+      "change_val": 2
     },
     {
-      "rank": 11,
+      "rank": 9,
+      "app_id": "1605170923",
+      "app_name": "GoWish - Your Digital Wishlist",
+      "developer": "Onskeskyen ApS",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/a8/92/2ea892da-03d1-f2cc-0968-049e3debb3a2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 269722,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 10,
       "app_id": "1223471316",
       "app_name": "Shop: Track, Pay, Discover",
       "developer": "Shopify Inc.",
@@ -130,23 +118,23 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 7281761,
-      "change": "-1",
-      "change_val": -1
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 11,
+      "app_id": "314855255",
+      "app_name": "Best Buy: Tech Deals & Savings",
+      "developer": "Best Buy Co., Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/2d/eb/e22deba6-5bdc-c103-af18-10095f8ad9ca/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 1833587,
+      "change": "-2",
+      "change_val": -2
     },
     {
       "rank": 12,
-      "app_id": "338137227",
-      "app_name": "Walmart: Shopping & Savings",
-      "developer": "Walmart",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/74/54/09745460-dd1f-11b7-aeab-7c9822e6e759/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 19291398,
-      "change": "+2",
-      "change_val": 2
-    },
-    {
-      "rank": 13,
       "app_id": "6754134922",
       "app_name": "PineDrama - Short Dramas",
       "developer": "TikTok Ltd.",
@@ -154,8 +142,20 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 216880,
-      "change": "=",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 13,
+      "app_id": "342792281",
+      "app_name": "Old Navy: Shop for New Clothes",
+      "developer": "Gap Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/a3/ab/52a3abeb-24b0-e9e2-5996-7db66c5fab14/AppIcon-Release-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 1550056,
+      "change": "+7",
+      "change_val": 7
     },
     {
       "rank": 14,
@@ -166,8 +166,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 319902,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 15,
@@ -178,35 +178,11 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 2468305,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 16,
-      "app_id": "1641486558",
-      "app_name": "Temu: Shop Like a Billionaire",
-      "developer": "Temu",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/a8/08/9ea808c5-791b-cb86-ec7a-7b9d7173fcdb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 2271810,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 17,
-      "app_id": "457954781",
-      "app_name": "Lowe's Home Improvement",
-      "developer": "Lowe's Companies, Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/85/f3/1785f3a8-2a0f-1fa2-f857-43f1ae40ba7a/Lowes_Logo_App-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 1983185,
-      "change": "-5",
-      "change_val": -5
-    },
-    {
-      "rank": 18,
       "app_id": "1632713844",
       "app_name": "Kalshi: Trade Sports & Events",
       "developer": "KalshiEX LLC",
@@ -218,6 +194,30 @@
       "change_val": 2
     },
     {
+      "rank": 17,
+      "app_id": "1641486558",
+      "app_name": "Temu: Shop Like a Billionaire",
+      "developer": "Temu",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/a8/08/9ea808c5-791b-cb86-ec7a-7b9d7173fcdb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 2271810,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 18,
+      "app_id": "338137227",
+      "app_name": "Walmart: Shopping & Savings",
+      "developer": "Walmart",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/74/54/09745460-dd1f-11b7-aeab-7c9822e6e759/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 19291398,
+      "change": "-6",
+      "change_val": -6
+    },
+    {
       "rank": 19,
       "app_id": "284815942",
       "app_name": "Google",
@@ -226,20 +226,20 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 5426085,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 20,
-      "app_id": "342792281",
-      "app_name": "Old Navy: Shop for New Clothes",
-      "developer": "Gap Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/a3/ab/52a3abeb-24b0-e9e2-5996-7db66c5fab14/AppIcon-Release-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "app_id": "1500855883",
+      "app_name": "CapCut: Video & Photo Editor",
+      "developer": "Bytedance Pte. Ltd",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/0e/37/1d0e3776-abfe-79ef-62fe-f0f97f41e387/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.9,
-      "rating_count": 1550056,
-      "change": "-1",
-      "change_val": -1
+      "rating": 4.6,
+      "rating_count": 1128373,
+      "change": "new",
+      "change_val": 0
     }
   ]
 }
