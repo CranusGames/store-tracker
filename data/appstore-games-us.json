@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "rankings": [
     {
       "rank": 1,
@@ -9,7 +9,7 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/7f/5e/6f7f5ec0-7bf8-cec6-f7f9-29642e63c0d9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
-      "rating_count": 4868,
+      "rating_count": 5191,
       "change": "=",
       "change_val": 0
     },
@@ -21,7 +21,7 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/b6/78/71b678ad-cb1a-cdd1-992f-c687f027ff92/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
-      "rating_count": 475421,
+      "rating_count": 476230,
       "change": "=",
       "change_val": 0
     },
@@ -33,67 +33,67 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/d3/a7/3dd3a7be-d5ac-3e95-416f-171c1c8cc3ce/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.7,
-      "rating_count": 398975,
+      "rating_count": 399434,
       "change": "=",
       "change_val": 0
     },
     {
       "rank": 4,
-      "app_id": "6756058501",
-      "app_name": "Jelly Busters: Puzzle Game",
-      "developer": "Moon Active",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/ea/cd/76eacdf9-8974-c81a-5e71-379541f5c3fd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 16669,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 5,
-      "app_id": "6759763476",
-      "app_name": "Bus Traffic Fever!",
-      "developer": "GOODROID,Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/66/13/a96613da-a816-17ef-b4d4-538a75165ae5/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 97494,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 6,
       "app_id": "6744975195",
       "app_name": "Sled Surfers",
       "developer": "Crazy Labs",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/91/32/a7913239-5fc8-29d9-c1fd-c0716fe58eca/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
       "installs": "",
       "rating": 4.6,
-      "rating_count": 92677,
+      "rating_count": 92851,
       "change": "+2",
       "change_val": 2
     },
     {
-      "rank": 7,
-      "app_id": "6499209744",
-      "app_name": "Magic Sort!",
-      "developer": "Grand Games A.Ş.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/bb/99/71bb9954-ada9-c5e5-be3f-5f841bf0d74e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 764867,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "app_id": "431946152",
       "app_name": "Roblox",
       "developer": "Roblox Corporation",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/b8/b8/05b8b8cc-1410-a32b-eb2c-3e24acd99189/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.5,
-      "rating_count": 20815940,
+      "rating_count": 20819506,
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 6,
+      "app_id": "6756058501",
+      "app_name": "Jelly Busters: Puzzle Game",
+      "developer": "Moon Active",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/ea/cd/76eacdf9-8974-c81a-5e71-379541f5c3fd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 17077,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 7,
+      "app_id": "6759763476",
+      "app_name": "Bus Traffic Fever!",
+      "developer": "GOODROID,Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/66/13/a96613da-a816-17ef-b4d4-538a75165ae5/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 97654,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 8,
+      "app_id": "6499209744",
+      "app_name": "Magic Sort!",
+      "developer": "Grand Games A.Ş.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/bb/99/71bb9954-ada9-c5e5-be3f-5f841bf0d74e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 765291,
       "change": "-1",
       "change_val": -1
     },
@@ -105,45 +105,45 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/68/0a/f3680a12-042c-a886-4724-b4714629eaaf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.6,
-      "rating_count": 465012,
+      "rating_count": 465664,
       "change": "=",
       "change_val": 0
     },
     {
       "rank": 10,
-      "app_id": "6746743297",
-      "app_name": "Bus Fever Party!",
-      "developer": "Lumi Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/36/d8/2936d8ce-bbf4-94d5-8ad5-5d920507cf76/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 33904,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 11,
-      "app_id": "329218549",
-      "app_name": "Chess.com - Play and Learn",
-      "developer": "Chess.com",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/50/16/44501639-a95d-ce17-6336-1627dc9e8de7/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 922219,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 12,
       "app_id": "1617391485",
       "app_name": "Block Blast！",
       "developer": "Hungry Studio",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/5d/b9/b05db9d7-4bb2-75f1-acb5-6f61dbe2f87f/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.9,
-      "rating_count": 2894387,
-      "change": "=",
-      "change_val": 0
+      "rating_count": 2895380,
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 11,
+      "app_id": "6746743297",
+      "app_name": "Bus Fever Party!",
+      "developer": "Lumi Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/36/d8/2936d8ce-bbf4-94d5-8ad5-5d920507cf76/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 34019,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 12,
+      "app_id": "329218549",
+      "app_name": "Chess.com - Play and Learn",
+      "developer": "Chess.com",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/50/16/44501639-a95d-ce17-6336-1627dc9e8de7/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 922839,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 13,
@@ -153,9 +153,9 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/e7/bc/53e7bcd4-40b7-67da-be7d-41a51bfd29fa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.6,
-      "rating_count": 3060871,
-      "change": "+1",
-      "change_val": 1
+      "rating_count": 3062512,
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 14,
@@ -165,45 +165,45 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/d1/3f/3dd13f35-3659-a8f6-dafb-cd64142975c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.5,
-      "rating_count": 8098,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 15,
-      "app_id": "6793924927",
-      "app_name": "Rotate Rings",
-      "developer": "Nebula Studio",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/2a/62/282a62f6-4a75-3e53-2c42-3ff2071ee932/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 119102,
+      "rating_count": 8609,
       "change": "=",
       "change_val": 0
     },
     {
-      "rank": 16,
+      "rank": 15,
       "app_id": "6468921495",
       "app_name": "Vita Mahjong",
       "developer": "Vita Studio",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/a3/c5/1ca3c541-dd79-04a6-6407-db9d153f3dcb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.9,
-      "rating_count": 1847328,
-      "change": "=",
-      "change_val": 0
+      "rating_count": 1847735,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 16,
+      "app_id": "6793924927",
+      "app_name": "Rotate Rings",
+      "developer": "Nebula Studio",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/2a/62/282a62f6-4a75-3e53-2c42-3ff2071ee932/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 119581,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 17,
-      "app_id": "6747492600",
-      "app_name": "Mahjong Blast",
-      "developer": "Nebula Studio",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/f5/4f/43f54fb8-5e00-ed6e-d1cb-0e546dca9159/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "app_id": "6812166638",
+      "app_name": "Sort Streak: Color Puzzle",
+      "developer": "Oakever Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/51/e4/2451e4ff-8992-420a-d67e-bd3bbb358955/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.9,
-      "rating_count": 690198,
-      "change": "+1",
-      "change_val": 1
+      "rating": 4.7,
+      "rating_count": 25666,
+      "change": "new",
+      "change_val": 0
     },
     {
       "rank": 18,
@@ -213,33 +213,33 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/1b/52/311b52d8-1de2-5561-cad2-4c4643ac1fb0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.7,
-      "rating_count": 2246114,
-      "change": "+2",
-      "change_val": 2
+      "rating_count": 2246410,
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 19,
+      "app_id": "6747492600",
+      "app_name": "Mahjong Blast",
+      "developer": "Nebula Studio",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/f5/4f/43f54fb8-5e00-ed6e-d1cb-0e546dca9159/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 690764,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 20,
       "app_id": "1443446174",
       "app_name": "Magic Tiles 3™: Piano Game",
       "developer": "Amanotes Pte. Ltd.",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/f6/7f/2cf67f47-6b51-2db0-ec78-af0f4150c60e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.6,
-      "rating_count": 866435,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 20,
-      "app_id": "6745120053",
-      "app_name": "Imposter Game - Party Edition",
-      "developer": "Sven Vucak",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/6e/13/da6e137d-1244-3a65-9245-c9d209602e6f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 100922,
-      "change": "-3",
-      "change_val": -3
+      "rating_count": 866686,
+      "change": "-1",
+      "change_val": -1
     }
   ]
 }
