@@ -27,18 +27,6 @@
     },
     {
       "rank": 3,
-      "app_id": "6761760135",
-      "app_name": "Meowdoku!",
-      "developer": "Oakever Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/b6/78/71b678ad-cb1a-cdd1-992f-c687f027ff92/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 488317,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 4,
       "app_id": "329218549",
       "app_name": "Chess.com - Play and Learn",
       "developer": "Chess.com",
@@ -46,23 +34,47 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 937302,
-      "change": "+2",
-      "change_val": 2
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 4,
+      "app_id": "6829605223",
+      "app_name": "Tidy House: Clean Room Sort",
+      "developer": "Shycheese",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/ab/87/d3ab8749-a719-4209-8a1e-24ad4f38ed7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 316,
+      "change": "+13",
+      "change_val": 13
     },
     {
       "rank": 5,
-      "app_id": "6744975195",
-      "app_name": "Sled Surfers",
-      "developer": "Crazy Labs",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/91/32/a7913239-5fc8-29d9-c1fd-c0716fe58eca/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "app_id": "6483539426",
+      "app_name": "Fortnite",
+      "developer": "Epic Games Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/68/0a/f3680a12-042c-a886-4724-b4714629eaaf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.6,
-      "rating_count": 96013,
-      "change": "+3",
-      "change_val": 3
+      "rating_count": 474523,
+      "change": "+5",
+      "change_val": 5
     },
     {
       "rank": 6,
+      "app_id": "6761760135",
+      "app_name": "Meowdoku!",
+      "developer": "Oakever Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/b6/78/71b678ad-cb1a-cdd1-992f-c687f027ff92/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 488317,
+      "change": "-3",
+      "change_val": -3
+    },
+    {
+      "rank": 7,
       "app_id": "6499209744",
       "app_name": "Magic Sort!",
       "developer": "Grand Games A.Ş.",
@@ -74,7 +86,19 @@
       "change_val": -1
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "app_id": "6744975195",
+      "app_name": "Sled Surfers",
+      "developer": "Crazy Labs",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/91/32/a7913239-5fc8-29d9-c1fd-c0716fe58eca/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 96013,
+      "change": "-3",
+      "change_val": -3
+    },
+    {
+      "rank": 9,
       "app_id": "6740699102",
       "app_name": "Hole It 3D",
       "developer": "SUPERSONIC STUDIOS LTD",
@@ -82,11 +106,11 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 34398,
-      "change": "-3",
-      "change_val": -3
+      "change": "-2",
+      "change_val": -2
     },
     {
-      "rank": 8,
+      "rank": 10,
       "app_id": "6759763476",
       "app_name": "Bus Traffic Fever!",
       "developer": "GOODROID,Inc.",
@@ -94,11 +118,11 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 100235,
-      "change": "-1",
-      "change_val": -1
+      "change": "-2",
+      "change_val": -2
     },
     {
-      "rank": 9,
+      "rank": 11,
       "app_id": "431946152",
       "app_name": "Roblox",
       "developer": "Roblox Corporation",
@@ -106,32 +130,8 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 20867413,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 10,
-      "app_id": "6483539426",
-      "app_name": "Fortnite",
-      "developer": "Epic Games Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/68/0a/f3680a12-042c-a886-4724-b4714629eaaf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 474523,
-      "change": "+4",
-      "change_val": 4
-    },
-    {
-      "rank": 11,
-      "app_id": "6468921495",
-      "app_name": "Vita Mahjong",
-      "developer": "Vita Studio",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/8f/cf/968fcf7b-bbb5-a19e-0e9c-43ab76cef45d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 1856553,
-      "change": "-1",
-      "change_val": -1
+      "change": "-2",
+      "change_val": -2
     },
     {
       "rank": 12,
@@ -142,11 +142,23 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 36874,
-      "change": "+3",
-      "change_val": 3
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 13,
+      "app_id": "6468921495",
+      "app_name": "Vita Mahjong",
+      "developer": "Vita Studio",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/0d/9d/a80d9d4d-5381-1a9f-8385-7d3e34791114/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 1856553,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 14,
       "app_id": "6776621908",
       "app_name": "Petit Planet",
       "developer": "COGNOSPHERE PTE. LTD.",
@@ -154,11 +166,11 @@
       "installs": "",
       "rating": 4.3,
       "rating_count": 247,
-      "change": "+3",
-      "change_val": 3
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 14,
+      "rank": 15,
       "app_id": "6746743297",
       "app_name": "Bus Fever Party!",
       "developer": "Lumi Games",
@@ -166,20 +178,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 36024,
-      "change": "-3",
-      "change_val": -3
-    },
-    {
-      "rank": 15,
-      "app_id": "6738703497",
-      "app_name": "BALL x PIT",
-      "developer": "Devolver",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/af/4c/7eaf4c8e-bf9f-00c2-2dac-e827623ca8a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 4590,
-      "change": "-3",
-      "change_val": -3
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 16,
@@ -190,20 +190,20 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 2907286,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 17,
-      "app_id": "6829605223",
-      "app_name": "Tidy House: Clean Room Sort",
-      "developer": "Shycheese",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/ab/87/d3ab8749-a719-4209-8a1e-24ad4f38ed7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "6738703497",
+      "app_name": "BALL x PIT",
+      "developer": "Devolver",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/af/4c/7eaf4c8e-bf9f-00c2-2dac-e827623ca8a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.8,
-      "rating_count": 316,
-      "change": "-4",
-      "change_val": -4
+      "rating": 4.9,
+      "rating_count": 4590,
+      "change": "-2",
+      "change_val": -2
     },
     {
       "rank": 18,
@@ -219,27 +219,27 @@
     },
     {
       "rank": 19,
-      "app_id": "6760530627",
-      "app_name": "Mahjong Clash: Win Real Cash",
-      "developer": "Aviagames Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/84/a6/d184a665-0b44-3d06-25be-e5ea7520280e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_id": "6783815362",
+      "app_name": "Word Tiles - Relaxing Puzzle",
+      "developer": "Agave Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/30/bb/2e30bbc3-c7bd-ff6f-5fd2-9a7b12f18b4c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.9,
-      "rating_count": 37169,
+      "rating_count": 108232,
       "change": "new",
       "change_val": 0
     },
     {
       "rank": 20,
-      "app_id": "6747492600",
-      "app_name": "Mahjong Blast",
-      "developer": "Nebula Studio",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/3c/40/1e3c40a1-408c-077d-bc1f-4d6bec310c67/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "app_id": "6768253096",
+      "app_name": "Pullz: TCG Pack Opening",
+      "developer": "Delta Two Inc",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/40/a5/9640a5ef-b924-9f5f-f0ee-f9660f450a95/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.9,
-      "rating_count": 700883,
-      "change": "-1",
-      "change_val": -1
+      "rating": 4.5,
+      "rating_count": 3343,
+      "change": "new",
+      "change_val": 0
     }
   ]
 }
