@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "rankings": [
     {
       "rank": 1,
@@ -27,18 +27,6 @@
     },
     {
       "rank": 3,
-      "app_id": "6463031298",
-      "app_name": "Trendyol Go: Food & Groceries",
-      "developer": "TYG TURKEY ELEKTRONIK TICARET HIZMETLERI VE YATIRIMLARI ANONIM SIRKETI",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/5c/81/135c8198-9b2c-d74d-36d8-215774c12c62/AppIconV2-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 445701,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 4,
       "app_id": "6446901002",
       "app_name": "Threads",
       "developer": "Instagram, Inc.",
@@ -46,6 +34,18 @@
       "installs": "",
       "rating": 4.4,
       "rating_count": 87122,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 4,
+      "app_id": "6463031298",
+      "app_name": "Trendyol Go: Food & Groceries",
+      "developer": "TYG TURKEY ELEKTRONIK TICARET HIZMETLERI VE YATIRIMLARI ANONIM SIRKETI",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/5c/81/135c8198-9b2c-d74d-36d8-215774c12c62/AppIconV2-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 445701,
       "change": "-1",
       "change_val": -1
     },
@@ -58,8 +58,8 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 1327419,
-      "change": "+2",
-      "change_val": 2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 6,
@@ -82,35 +82,11 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 13846,
-      "change": "-2",
-      "change_val": -2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 8,
-      "app_id": "1364478029",
-      "app_name": "Kahve Dünyası – Çekirdek Kazan",
-      "developer": "Altınkılıçlar Kahve Kakao Ürünleri Ticaret Ve Sanayi A.Ş.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/91/ea/4791eaff-a82a-da85-f697-7a6880d4b3e8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 5991,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 9,
-      "app_id": "6821907819",
-      "app_name": "Shell Türkiye",
-      "developer": "SHELL & TURCAS PETROL ANONIM SIRKETI",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/3d/e9/933de915-da8e-d413-c741-03f12cf170c2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 3.8,
-      "rating_count": 80,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 10,
       "app_id": "373034841",
       "app_name": "Yemeksepeti: Food & Grocery",
       "developer": "YEMEK SEPETI ELEKTRONIK ILETISIM PERAKENDE GIDA LOJISTIK ANONIM SIRKETI",
@@ -118,8 +94,32 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 1918596,
-      "change": "+1",
-      "change_val": 1
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 9,
+      "app_id": "1364478029",
+      "app_name": "Kahve Dünyası – Çekirdek Kazan",
+      "developer": "Altınkılıçlar Kahve Kakao Ürünleri Ticaret Ve Sanayi A.Ş.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/91/ea/4791eaff-a82a-da85-f697-7a6880d4b3e8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 5991,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 10,
+      "app_id": "6821907819",
+      "app_name": "Shell Türkiye",
+      "developer": "SHELL & TURCAS PETROL ANONIM SIRKETI",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/3d/e9/933de915-da8e-d413-c741-03f12cf170c2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 3.8,
+      "rating_count": 80,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 11,
@@ -130,35 +130,11 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 173434,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 12,
-      "app_id": "585027354",
-      "app_name": "Google Maps",
-      "developer": "Google",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/8f/d1/218fd144-77c9-b26d-fe24-5bc172909c65/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 177912,
-      "change": "-2",
-      "change_val": -2
-    },
-    {
-      "rank": 13,
-      "app_id": "1500855883",
-      "app_name": "CapCut: Video & Photo Editor",
-      "developer": "Bytedance Pte. Ltd",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/b0/77/00b07769-a2d1-9d29-488c-4f6523e6528d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 94429,
-      "change": "+5",
-      "change_val": 5
-    },
-    {
-      "rank": 14,
       "app_id": "324684580",
       "app_name": "Spotify: Music and Podcasts",
       "developer": "Spotify",
@@ -166,47 +142,47 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 3329791,
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 13,
+      "app_id": "585027354",
+      "app_name": "Google Maps",
+      "developer": "Google",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/8f/d1/218fd144-77c9-b26d-fe24-5bc172909c65/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 177912,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 14,
+      "app_id": "1500855883",
+      "app_name": "CapCut: Video & Photo Editor",
+      "developer": "Bytedance Pte. Ltd",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/b0/77/00b07769-a2d1-9d29-488c-4f6523e6528d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 94429,
       "change": "-1",
       "change_val": -1
     },
     {
       "rank": 15,
-      "app_id": "6755875248",
-      "app_name": "Deco My Tree: Christmas Notes",
-      "developer": "Nexa Labs, LLC",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/08/72/4c087224-006d-2fa4-f353-5946802ef055/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "app_id": "6837371460",
+      "app_name": "Ome TV: FrameLab",
+      "developer": "Gabriela Siqueira",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/23/14/e02314f1-9594-04c9-c050-b18934b10c24/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.3,
-      "rating_count": 579,
+      "rating": 2.8,
+      "rating_count": 12,
       "change": "new",
       "change_val": 0
     },
     {
       "rank": 16,
-      "app_id": "6762183647",
-      "app_name": "Masterpass",
-      "developer": "Mastercard International Incorporated",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/c9/09/efc9096b-b2a4-6eac-67d5-b2dcf3195a6c/AppIconMasterpass-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 3.2,
-      "rating_count": 51,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 17,
-      "app_id": "1454358771",
-      "app_name": "MARTI: Mobility Super-App",
-      "developer": "MARTİ TEKNOLOJİ LİMİTED ŞİRKETİ",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/c4/e5/c7c4e538-b20e-8f7b-823c-8af3ed45002d/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 414296,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 18,
       "app_id": "6445905219",
       "app_name": "DramaBox - Stream Drama Shorts",
       "developer": "STORYMATRIX PTE. LTD.",
@@ -214,32 +190,56 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 14808,
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 17,
+      "app_id": "6794577462",
+      "app_name": "Mealbird: Macro Meal Planner",
+      "developer": "Lusson LLC",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/a9/10/b6a91086-cc75-9b37-9838-a8f857e52cfd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 883,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 18,
+      "app_id": "284815942",
+      "app_name": "Google - More ways to search",
+      "developer": "Google",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/cd/32/94cd32d1-0249-b241-d493-617b6f03853c/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 385441,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 19,
+      "app_id": "6762183647",
+      "app_name": "Masterpass",
+      "developer": "Mastercard International Incorporated",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/c9/09/efc9096b-b2a4-6eac-67d5-b2dcf3195a6c/AppIconMasterpass-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 3.2,
+      "rating_count": 51,
       "change": "-3",
       "change_val": -3
     },
     {
-      "rank": 19,
-      "app_id": "6745820631",
-      "app_name": "Shots: Photo & Video Generator",
-      "developer": "DeePix AI",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/16/81/c116819d-f02a-ef2c-474e-21603c8ccd00/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 3.9,
-      "rating_count": 3541,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
       "rank": 20,
-      "app_id": "1644664646",
-      "app_name": "A101: Tek Uygulama",
-      "developer": "YENİ MAĞAZACILIK ANONİM ŞİRKETİ",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/c9/93/b6c993cc-aa84-ae35-852c-6b6749e68c66/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "app_id": "524362642",
+      "app_name": "Trendyol: Online Shopping",
+      "developer": "trendyol.com",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/0d/08/520d08b8-bc8a-0889-2b4c-19c32c2c31d1/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.5,
-      "rating_count": 23321,
-      "change": "-6",
-      "change_val": -6
+      "rating": 4.6,
+      "rating_count": 4759972,
+      "change": "new",
+      "change_val": 0
     }
   ]
 }
