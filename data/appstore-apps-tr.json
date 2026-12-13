@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "rankings": [
     {
       "rank": 1,
@@ -9,153 +9,153 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/00/f2/d900f2be-324d-e7de-af83-36d371aee2c2/AppIcon-1x_U007epad-0-1-0-85-220-0.png/100x100bb.png",
       "installs": "",
       "rating": 4.5,
-      "rating_count": 2335,
-      "change": "+1",
-      "change_val": 1
+      "rating_count": 2391,
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 2,
-      "app_id": "6821907819",
-      "app_name": "Shell Türkiye",
-      "developer": "SHELL & TURCAS PETROL ANONIM SIRKETI",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/b0/7c/41b07c7b-ba84-c223-ef3a-9244dbc44bac/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 3.4,
-      "rating_count": 120,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 3,
-      "app_id": "6446901002",
-      "app_name": "Threads",
-      "developer": "Instagram, Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/5d/5f/d15d5fd2-d1a8-80f1-d19f-19cc11e2435b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 89292,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 4,
       "app_id": "1446075923",
       "app_name": "Disney+",
       "developer": "Disney",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/82/9c/0f829cae-8083-b346-c954-33ccde053237/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 2.0,
-      "rating_count": 110373,
+      "rating_count": 110383,
       "change": "+2",
       "change_val": 2
     },
     {
-      "rank": 5,
-      "app_id": "6463031298",
-      "app_name": "Trendyol Go: Food & Groceries",
-      "developer": "TYG TURKEY ELEKTRONIK TICARET HIZMETLERI VE YATIRIMLARI ANONIM SIRKETI",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/c9/27/31c9274e-b4db-3607-0e9b-63e5fa02eb33/AppIconV2-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 445760,
-      "change": "+2",
-      "change_val": 2
-    },
-    {
-      "rank": 6,
-      "app_id": "6803276000",
-      "app_name": "Claude Duet by Anthropic",
-      "developer": "Anthropic PBC",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/01/b7/7d01b7d9-dff6-c865-e25d-db8773e548c9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 13,
-      "change": "-5",
-      "change_val": -5
-    },
-    {
-      "rank": 7,
+      "rank": 3,
       "app_id": "6670430706",
       "app_name": "DramaWave - Dramas & Reels",
       "developer": "SKYWORK AI PTE LTD",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/4a/a9/d64aa902-830f-4a54-29d1-daa7226c7944/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
-      "rating_count": 34762,
-      "change": "+3",
-      "change_val": 3
+      "rating_count": 34827,
+      "change": "+4",
+      "change_val": 4
     },
     {
-      "rank": 8,
+      "rank": 4,
+      "app_id": "6821907819",
+      "app_name": "Shell Türkiye",
+      "developer": "SHELL & TURCAS PETROL ANONIM SIRKETI",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/b0/7c/41b07c7b-ba84-c223-ef3a-9244dbc44bac/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 3.3,
+      "rating_count": 127,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 5,
+      "app_id": "6446901002",
+      "app_name": "Threads",
+      "developer": "Instagram, Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/5d/5f/d15d5fd2-d1a8-80f1-d19f-19cc11e2435b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 89439,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 6,
+      "app_id": "6463031298",
+      "app_name": "Trendyol Go: Food & Groceries",
+      "developer": "TYG TURKEY ELEKTRONIK TICARET HIZMETLERI VE YATIRIMLARI ANONIM SIRKETI",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/c9/27/31c9274e-b4db-3607-0e9b-63e5fa02eb33/AppIconV2-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 445783,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 7,
       "app_id": "6477489729",
       "app_name": "Google Gemini",
       "developer": "Google",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/75/58/8975586a-b562-d4bd-f875-1f5da6b7f6cb/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.6,
-      "rating_count": 526942,
-      "change": "=",
-      "change_val": 0
+      "rating_count": 528459,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 8,
+      "app_id": "6803276000",
+      "app_name": "Claude Duet by Anthropic",
+      "developer": "Anthropic PBC",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/01/b7/7d01b7d9-dff6-c865-e25d-db8773e548c9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 17,
+      "change": "-2",
+      "change_val": -2
     },
     {
       "rank": 9,
-      "app_id": "6751204067",
-      "app_name": "Bilge AI - Smart AI Assistant",
-      "developer": "BARIS DENIZ COSKUN",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/14/49/a01449fd-e520-aaaa-5057-59d968dd1dca/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 478,
-      "change": "-4",
-      "change_val": -4
-    },
-    {
-      "rank": 10,
       "app_id": "6448311069",
       "app_name": "ChatGPT",
       "developer": "OpenAI OpCo, LLC",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/4d/88/d74d884b-081c-4959-2e9b-8326b767f03b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.6,
-      "rating_count": 1349696,
-      "change": "-1",
-      "change_val": -1
+      "rating_count": 1351381,
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 11,
-      "app_id": "472650686",
-      "app_name": "Yandex Go: Taxi Food Delivery",
-      "developer": "Mikromobilnost doo",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/88/4a/60884ab4-5aae-132f-5339-5480175b573b/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 177154,
-      "change": "+4",
-      "change_val": 4
-    },
-    {
-      "rank": 12,
-      "app_id": "6473753684",
-      "app_name": "Claude by Anthropic",
-      "developer": "Anthropic PBC",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/d6/b3/71d6b381-cc90-8fdd-c497-696d164c2790/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 15450,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 13,
+      "rank": 10,
       "app_id": "6445905219",
       "app_name": "DramaBox - Stream Drama Shorts",
       "developer": "STORYMATRIX PTE. LTD.",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/8c/2a/9a8c2a52-1cc0-e772-1a61-f846c86e5160/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.5,
-      "rating_count": 15086,
+      "rating_count": 15110,
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 11,
+      "app_id": "6473753684",
+      "app_name": "Claude by Anthropic",
+      "developer": "Anthropic PBC",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/d6/b3/71d6b381-cc90-8fdd-c497-696d164c2790/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 15508,
       "change": "+1",
       "change_val": 1
+    },
+    {
+      "rank": 12,
+      "app_id": "6751204067",
+      "app_name": "Bilge AI - Smart AI Assistant",
+      "developer": "BARIS DENIZ COSKUN",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/14/49/a01449fd-e520-aaaa-5057-59d968dd1dca/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 496,
+      "change": "-3",
+      "change_val": -3
+    },
+    {
+      "rank": 13,
+      "app_id": "472650686",
+      "app_name": "Yandex Go: Taxi Food Delivery",
+      "developer": "Mikromobilnost doo",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/88/4a/60884ab4-5aae-132f-5339-5480175b573b/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 177469,
+      "change": "-2",
+      "change_val": -2
     },
     {
       "rank": 14,
@@ -165,9 +165,9 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/c5/66/7fc56613-c1c3-14ed-f12d-645c2593b29e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.5,
-      "rating_count": 94483,
-      "change": "-2",
-      "change_val": -2
+      "rating_count": 94490,
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 15,
@@ -177,69 +177,69 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/6f/ff/b36fff1e-f656-0c9e-63a0-b1e6f5d54278/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.6,
-      "rating_count": 1918609,
-      "change": "+4",
-      "change_val": 4
+      "rating_count": 1918606,
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 16,
-      "app_id": "1234494259",
-      "app_name": "Cepte Şok",
-      "developer": "Şok Marketler Tic. A.Ş.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/9b/99/749b9965-83f8-63b7-36cb-93bada1b6c6e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 69446,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 17,
-      "app_id": "585027354",
-      "app_name": "Google Maps",
-      "developer": "Google",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/e9/65/c6e9659d-5554-35a8-5b67-d500214c93c3/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 178262,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 18,
       "app_id": "984974779",
       "app_name": "Gratis: Kişisel Bakım & Makyaj",
       "developer": "Gratis ic ve Dis Ticaret Anonim Sirketi",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/61/85/7c618541-d738-7ea1-a04f-d9c01ed57f4b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.2,
-      "rating_count": 59990,
-      "change": "-2",
-      "change_val": -2
+      "rating_count": 59992,
+      "change": "+2",
+      "change_val": 2
     },
     {
-      "rank": 19,
+      "rank": 17,
       "app_id": "1454358771",
       "app_name": "MARTI: Mobility Super-App",
       "developer": "MARTİ TEKNOLOJİ LİMİTED ŞİRKETİ",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/c4/e5/c7c4e538-b20e-8f7b-823c-8af3ed45002d/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
-      "rating_count": 420880,
-      "change": "new",
-      "change_val": 0
+      "rating_count": 421510,
+      "change": "+2",
+      "change_val": 2
     },
     {
-      "rank": 20,
+      "rank": 18,
       "app_id": "481035064",
       "app_name": "Hepsiburada: Online Shopping",
       "developer": "Hepsiburada",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/d6/f2/4bd6f20c-d952-3937-870f-0c46ad9498f7/AppIcon-iPhone-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.7,
-      "rating_count": 1966562,
-      "change": "-3",
-      "change_val": -3
+      "rating_count": 1966856,
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 19,
+      "app_id": "585027354",
+      "app_name": "Google Maps",
+      "developer": "Google",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/e9/65/c6e9659d-5554-35a8-5b67-d500214c93c3/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 178291,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 20,
+      "app_id": "1234494259",
+      "app_name": "Cepte Şok",
+      "developer": "Şok Marketler Tic. A.Ş.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/9b/99/749b9965-83f8-63b7-36cb-93bada1b6c6e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 69449,
+      "change": "-4",
+      "change_val": -4
     }
   ]
 }
