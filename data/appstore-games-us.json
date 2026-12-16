@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "rankings": [
     {
       "rank": 1,
@@ -27,6 +27,18 @@
     },
     {
       "rank": 3,
+      "app_id": "329218549",
+      "app_name": "Chess.com - Play and Learn",
+      "developer": "Chess.com",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/e9/d6/74e9d653-507d-f459-7e68-6382d505684c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 972219,
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 4,
       "app_id": "6752672568",
       "app_name": "Block Out! - Color Sort Puzzle",
       "developer": "Grand Games A.Ş.",
@@ -34,11 +46,11 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 426806,
-      "change": "=",
-      "change_val": 0
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 4,
+      "rank": 5,
       "app_id": "6761760135",
       "app_name": "Meowdoku!",
       "developer": "Oakever Games",
@@ -46,20 +58,8 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 504100,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 5,
-      "app_id": "329218549",
-      "app_name": "Chess.com - Play and Learn",
-      "developer": "Chess.com",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/3f/46/bb3f460a-584c-323f-f054-cf0a05dc8adc/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 972219,
-      "change": "=",
-      "change_val": 0
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 6,
@@ -75,30 +75,6 @@
     },
     {
       "rank": 7,
-      "app_id": "6758292278",
-      "app_name": "Silver Palace",
-      "developer": "ELEMENTA GAMES PTE. LTD.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 511,
-      "change": "+8",
-      "change_val": 8
-    },
-    {
-      "rank": 8,
-      "app_id": "6746743297",
-      "app_name": "Bus Fever Party!",
-      "developer": "Lumi Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/01/be/8e01befa-7ade-27b9-4ca8-c2c90ee90910/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 39092,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 9,
       "app_id": "6468921495",
       "app_name": "Vita Mahjong",
       "developer": "Vita Studio",
@@ -110,7 +86,7 @@
       "change_val": 2
     },
     {
-      "rank": 10,
+      "rank": 8,
       "app_id": "431946152",
       "app_name": "Roblox",
       "developer": "Roblox Corporation",
@@ -118,11 +94,11 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 21001007,
-      "change": "-2",
-      "change_val": -2
+      "change": "+2",
+      "change_val": 2
     },
     {
-      "rank": 11,
+      "rank": 9,
       "app_id": "6812166638",
       "app_name": "Sort Streak: Color Puzzle",
       "developer": "Oakever Games",
@@ -130,8 +106,32 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 64156,
-      "change": "-2",
-      "change_val": -2
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 10,
+      "app_id": "6744975195",
+      "app_name": "Sled Surfers",
+      "developer": "Crazy Labs",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/ed/4c/03ed4c22-1916-f81d-bb08-7ee958986e1f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 102485,
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 11,
+      "app_id": "6746743297",
+      "app_name": "Bus Fever Party!",
+      "developer": "Lumi Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/01/be/8e01befa-7ade-27b9-4ca8-c2c90ee90910/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 39092,
+      "change": "-3",
+      "change_val": -3
     },
     {
       "rank": 12,
@@ -147,15 +147,15 @@
     },
     {
       "rank": 13,
-      "app_id": "6744975195",
-      "app_name": "Sled Surfers",
-      "developer": "Crazy Labs",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/ed/4c/03ed4c22-1916-f81d-bb08-7ee958986e1f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "6740699102",
+      "app_name": "Hole It 3D",
+      "developer": "SUPERSONIC STUDIOS LTD",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/51/c2/d451c25f-9e58-9c72-5fb7-9319832f55ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.6,
-      "rating_count": 102485,
-      "change": "-3",
-      "change_val": -3
+      "rating": 4.7,
+      "rating_count": 38395,
+      "change": "+2",
+      "change_val": 2
     },
     {
       "rank": 14,
@@ -166,20 +166,20 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 8533,
-      "change": "+2",
-      "change_val": 2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 15,
-      "app_id": "6740699102",
-      "app_name": "Hole It 3D",
-      "developer": "SUPERSONIC STUDIOS LTD",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/51/c2/d451c25f-9e58-9c72-5fb7-9319832f55ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "6758292278",
+      "app_name": "Silver Palace",
+      "developer": "ELEMENTA GAMES PTE. LTD.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.7,
-      "rating_count": 38395,
-      "change": "-2",
-      "change_val": -2
+      "rating": 4.8,
+      "rating_count": 511,
+      "change": "-8",
+      "change_val": -8
     },
     {
       "rank": 16,
@@ -190,8 +190,8 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 2928711,
-      "change": "+2",
-      "change_val": 2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 17,
@@ -214,30 +214,30 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 41848,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 19,
-      "app_id": "6532601126",
-      "app_name": "That’s My Seat – Logic Puzzle",
-      "developer": "ROOFTOP GAMES OYUN TEKNOLOJILERI ANONIM SIRKETI",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/fd/b0/a2fdb0d1-b74a-3291-a4a4-8f2a120384e5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "6755183085",
+      "app_name": "Yarn Loop: Knit Puzzle",
+      "developer": "Combo Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/22/17/fe221769-b785-6f13-d798-25b751a494bb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.9,
-      "rating_count": 81412,
-      "change": "-5",
-      "change_val": -5
+      "rating": 4.8,
+      "rating_count": 72479,
+      "change": "new",
+      "change_val": 0
     },
     {
       "rank": 20,
-      "app_id": "6820968108",
-      "app_name": "Hexa Word!",
-      "developer": "Agave Plus",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/57/80/495780c3-ca33-d2fe-33c5-ed34ec68c39b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "6508168951",
+      "app_name": "Light Wars AR: Laser Tag Party",
+      "developer": "Sunbird Creative Labs LLC",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/a7/bb/5ba7bb05-edb3-c3b0-970c-f943c402cd88/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.9,
-      "rating_count": 11343,
+      "rating": 4.8,
+      "rating_count": 367,
       "change": "new",
       "change_val": 0
     }
