@@ -22,7 +22,7 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
@@ -34,20 +34,20 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 4,
-      "app_id": "com.discord",
-      "app_name": "Discord - Talk, Play, Hang Out",
-      "developer": "Discord Inc.",
-      "icon_url": "https://play-lh.googleusercontent.com/w2DdjDHGSj3DQElQQM0_J3PsNsALS-WD3CBeH0aXOYceR-F3aT02gFonhoFzz-Tc9ec8Dx9cLqh48-tzIFcP",
+      "app_id": "com.xingin.xhs",
+      "app_name": "rednote",
+      "developer": "行吟信息科技(上海)有限公司",
+      "icon_url": "https://play-lh.googleusercontent.com/c6Ipks61J7b4qgJMxo965UqsSo0M7ZwTDzQrmLKeBNneCk2gub-RitqSC-fnrmLGXTk3mNEceiBN5N3i26BmYHc",
       "installs": "",
-      "rating": 4.3,
+      "rating": 4.0,
       "rating_count": 0,
-      "change": "+14",
-      "change_val": 14
+      "change": "new",
+      "change_val": 0
     },
     {
       "rank": 5,
@@ -58,7 +58,7 @@
       "installs": "",
       "rating": 4.2,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
@@ -70,11 +70,23 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 7,
+      "app_id": "com.ahchat.app",
+      "app_name": "Achat- Global Voice Chat",
+      "developer": "RAABTA TECHNOLOGY PTE. LTD.",
+      "icon_url": "https://play-lh.googleusercontent.com/5jD6cZnxgqhTTJkQH7EM9_yV2YJ-S2pdD8VJwg6cwZ1zxXgC_xO34sJ1CDcvmMs4OKXx5LG7O5cGha2U8Gk8Rg",
+      "installs": "",
+      "rating": 4.3,
+      "rating_count": 0,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 8,
       "app_id": "com.wejoy.weplay.ar",
       "app_name": "WePlay(ويبلاي) - Game & Chat",
       "developer": "WEJOY Pte. Ltd.",
@@ -82,11 +94,11 @@
       "installs": "",
       "rating": 4.2,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 8,
+      "rank": 9,
       "app_id": "co.benx.weverse",
       "app_name": "Weverse: Connect with Artists",
       "developer": "WEVERSE COMPANY Inc.",
@@ -94,20 +106,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 9,
-      "app_id": "com.funbit.android",
-      "app_name": "Lita - Meet Gamer Friends",
-      "developer": "BATTUTA TECHNOLOGY PTE. LTD",
-      "icon_url": "https://play-lh.googleusercontent.com/uTEmKPZU6_NM47_7OB3oHPNij9Vmw-CsUB9piLRQxYihzkiTDahfj66shpFmtYh7-zwdd_oC41z77JgC43Bz",
-      "installs": "",
-      "rating": 3.6,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 10,
@@ -118,17 +118,17 @@
       "installs": "",
       "rating": 4.1,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 11,
-      "app_id": "com.bmf.bstage.kq",
-      "app_name": "TOKTOQ",
-      "developer": "bemyfriends",
-      "icon_url": "https://play-lh.googleusercontent.com/La7SiZhaXDM3s4wXRN39DvDdC_Sm0i2coM73XLwXOgii8bL5eNvZJYGLPitj-mn0SZSZzwqd7wJ-0JVUhuSQ",
+      "app_id": "com.taka.vhgyk",
+      "app_name": "Taka - Chat, Live, Games room",
+      "developer": "Taka Group",
+      "icon_url": "https://play-lh.googleusercontent.com/D_O3amz-xVQVBcN4PCN9koMt-PV8nYft5UOzDKz6kR-FQmgvGscLHZxnomLmHyulKlQrIPO6mYE0Ek04cBIJNw",
       "installs": "",
-      "rating": 3.9,
+      "rating": 3.8,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
@@ -142,20 +142,20 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 13,
-      "app_id": "jp.pxv.android",
-      "app_name": "pixiv",
-      "developer": "pixiv Inc.",
-      "icon_url": "https://play-lh.googleusercontent.com/-7vjLWB0DG6YiOdB5_NSvAE8eturKHOM8tXZf8fNTzF98HqAkas2RVSOeXjMoKh00atOidjWY7ilRK4qDogQXg",
+      "app_id": "tv.twitch.android.app",
+      "app_name": "Twitch: Live Streaming",
+      "developer": "Twitch Interactive, Inc.",
+      "icon_url": "https://play-lh.googleusercontent.com/ii5k3zcHiswGTgLkaQJDUm_nVBR_mo8u_M2M7oPWYuQWm8aviaSLd_ldf8PO_U1-lOdVLzZ6DARs_UxMG9sL",
       "installs": "",
-      "rating": 3.8,
+      "rating": 4.3,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+3",
+      "change_val": 3
     },
     {
       "rank": 14,
@@ -166,11 +166,23 @@
       "installs": "",
       "rating": 4.0,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 15,
+      "app_id": "com.immomo.biz.yaahlan",
+      "app_name": "Yaahlan:Voice Chat Party&Games",
+      "developer": "Yaahlan Team",
+      "icon_url": "https://play-lh.googleusercontent.com/EMvLQtSzTeI1D98S7jzSMxh36DeDxXsZqL75AgvdGwHStm8xdPC5rCSMNLz5FzRx0JUKFxBOhNoZt-dkos-R7Do",
+      "installs": "",
+      "rating": 3.6,
+      "rating_count": 0,
+      "change": "+4",
+      "change_val": 4
+    },
+    {
+      "rank": 16,
       "app_id": "com.nglreactnative",
       "app_name": "NGL: ask me anything",
       "developer": "NGL App",
@@ -178,20 +190,8 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 16,
-      "app_id": "tv.twitch.android.app",
-      "app_name": "Twitch: Live Streaming",
-      "developer": "Twitch Interactive, Inc.",
-      "icon_url": "https://play-lh.googleusercontent.com/ii5k3zcHiswGTgLkaQJDUm_nVBR_mo8u_M2M7oPWYuQWm8aviaSLd_ldf8PO_U1-lOdVLzZ6DARs_UxMG9sL",
-      "installs": "",
-      "rating": 4.3,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 17,
@@ -202,11 +202,23 @@
       "installs": "",
       "rating": 4.2,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 18,
+      "app_id": "com.wheat.mango",
+      "app_name": "Mango live-Go Live Streaming",
+      "developer": "Mango live",
+      "icon_url": "https://play-lh.googleusercontent.com/C9u19aUP2uiEMQaRZTlQ0_YybMd-qMtYxvy7_3y4xVlsALx59SYmDhrSNbhHxi3rhE_jKdWBTYqa_dm1Cr-327c",
+      "installs": "",
+      "rating": 3.2,
+      "rating_count": 0,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 19,
       "app_id": "com.kick.mobile",
       "app_name": "KICK: Live Streaming",
       "developer": "KICK - Live Streaming",
@@ -214,29 +226,17 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 19,
-      "app_id": "com.immomo.biz.yaahlan",
-      "app_name": "Yaahlan:Voice Chat Party&Games",
-      "developer": "Yaahlan Team",
-      "icon_url": "https://play-lh.googleusercontent.com/EMvLQtSzTeI1D98S7jzSMxh36DeDxXsZqL75AgvdGwHStm8xdPC5rCSMNLz5FzRx0JUKFxBOhNoZt-dkos-R7Do",
-      "installs": "",
-      "rating": 3.7,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 20,
-      "app_id": "com.tezda.ozb",
-      "app_name": "PingTop",
-      "developer": "PingTop",
-      "icon_url": "https://play-lh.googleusercontent.com/wqkY9lMxD96H-sQevarmLgaZdWduKG0rRZ9QxrQDv1ZLfuFpHnd9iqgAyICFfISvVYIP8cFlWpPDfx4x3CAp01g",
+      "app_id": "com.layla.chat",
+      "app_name": "Layla-Voice Chat & Party Rooms",
+      "developer": "GIRLPOWER HK LIMITED",
+      "icon_url": "https://play-lh.googleusercontent.com/l-OoAmYEWFfbG02raaPzsqpkUniK2tCUCaIHwnmXDdwuLd4HCFxxIumnHBhGqZrsvQk-TaU_ivpF-hRgcO_o_w",
       "installs": "",
-      "rating": 4.3,
+      "rating": 4.7,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
