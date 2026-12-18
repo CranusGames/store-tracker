@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "rankings": [
     {
       "rank": 1,
@@ -18,7 +18,7 @@
       "app_id": "6508168951",
       "app_name": "Light Wars AR: Laser Tag Party",
       "developer": "Sunbird Creative Labs LLC",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/ad/2f/d1ad2fbc-861b-279b-aec2-188d08b622b5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/a9/b5/2ca9b589-c52b-564d-36d1-ac14ee73d576/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.7,
       "rating_count": 875,
@@ -70,8 +70,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 431203,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 7,
@@ -82,11 +82,23 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 790843,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 8,
+      "app_id": "6812166638",
+      "app_name": "Sort Streak: Color Puzzle",
+      "developer": "Oakever Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/a2/42/aaa2425e-3300-b2f1-3527-091f75b9f055/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 71323,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 9,
       "app_id": "6744975195",
       "app_name": "Sled Surfers",
       "developer": "Crazy Labs",
@@ -94,20 +106,8 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 104000,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 9,
-      "app_id": "6812166638",
-      "app_name": "Sort Streak: Color Puzzle",
-      "developer": "Oakever Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/29/4e/1a294ee6-d1e5-26cf-5cad-8240c4c6ffa1/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 71323,
-      "change": "+1",
-      "change_val": 1
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 10,
@@ -118,8 +118,8 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 21031615,
-      "change": "-2",
-      "change_val": -2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 11,
@@ -171,18 +171,6 @@
     },
     {
       "rank": 15,
-      "app_id": "1617391485",
-      "app_name": "Block Blast！",
-      "developer": "Hungry Studio",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/92/bd/6192bd17-03c6-8aae-f52f-f7816286e2fb/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 2932840,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 16,
       "app_id": "6760530627",
       "app_name": "Mahjong Clash: Win Real Cash",
       "developer": "Aviagames Inc.",
@@ -190,23 +178,23 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 43101,
-      "change": "+2",
-      "change_val": 2
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 16,
+      "app_id": "1617391485",
+      "app_name": "Block Blast！",
+      "developer": "Hungry Studio",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/92/bd/6192bd17-03c6-8aae-f52f-f7816286e2fb/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 2932840,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 17,
-      "app_id": "1623318294",
-      "app_name": "Gossip Harbor®: Merge & Story",
-      "developer": "Microfun Limited",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/bd/dc/6fbddcde-bc51-664f-629a-c877ac2d0b5e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 220918,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 18,
       "app_id": "6755183085",
       "app_name": "Yarn Loop: Knit Puzzle",
       "developer": "Combo Games",
@@ -218,6 +206,18 @@
       "change_val": 1
     },
     {
+      "rank": 18,
+      "app_id": "1623318294",
+      "app_name": "Gossip Harbor®: Merge & Story",
+      "developer": "Microfun Limited",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/bd/dc/6fbddcde-bc51-664f-629a-c877ac2d0b5e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 220918,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
       "rank": 19,
       "app_id": "6818054527",
       "app_name": "Slice Away! - Physics Puzzle",
@@ -226,8 +226,8 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 10147,
-      "change": "-3",
-      "change_val": -3
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 20,

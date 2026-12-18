@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "rankings": [
     {
       "rank": 1,
@@ -22,23 +22,35 @@
       "installs": "",
       "rating": 3.9,
       "rating_count": 3698,
-      "change": "+2",
-      "change_val": 2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 3,
       "app_id": "6756537243",
       "app_name": "KPSS SınavBank : AGS & ÖABT",
       "developer": "Sehmus Acar",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/5f/f7/5c5ff7a9-f307-3deb-4b6f-ae472e35b32a/AppIcon-KPSS-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/9f/c9/919fc9ec-cb44-6598-0aef-ec0837462b61/AppIcon-KPSS-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
       "rating_count": 12030,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 4,
+      "app_id": "6473753684",
+      "app_name": "Claude by Anthropic",
+      "developer": "Anthropic PBC",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/98/be/ea98beed-bde1-a3f9-4d86-2363c56f0bb5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 16247,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 5,
       "app_id": "6821907819",
       "app_name": "Shell Türkiye",
       "developer": "SHELL & TURCAS PETROL ANONIM SIRKETI",
@@ -48,18 +60,6 @@
       "rating_count": 170,
       "change": "-1",
       "change_val": -1
-    },
-    {
-      "rank": 5,
-      "app_id": "6473753684",
-      "app_name": "Claude by Anthropic",
-      "developer": "Anthropic PBC",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/98/be/ea98beed-bde1-a3f9-4d86-2363c56f0bb5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 16247,
-      "change": "=",
-      "change_val": 0
     },
     {
       "rank": 6,
@@ -87,6 +87,18 @@
     },
     {
       "rank": 8,
+      "app_id": "6448311069",
+      "app_name": "ChatGPT",
+      "developer": "OpenAI OpCo, LLC",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/d5/73/79d57389-3bdc-2667-60a5-bdbfe128f6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 1366405,
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 9,
       "app_id": "1644664646",
       "app_name": "A101: Tek Uygulama",
       "developer": "YENİ MAĞAZACILIK ANONİM ŞİRKETİ",
@@ -94,11 +106,11 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 23343,
-      "change": "=",
-      "change_val": 0
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 9,
+      "rank": 10,
       "app_id": "6463031298",
       "app_name": "Trendyol Go: Food & Groceries",
       "developer": "TYG TURKEY ELEKTRONIK TICARET HIZMETLERI VE YATIRIMLARI ANONIM SIRKETI",
@@ -106,18 +118,6 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 447239,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 10,
-      "app_id": "6448311069",
-      "app_name": "ChatGPT",
-      "developer": "OpenAI OpCo, LLC",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/4d/88/d74d884b-081c-4959-2e9b-8326b767f03b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 1366405,
       "change": "-1",
       "change_val": -1
     },
@@ -135,15 +135,15 @@
     },
     {
       "rank": 12,
-      "app_id": "980446169",
-      "app_name": "e-Nabız",
-      "developer": "T.C. Saglik Bakanligi",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/04/3a/5e043ac2-0f28-5bf0-784b-b5234c93ec75/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "app_id": "6816638026",
+      "app_name": "KadroBul: Memur Alım İlanları",
+      "developer": "MUHAMMET OGUZHAN ORAL",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/b1/9a/54b19a20-44f4-acda-6b27-825678092fcd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.7,
-      "rating_count": 547933,
-      "change": "=",
-      "change_val": 0
+      "rating": 4.3,
+      "rating_count": 475,
+      "change": "+5",
+      "change_val": 5
     },
     {
       "rank": 13,
@@ -154,11 +154,23 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 94541,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 14,
+      "app_id": "980446169",
+      "app_name": "e-Nabız",
+      "developer": "T.C. Saglik Bakanligi",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/04/3a/5e043ac2-0f28-5bf0-784b-b5234c93ec75/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 547933,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 15,
       "app_id": "1636235979",
       "app_name": "ReelShort - Stream Drama & TV",
       "developer": "NewLeaf Publishing",
@@ -170,18 +182,6 @@
       "change_val": -1
     },
     {
-      "rank": 15,
-      "app_id": "1234494259",
-      "app_name": "Cepte Şok",
-      "developer": "Şok Marketler Tic. A.Ş.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/9b/99/749b9965-83f8-63b7-36cb-93bada1b6c6e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 69445,
-      "change": "=",
-      "change_val": 0
-    },
-    {
       "rank": 16,
       "app_id": "481035064",
       "app_name": "Hepsiburada: Online Shopping",
@@ -190,35 +190,23 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 1969403,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 17,
-      "app_id": "6816638026",
-      "app_name": "KadroBul: Memur Alım İlanları",
-      "developer": "MUHAMMET OGUZHAN ORAL",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/b1/9a/54b19a20-44f4-acda-6b27-825678092fcd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.3,
-      "rating_count": 475,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
-      "rank": 18,
-      "app_id": "585027354",
-      "app_name": "Google Maps",
-      "developer": "Google",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/e9/65/c6e9659d-5554-35a8-5b67-d500214c93c3/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.png",
+      "rank": 17,
+      "app_id": "1234494259",
+      "app_name": "Cepte Şok",
+      "developer": "Şok Marketler Tic. A.Ş.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/9b/99/749b9965-83f8-63b7-36cb-93bada1b6c6e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.5,
-      "rating_count": 178518,
+      "rating_count": 69445,
       "change": "-2",
       "change_val": -2
     },
     {
-      "rank": 19,
+      "rank": 18,
       "app_id": "373034841",
       "app_name": "Yemeksepeti: Food & Grocery",
       "developer": "YEMEK SEPETI ELEKTRONIK ILETISIM PERAKENDE GIDA LOJISTIK ANONIM SIRKETI",
@@ -226,18 +214,30 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 1918608,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 19,
+      "app_id": "1446075923",
+      "app_name": "Disney+",
+      "developer": "Disney",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/82/9c/0f829cae-8083-b346-c954-33ccde053237/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 2.0,
+      "rating_count": 110423,
       "change": "new",
       "change_val": 0
     },
     {
       "rank": 20,
-      "app_id": "976505454",
-      "app_name": "e-Devlet",
-      "developer": "T.C. CUMHURBAŞKANLIĞI SİBER GÜVENLİK BAŞKANLIĞI",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/9c/b6/e49cb6e9-95db-8ee4-fb02-9a23e5e9c02a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "585027354",
+      "app_name": "Google Maps",
+      "developer": "Google",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/e9/65/c6e9659d-5554-35a8-5b67-d500214c93c3/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 3.3,
-      "rating_count": 9808,
+      "rating": 4.5,
+      "rating_count": 178518,
       "change": "-2",
       "change_val": -2
     }
