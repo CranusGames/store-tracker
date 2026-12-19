@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "rankings": [
     {
       "rank": 1,
@@ -15,6 +15,18 @@
     },
     {
       "rank": 2,
+      "app_id": "com.instagram.android",
+      "app_name": "Instagram",
+      "developer": "Instagram",
+      "icon_url": "https://play-lh.googleusercontent.com/yHi59jmO_lVamcyJ1i3rM1_E8bAiAspShnGjjURq05ipQQSUksO3QVEsXTegRSqul038-4YNA7O644XAcx251Q",
+      "installs": "",
+      "rating": 4.0,
+      "rating_count": 0,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 3,
       "app_id": "com.snapchat.android",
       "app_name": "Snapchat",
       "developer": "Snap Inc",
@@ -22,47 +34,23 @@
       "installs": "",
       "rating": 4.1,
       "rating_count": 0,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 3,
-      "app_id": "com.ss.android.ugc.tiktok.pro",
-      "app_name": "TikTok Pro - Events",
-      "developer": "TikTok Pte. Ltd.",
-      "icon_url": "https://play-lh.googleusercontent.com/PKSZ5KxriEBiLm1_LyNrOMANu7sI59pfIxwzmv2-9NXqf3IaK1kRW13rj_J8PtrW72dcDdN9BzYsjs02Tge0OA",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 4,
-      "app_id": "com.apple.android.music",
-      "app_name": "Apple Music",
-      "developer": "Apple",
-      "icon_url": "https://play-lh.googleusercontent.com/KvngbEdIpmKyn-6C1pKfZBBs_3mwS1lUfvZf6LxOg2p4ZLqAdKy9WTGSUIUR5DT4LdMkdwvqzng2rxNpLa5c",
+      "app_id": "com.whatsapp",
+      "app_name": "WhatsApp",
+      "developer": "WhatsApp LLC",
+      "icon_url": "https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA",
       "installs": "",
-      "rating": 4.5,
+      "rating": 4.6,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+10",
+      "change_val": 10
     },
     {
       "rank": 5,
-      "app_id": "com.facebook.lite",
-      "app_name": "Facebook Lite",
-      "developer": "Meta Platforms, Inc.",
-      "icon_url": "https://play-lh.googleusercontent.com/HWNSz5n5jIISnAJDfnReYsNN565LJlEBfg8GoCsGWpS-rbt9txAwXCQCSJkpl8UObQLRqrGx2xi50epl1JfKP4o",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 6,
       "app_id": "com.facebook.orca",
       "app_name": "Messenger",
       "developer": "Meta Platforms, Inc.",
@@ -70,29 +58,41 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 7,
-      "app_id": "com.google.android.youtube",
-      "app_name": "YouTube",
-      "developer": "Google LLC",
-      "icon_url": "https://play-lh.googleusercontent.com/QNmuZQc9I6Zbe3mWnSr0hycnENqGFCI5p3yE29Hkxtf22T0IWS6zTrpxULLyyjWpB7ONAXDsDQXnXcVWokl3eg",
+      "rank": 6,
+      "app_id": "com.viber.voip",
+      "app_name": "Rakuten Viber Messenger",
+      "developer": "Viber Media",
+      "icon_url": "https://play-lh.googleusercontent.com/iGHZEkEJBBcOyMEETvYrwCXk-eYQ_TaEgBHPKVptKSon4QQHqhD3Zs-tdeINPZucc1sokQ5FJ4ig-YOGh1Lm",
       "installs": "",
-      "rating": 3.8,
+      "rating": 4.1,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
     },
     {
-      "rank": 8,
-      "app_id": "com.walmart.android",
-      "app_name": "Walmart: Shopping & Savings",
-      "developer": "Walmart",
-      "icon_url": "https://play-lh.googleusercontent.com/1elS7Hmbe7i-1ukmh-MiaHo6U9xrLyxZtUoKNngyv_OrwLmoJCQWKg2_QWgbyEm6xChr_X6PgRBxITIc5kToHkg",
+      "rank": 7,
+      "app_id": "com.facebook.lite",
+      "app_name": "Facebook Lite",
+      "developer": "Meta Platforms, Inc.",
+      "icon_url": "https://play-lh.googleusercontent.com/HWNSz5n5jIISnAJDfnReYsNN565LJlEBfg8GoCsGWpS-rbt9txAwXCQCSJkpl8UObQLRqrGx2xi50epl1JfKP4o",
       "installs": "",
-      "rating": 4.7,
+      "rating": 4.5,
+      "rating_count": 0,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 8,
+      "app_id": "com.lemon.lvoverseas",
+      "app_name": "CapCut - Video Editor",
+      "developer": "Bytedance Pte. Ltd.",
+      "icon_url": "https://play-lh.googleusercontent.com/M78HyakHaxKrjoeqYx41E9DXfVYYtx67nvc7Ks4G4zFQeaAJdGCi8gzzGSrHIwlrmnJS6zD9S4fAXqdEwfuHQAQ",
+      "installs": "",
+      "rating": 3.5,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
@@ -106,23 +106,11 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 10,
-      "app_id": "com.camerasideas.instashot",
-      "app_name": "Video Editor & Maker - InShot",
-      "developer": "InShot Video Editor",
-      "icon_url": "https://play-lh.googleusercontent.com/SwG0XbEyZC-fh5codVCcC1c-Vw6G-Ap7BDLPO5LYgeGPaYYBzPFcGgfIllbo-uS63gB2hPbFCFEb-YB4bW5OEg",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 0,
-      "change": "-2",
-      "change_val": -2
-    },
-    {
-      "rank": 11,
       "app_id": "com.canva.editor",
       "app_name": "Canva: AI Photo & Video Editor",
       "developer": "Canva",
@@ -130,27 +118,15 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 0,
-      "change": "-6",
-      "change_val": -6
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 12,
-      "app_id": "com.starmakerinteractive.starmaker",
-      "app_name": "StarMaker: Sing Karaoke Songs",
-      "developer": "SKYWORK AI PTE. LTD.",
-      "icon_url": "https://play-lh.googleusercontent.com/fcFo4Yt5XaiKetmDIjbx0C2IiJT1lNzRvqBrEO4LbgQB_jYJksaNwvvLvWltJAuBCPprCmPEwTpbrJl_6TEOlXM",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 0,
-      "change": "-8",
-      "change_val": -8
-    },
-    {
-      "rank": 13,
-      "app_id": "com.google.android.apps.bard",
-      "app_name": "Google Gemini",
-      "developer": "Google LLC",
-      "icon_url": "https://play-lh.googleusercontent.com/C64IqPWyFoCZzXVxXVl0Y6mliiNlG_sZJsqul-SBvk9ZL0wJHlU0Eho2wvsBHhho0FT5XQtH55RVGerIwXF_MA",
+      "rank": 11,
+      "app_id": "com.enflick.android.TextNow",
+      "app_name": "TextNow: Call + Text Unlimited",
+      "developer": "TextNow, Inc.",
+      "icon_url": "https://play-lh.googleusercontent.com/dhPBaff_7shT1IF0fV0P1R0psaYknV9ppvu1IyNrj3f1uXET9F56C_7w5OvfT16nKdKIGJG8Q86QI0YsjU6tIA",
       "installs": "",
       "rating": 4.6,
       "rating_count": 0,
@@ -158,19 +134,31 @@
       "change_val": 0
     },
     {
-      "rank": 14,
-      "app_id": "com.whatsapp",
-      "app_name": "WhatsApp",
-      "developer": "WhatsApp LLC",
-      "icon_url": "https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA",
+      "rank": 12,
+      "app_id": "jp.co.celsys.clipstudiopaint.googleplay",
+      "app_name": "Clip Studio Paint",
+      "developer": "CELSYS,Inc.",
+      "icon_url": "https://play-lh.googleusercontent.com/X_tdMAC-1SnBCZpb2lN7WRzOpLA4-sjT_uG82OLLhlIyXF0DcjEuN7XxnZUoUh6BpGP1voWO7SjwY4coSKFKHg",
       "installs": "",
-      "rating": 4.6,
+      "rating": 4.3,
       "rating_count": 0,
-      "change": "-7",
-      "change_val": -7
+      "change": "new",
+      "change_val": 0
     },
     {
-      "rank": 15,
+      "rank": 13,
+      "app_id": "tv.twitch.android.app",
+      "app_name": "Twitch: Live Streaming",
+      "developer": "Twitch Interactive, Inc.",
+      "icon_url": "https://play-lh.googleusercontent.com/ii5k3zcHiswGTgLkaQJDUm_nVBR_mo8u_M2M7oPWYuQWm8aviaSLd_ldf8PO_U1-lOdVLzZ6DARs_UxMG9sL",
+      "installs": "",
+      "rating": 4.3,
+      "rating_count": 0,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 14,
       "app_id": "com.truecaller",
       "app_name": "Truecaller: Spam Call Blocker",
       "developer": "Truecaller",
@@ -178,11 +166,11 @@
       "installs": "",
       "rating": 4.4,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 16,
+      "rank": 15,
       "app_id": "com.xingin.xhs",
       "app_name": "rednote",
       "developer": "行吟信息科技(上海)有限公司",
@@ -190,11 +178,11 @@
       "installs": "",
       "rating": 4.0,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 17,
+      "rank": 16,
       "app_id": "com.whatsapp.w4b",
       "app_name": "WhatsApp Business",
       "developer": "WhatsApp LLC",
@@ -202,41 +190,53 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 18,
-      "app_id": "com.google.android.apps.photos",
-      "app_name": "Google Photos",
-      "developer": "Google LLC",
-      "icon_url": "https://play-lh.googleusercontent.com/kErBTF4VcGwhtKbCr80Bs2R1lNZiYkHbKcf1i3ZF6dg_5LqDAlCI4wU-nzwvo7PAbxeBXM_tv1hc11gr4aIIW-Q",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 19,
-      "app_id": "com.crunchyroll.crunchyroid",
-      "app_name": "Crunchyroll: Anime Streaming",
-      "developer": "Crunchyroll, LLC",
-      "icon_url": "https://play-lh.googleusercontent.com/FUEOotGzxEZqItvGGov0YBiOhZBCACxCM6kF37OtpWrCG9H6EyxSeY2G8PDXQGueLxlxtL3Xr0fbkvXaQ67NLg",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 20,
+      "rank": 17,
       "app_id": "com.android.chrome",
       "app_name": "Google Chrome",
       "developer": "Google LLC",
       "icon_url": "https://play-lh.googleusercontent.com/gbkzfC3R1fXcGR4Uag1uRSN_123Tpo_KxhVZFLFCatmthFuO1bzPczUomFtxI42YYEQMJeAaZuIFVrTF58gZYg",
       "installs": "",
       "rating": 4.1,
+      "rating_count": 0,
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 18,
+      "app_id": "com.dreame.reader",
+      "app_name": "Dreame-Read Romance Stories",
+      "developer": "Dreame Media",
+      "icon_url": "https://play-lh.googleusercontent.com/7cO4tLXuwv2Fw-u_LHYfXdZq4WmKuozDMgbL2i3CbxTn3slAyhRGhzfkJi6taY0fXbYUtGfqB9f-qFi7ssrbgs8",
+      "installs": "",
+      "rating": 4.3,
+      "rating_count": 0,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 19,
+      "app_id": "com.openai.chatgpt",
+      "app_name": "ChatGPT",
+      "developer": "OpenAI",
+      "icon_url": "https://play-lh.googleusercontent.com/T9J8e9oxxPd600j_KPM4KK2GHfNpUpGBdTy8lHPXBXpOUfGusRuZXj0UMgFNrP8we6LVt9V-AibEgcLootE6VK4",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 0,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 20,
+      "app_id": "com.picsart.studio",
+      "app_name": "Picsart AI Photo Editor, Video",
+      "developer": "PicsArt, Inc.",
+      "icon_url": "https://play-lh.googleusercontent.com/wXk_X0uT6AeWv5TFfheHP8NrOmtz17BX-2uEZ7H4naTIzuFpSIfohvQTA4pKOCF71TmeUF3DfMAGq1SlK2hH7Qk",
+      "installs": "",
+      "rating": 3.9,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
