@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "rankings": [
     {
       "rank": 1,
@@ -51,18 +51,6 @@
     },
     {
       "rank": 5,
-      "app_id": "6754134922",
-      "app_name": "PineDrama - Short Dramas",
-      "developer": "TikTok Ltd.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/09/80/710980fc-296d-0c8f-5f98-46ccd34c2f65/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 295441,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 6,
       "app_id": "1223471316",
       "app_name": "Shop: Track, Pay, Discover",
       "developer": "Shopify Inc.",
@@ -74,7 +62,31 @@
       "change_val": 1
     },
     {
+      "rank": 6,
+      "app_id": "6754134922",
+      "app_name": "PineDrama - Short Dramas",
+      "developer": "TikTok Ltd.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/09/80/710980fc-296d-0c8f-5f98-46ccd34c2f65/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 295441,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
       "rank": 7,
+      "app_id": "632064380",
+      "app_name": "Vinted: Pre-loved marketplace",
+      "developer": "Vinted Limited",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/e1/6d/4ee16dce-22c8-780b-af2f-9e4a63ff2734/VintedAppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 1076272,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 8,
       "app_id": "6473753684",
       "app_name": "Claude by Anthropic",
       "developer": "Anthropic PBC",
@@ -86,55 +98,7 @@
       "change_val": -1
     },
     {
-      "rank": 8,
-      "app_id": "632064380",
-      "app_name": "Vinted: Pre-loved marketplace",
-      "developer": "Vinted Limited",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/e1/6d/4ee16dce-22c8-780b-af2f-9e4a63ff2734/VintedAppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 1076272,
-      "change": "=",
-      "change_val": 0
-    },
-    {
       "rank": 9,
-      "app_id": "1500855883",
-      "app_name": "CapCut: Video & Photo Editor",
-      "developer": "Bytedance Pte. Ltd",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/5d/1c/725d1c54-a7c4-931a-8728-b78120a643d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 1130372,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 10,
-      "app_id": "1089294040",
-      "app_name": "Capital One Shopping: Save Now",
-      "developer": "Wikibuy, LLC",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/fe/04/e0fe040c-a564-5942-03e6-4b45ebf2077e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 1778185,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 11,
-      "app_id": "6767364919",
-      "app_name": "Trump Accounts: Official App",
-      "developer": "U.S. Department of the Treasury",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/e2/29/4ae229c9-3063-0d72-134e-6896941b4e69/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 65055,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 12,
       "app_id": "6447582581",
       "app_name": "Netflix Game Controller",
       "developer": "Netflix, Inc.",
@@ -142,8 +106,44 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 298667,
-      "change": "-3",
-      "change_val": -3
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 10,
+      "app_id": "1500855883",
+      "app_name": "CapCut: Video & Photo Editor",
+      "developer": "Bytedance Pte. Ltd",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/5d/1c/725d1c54-a7c4-931a-8728-b78120a643d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 1130372,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 11,
+      "app_id": "1089294040",
+      "app_name": "Capital One Shopping: Save Now",
+      "developer": "Wikibuy, LLC",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/fe/04/e0fe040c-a564-5942-03e6-4b45ebf2077e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 1778185,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 12,
+      "app_id": "6767364919",
+      "app_name": "Trump Accounts: Official App",
+      "developer": "U.S. Department of the Treasury",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/e2/29/4ae229c9-3063-0d72-134e-6896941b4e69/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 65055,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 13,
@@ -159,18 +159,6 @@
     },
     {
       "rank": 14,
-      "app_id": "284815942",
-      "app_name": "Google",
-      "developer": "Google",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/46/ba/b846ba8e-5fec-0db3-290f-d779a78f016d/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 5539617,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 15,
       "app_id": "338137227",
       "app_name": "Walmart: Shopping & Savings",
       "developer": "Walmart",
@@ -178,8 +166,20 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 19641730,
-      "change": "+2",
-      "change_val": 2
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 15,
+      "app_id": "284815942",
+      "app_name": "Google",
+      "developer": "Google",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/46/ba/b846ba8e-5fec-0db3-290f-d779a78f016d/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 5539617,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 16,
@@ -202,43 +202,43 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 547211,
-      "change": "+2",
-      "change_val": 2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 18,
-      "app_id": "6800382207",
-      "app_name": "DFAS myPay",
-      "developer": "Defense Finance & Accounting Service",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/57/49/375749e0-f4b9-b6eb-fb8a-fe60a6f23251/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "app_id": "6817187484",
+      "app_name": "Untraced: Find the Suspect",
+      "developer": "XUAN TUNG NGO",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/90/ff/d190ffd1-8c5d-115d-368b-78aff71666ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 3.6,
-      "rating_count": 94,
-      "change": "-4",
-      "change_val": -4
+      "rating": 4.7,
+      "rating_count": 7137,
+      "change": "new",
+      "change_val": 0
     },
     {
       "rank": 19,
-      "app_id": "6768593043",
-      "app_name": "BlinkDrama - HD Short Dramas",
-      "developer": "Atlas Ventures Culture & Technology Limited",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/c7/ed/7bc7ed36-277e-3b36-f54a-fb06f53b9af2/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
+      "app_id": "719972451",
+      "app_name": "DoorDash: Food, Grocery, More",
+      "developer": "DoorDash, Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/1a/e4/ad1ae464-b522-cc08-6b52-eed301c8d23e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
-      "rating_count": 35899,
-      "change": "-1",
-      "change_val": -1
+      "rating_count": 23910069,
+      "change": "new",
+      "change_val": 0
     },
     {
       "rank": 20,
-      "app_id": "310633997",
-      "app_name": "WhatsApp",
-      "developer": "WhatsApp Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/2f/43/232f435a-134a-6d3c-19c4-89b50bf25852/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/100x100bb.png",
+      "app_id": "384830320",
+      "app_name": "Life360: Family Safety & GPS",
+      "developer": "Life360",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/d0/a1/c5d0a181-ee38-63dd-afe4-ee2a349ac220/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.7,
-      "rating_count": 19171880,
-      "change": "=",
+      "rating": 4.8,
+      "rating_count": 3192001,
+      "change": "new",
       "change_val": 0
     }
   ]

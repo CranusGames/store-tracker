@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "rankings": [
     {
       "rank": 1,
@@ -82,11 +82,23 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 1943303,
-      "change": "+2",
-      "change_val": 2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 8,
+      "app_id": "6838123861",
+      "app_name": "Galeri Simülatörü",
+      "developer": "ArcByte Interactive",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/a6/10/96a61030-a0e8-2b33-30f8-3a4b0807049c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 2201,
+      "change": "+4",
+      "change_val": 4
+    },
+    {
+      "rank": 9,
       "app_id": "6837317440",
       "app_name": "Mesai: Istanbul Delivery",
       "developer": "IBRAHIM OZCAN",
@@ -98,7 +110,7 @@
       "change_val": -1
     },
     {
-      "rank": 9,
+      "rank": 10,
       "app_id": "1617391485",
       "app_name": "Block Blast!",
       "developer": "Hungry Studio",
@@ -110,43 +122,7 @@
       "change_val": -1
     },
     {
-      "rank": 10,
-      "app_id": "6740699102",
-      "app_name": "Hole It 3D",
-      "developer": "SUPERSONIC STUDIOS LTD",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/51/c2/d451c25f-9e58-9c72-5fb7-9319832f55ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 3219,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
       "rank": 11,
-      "app_id": "512939461",
-      "app_name": "Subway Surfers",
-      "developer": "Sybo Games ApS",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/bf/10/4cbf1024-3a28-cb55-3074-910201b14456/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 352646,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 12,
-      "app_id": "6838123861",
-      "app_name": "Galeri Simülatörü",
-      "developer": "ArcByte Interactive",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/a6/10/96a61030-a0e8-2b33-30f8-3a4b0807049c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 2201,
-      "change": "-2",
-      "change_val": -2
-    },
-    {
-      "rank": 13,
       "app_id": "6840003543",
       "app_name": "Bi Çay?: Çay Ocağı Simülatörü",
       "developer": "ARCINTL",
@@ -154,23 +130,11 @@
       "installs": "",
       "rating": 4.0,
       "rating_count": 882,
-      "change": "+6",
-      "change_val": 6
+      "change": "+2",
+      "change_val": 2
     },
     {
-      "rank": 14,
-      "app_id": "6823609114",
-      "app_name": "Island 17: Merge & Build",
-      "developer": "Erdi Yapim Filmcilik Limited Sirketi",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/90/77/23907713-a059-c121-f009-13811b8068b5/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 2766,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 15,
+      "rank": 12,
       "app_id": "6746743297",
       "app_name": "Bus Fever Party!",
       "developer": "Lumi Games",
@@ -178,11 +142,35 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 3294,
-      "change": "=",
-      "change_val": 0
+      "change": "+3",
+      "change_val": 3
     },
     {
-      "rank": 16,
+      "rank": 13,
+      "app_id": "6740699102",
+      "app_name": "Hole It 3D",
+      "developer": "SUPERSONIC STUDIOS LTD",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/51/c2/d451c25f-9e58-9c72-5fb7-9319832f55ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 3219,
+      "change": "-3",
+      "change_val": -3
+    },
+    {
+      "rank": 14,
+      "app_id": "512939461",
+      "app_name": "Subway Surfers",
+      "developer": "Sybo Games ApS",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/bf/10/4cbf1024-3a28-cb55-3074-910201b14456/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 352646,
+      "change": "-3",
+      "change_val": -3
+    },
+    {
+      "rank": 15,
       "app_id": "1330123889",
       "app_name": "PUBG MOBILE",
       "developer": "Tencent Mobile International Limited",
@@ -190,11 +178,35 @@
       "installs": "",
       "rating": 4.2,
       "rating_count": 706857,
-      "change": "=",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 16,
+      "app_id": "6755455500",
+      "app_name": "Hollywood Merge",
+      "developer": "VoyagerOne",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/e8/f0/dbe8f04e-e172-a8ee-6142-9e6b9cc01b9d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 6863,
+      "change": "+3",
+      "change_val": 3
     },
     {
       "rank": 17,
+      "app_id": "6823609114",
+      "app_name": "Island 17: Merge & Build",
+      "developer": "Erdi Yapim Filmcilik Limited Sirketi",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/90/77/23907713-a059-c121-f009-13811b8068b5/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 2766,
+      "change": "-3",
+      "change_val": -3
+    },
+    {
+      "rank": 18,
       "app_id": "1531842415",
       "app_name": "Super Bear Adventure",
       "developer": "Earthkwak Games",
@@ -202,11 +214,11 @@
       "installs": "",
       "rating": 4.2,
       "rating_count": 23812,
-      "change": "-3",
-      "change_val": -3
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 18,
+      "rank": 19,
       "app_id": "1117270703",
       "app_name": "eFootball™",
       "developer": "KONAMI",
@@ -218,18 +230,6 @@
       "change_val": -1
     },
     {
-      "rank": 19,
-      "app_id": "6755455500",
-      "app_name": "Hollywood Merge",
-      "developer": "VoyagerOne",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/e8/f0/dbe8f04e-e172-a8ee-6142-9e6b9cc01b9d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 6863,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
       "rank": 20,
       "app_id": "6840443674",
       "app_name": "Grandma: Black Sea",
@@ -238,8 +238,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 4367,
-      "change": "-2",
-      "change_val": -2
+      "change": "=",
+      "change_val": 0
     }
   ]
 }
