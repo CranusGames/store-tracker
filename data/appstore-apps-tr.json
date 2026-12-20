@@ -51,18 +51,6 @@
     },
     {
       "rank": 5,
-      "app_id": "6477489729",
-      "app_name": "Google Gemini",
-      "developer": "Google",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/ff/21/fdff21b4-b14d-f50b-98c8-e8118f6536e2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 545050,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 6,
       "app_id": "6514312894",
       "app_name": "FlickReels - AI Story & Drama",
       "developer": "FARSUN PTE. LTD.",
@@ -70,8 +58,20 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 2852,
-      "change": "+3",
-      "change_val": 3
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 6,
+      "app_id": "6477489729",
+      "app_name": "Google Gemini",
+      "developer": "Google",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/ff/21/fdff21b4-b14d-f50b-98c8-e8118f6536e2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 545050,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 7,
@@ -82,23 +82,11 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 1374708,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 8,
-      "app_id": "6463031298",
-      "app_name": "Trendyol Go: Food & Groceries",
-      "developer": "TYG TURKEY ELEKTRONIK TICARET HIZMETLERI VE YATIRIMLARI ANONIM SIRKETI",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/c9/27/31c9274e-b4db-3607-0e9b-63e5fa02eb33/AppIconV2-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 449765,
-      "change": "-2",
-      "change_val": -2
-    },
-    {
-      "rank": 9,
       "app_id": "6821907819",
       "app_name": "Shell Türkiye",
       "developer": "SHELL & TURCAS PETROL ANONIM SIRKETI",
@@ -106,8 +94,20 @@
       "installs": "",
       "rating": 3.1,
       "rating_count": 187,
-      "change": "-2",
-      "change_val": -2
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 9,
+      "app_id": "6463031298",
+      "app_name": "Trendyol Go: Food & Groceries",
+      "developer": "TYG TURKEY ELEKTRONIK TICARET HIZMETLERI VE YATIRIMLARI ANONIM SIRKETI",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/c9/27/31c9274e-b4db-3607-0e9b-63e5fa02eb33/AppIconV2-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 449765,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 10,
@@ -123,30 +123,6 @@
     },
     {
       "rank": 11,
-      "app_id": "6445905219",
-      "app_name": "DramaBox - Stream Drama Shorts",
-      "developer": "STORYMATRIX PTE. LTD.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/f8/44/99f844a9-6a38-2397-5c6b-eb9c8974d81c/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 15411,
-      "change": "+2",
-      "change_val": 2
-    },
-    {
-      "rank": 12,
-      "app_id": "472650686",
-      "app_name": "Yandex Go: Taxi Food Delivery",
-      "developer": "Mikromobilnost doo",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/8d/59/558d59f3-18f9-44a5-a195-8cd45502a5ea/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 181908,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 13,
       "app_id": "585027354",
       "app_name": "Google Maps",
       "developer": "Google",
@@ -154,11 +130,59 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 178633,
-      "change": "+1",
-      "change_val": 1
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 12,
+      "app_id": "6445905219",
+      "app_name": "DramaBox - Stream Drama Shorts",
+      "developer": "STORYMATRIX PTE. LTD.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/f8/44/99f844a9-6a38-2397-5c6b-eb9c8974d81c/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 15411,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 13,
+      "app_id": "1364478029",
+      "app_name": "Kahve Dünyası – Çekirdek Kazan",
+      "developer": "Altınkılıçlar Kahve Kakao Ürünleri Ticaret Ve Sanayi A.Ş.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/6b/82/2f6b8222-304e-5c56-60a2-9ddacac680f6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 6015,
+      "change": "new",
+      "change_val": 0
     },
     {
       "rank": 14,
+      "app_id": "6670430706",
+      "app_name": "DramaWave - Dramas & Reels",
+      "developer": "SKYWORK AI PTE LTD",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/4a/a9/d64aa902-830f-4a54-29d1-daa7226c7944/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 35702,
+      "change": "+4",
+      "change_val": 4
+    },
+    {
+      "rank": 15,
+      "app_id": "472650686",
+      "app_name": "Yandex Go: Taxi Food Delivery",
+      "developer": "Mikromobilnost doo",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/8d/59/558d59f3-18f9-44a5-a195-8cd45502a5ea/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 181908,
+      "change": "-3",
+      "change_val": -3
+    },
+    {
+      "rank": 16,
       "app_id": "1644664646",
       "app_name": "A101: Tek Uygulama",
       "developer": "YENİ MAĞAZACILIK ANONİM ŞİRKETİ",
@@ -170,7 +194,19 @@
       "change_val": -2
     },
     {
-      "rank": 15,
+      "rank": 17,
+      "app_id": "6840418598",
+      "app_name": "Memur Atamaları: Kamu İlanları",
+      "developer": "FURKAN HASAN OSMANOGLU",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/59/53/e65953f7-3932-3bd2-0b38-1c14ee74575a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 5,
+      "rating_count": 8,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 18,
       "app_id": "1636235979",
       "app_name": "ReelShort - Stream Drama & TV",
       "developer": "NewLeaf Publishing",
@@ -178,23 +214,11 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 23463,
-      "change": "+1",
-      "change_val": 1
+      "change": "-3",
+      "change_val": -3
     },
     {
-      "rank": 16,
-      "app_id": "373034841",
-      "app_name": "Yemeksepeti: Food & Grocery",
-      "developer": "YEMEK SEPETI ELEKTRONIK ILETISIM PERAKENDE GIDA LOJISTIK ANONIM SIRKETI",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ac/4a/cfac4adc-43b1-b9f1-5d9c-a89c3b2b4a12/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 1918602,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 17,
+      "rank": 19,
       "app_id": "6756537243",
       "app_name": "KPSS SınavBank : AGS & ÖABT",
       "developer": "Sehmus Acar",
@@ -202,44 +226,20 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 12044,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 18,
-      "app_id": "6670430706",
-      "app_name": "DramaWave - Dramas & Reels",
-      "developer": "SKYWORK AI PTE LTD",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/4a/a9/d64aa902-830f-4a54-29d1-daa7226c7944/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 35702,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 19,
-      "app_id": "1454358771",
-      "app_name": "MARTI: TAG & Scooter",
-      "developer": "MARTİ TEKNOLOJİ LİMİTED ŞİRKETİ",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/9c/27/5d9c274c-76cf-7ab0-001d-d8b5565ad63c/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 428486,
-      "change": "-1",
-      "change_val": -1
+      "change": "-2",
+      "change_val": -2
     },
     {
       "rank": 20,
-      "app_id": "6738967378",
-      "app_name": "Edits: Video Editor",
-      "developer": "Instagram, Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/85/7c/ff857ca7-271c-d38f-f33f-b755186da2a6/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "app_id": "373034841",
+      "app_name": "Yemeksepeti: Food & Grocery",
+      "developer": "YEMEK SEPETI ELEKTRONIK ILETISIM PERAKENDE GIDA LOJISTIK ANONIM SIRKETI",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ac/4a/cfac4adc-43b1-b9f1-5d9c-a89c3b2b4a12/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.7,
-      "rating_count": 22368,
-      "change": "=",
-      "change_val": 0
+      "rating": 4.6,
+      "rating_count": 1918602,
+      "change": "-4",
+      "change_val": -4
     }
   ]
 }
