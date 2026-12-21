@@ -10,7 +10,7 @@
       "installs": "",
       "rating": 3.9,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
@@ -22,7 +22,7 @@
       "installs": "",
       "rating": 4.1,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
@@ -34,7 +34,7 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
@@ -46,7 +46,7 @@
       "installs": "",
       "rating": 3.5,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
@@ -58,35 +58,11 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 6,
-      "app_id": "com.openai.chatgpt",
-      "app_name": "ChatGPT",
-      "developer": "OpenAI",
-      "icon_url": "https://play-lh.googleusercontent.com/T9J8e9oxxPd600j_KPM4KK2GHfNpUpGBdTy8lHPXBXpOUfGusRuZXj0UMgFNrP8we6LVt9V-AibEgcLootE6VK4",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 7,
-      "app_id": "com.truecaller",
-      "app_name": "Truecaller: Spam Call Blocker",
-      "developer": "Truecaller",
-      "icon_url": "https://play-lh.googleusercontent.com/kVMxXC3fV4cyG56MZunYS2-HYaHh3eM3YTWoDbYaN5-G9xIU2k235hHVQmRrm79tzBSzt0cZ6GsBbzGzGbbMwg",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 8,
       "app_id": "com.apple.android.music",
       "app_name": "Apple Music",
       "developer": "Apple",
@@ -94,17 +70,41 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 0,
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 7,
+      "app_id": "com.walmart.android",
+      "app_name": "Walmart: Shopping & Savings",
+      "developer": "Walmart",
+      "icon_url": "https://play-lh.googleusercontent.com/1elS7Hmbe7i-1ukmh-MiaHo6U9xrLyxZtUoKNngyv_OrwLmoJCQWKg2_QWgbyEm6xChr_X6PgRBxITIc5kToHkg",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 0,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 8,
+      "app_id": "com.starmakerinteractive.starmaker",
+      "app_name": "StarMaker: Sing Karaoke Songs",
+      "developer": "SKYWORK AI PTE. LTD.",
+      "icon_url": "https://play-lh.googleusercontent.com/fcFo4Yt5XaiKetmDIjbx0C2IiJT1lNzRvqBrEO4LbgQB_jYJksaNwvvLvWltJAuBCPprCmPEwTpbrJl_6TEOlXM",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 0,
       "change": "new",
       "change_val": 0
     },
     {
       "rank": 9,
-      "app_id": "com.facebook.katana",
-      "app_name": "Facebook",
-      "developer": "Meta Platforms, Inc.",
-      "icon_url": "https://play-lh.googleusercontent.com/12KEJDhgk6oyE1VgmfCuFzFrQripZ_endElbvEhU1rZawQgV3RI-v3II8fDslI1sdC_WKBkmtxS3jxuIihk33Q",
+      "app_id": "pilatesworkout.yogaworkout.loseweight.workoutapps",
+      "app_name": "Pilates Workout at Home",
+      "developer": "EZ Health",
+      "icon_url": "https://play-lh.googleusercontent.com/pAbFSO33gOnVR-s9Y0b-2DKh0B0SxA5SR1b-X66E75QEzDDwMQk0ySd9QhczUbV76RzxS4AAa9sk9e-6T3TSbeg",
       "installs": "",
-      "rating": 4.6,
+      "rating": 4.7,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
@@ -118,23 +118,35 @@
       "installs": "",
       "rating": 4.1,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 11,
-      "app_id": "com.cbs.app",
-      "app_name": "Paramount+",
-      "developer": "CBS Interactive, Inc.",
-      "icon_url": "https://play-lh.googleusercontent.com/k1l4W88OoOaTutOXjcZFAYaDWixhb9CDH3CyexsrtSYDFPbGr05qDsDNE6FTx2uDTM9SexZGfc9S6wHyqZF8Uw8",
+      "app_id": "com.facebook.katana",
+      "app_name": "Facebook",
+      "developer": "Meta Platforms, Inc.",
+      "icon_url": "https://play-lh.googleusercontent.com/12KEJDhgk6oyE1VgmfCuFzFrQripZ_endElbvEhU1rZawQgV3RI-v3II8fDslI1sdC_WKBkmtxS3jxuIihk33Q",
       "installs": "",
-      "rating": 4.1,
+      "rating": 4.6,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "-2",
+      "change_val": -2
     },
     {
       "rank": 12,
+      "app_id": "com.truecaller",
+      "app_name": "Truecaller: Spam Call Blocker",
+      "developer": "Truecaller",
+      "icon_url": "https://play-lh.googleusercontent.com/kVMxXC3fV4cyG56MZunYS2-HYaHh3eM3YTWoDbYaN5-G9xIU2k235hHVQmRrm79tzBSzt0cZ6GsBbzGzGbbMwg",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 0,
+      "change": "-5",
+      "change_val": -5
+    },
+    {
+      "rank": 13,
       "app_id": "com.whatsapp.w4b",
       "app_name": "WhatsApp Business",
       "developer": "WhatsApp LLC",
@@ -142,75 +154,15 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 13,
-      "app_id": "com.discord",
-      "app_name": "Discord - Talk, Play, Hang Out",
-      "developer": "Discord Inc.",
-      "icon_url": "https://play-lh.googleusercontent.com/w2DdjDHGSj3DQElQQM0_J3PsNsALS-WD3CBeH0aXOYceR-F3aT02gFonhoFzz-Tc9ec8Dx9cLqh48-tzIFcP",
-      "installs": "",
-      "rating": 4.3,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 14,
-      "app_id": "cn.wps.moffice_eng",
-      "app_name": "WPS Office-PDF, Word, Sheet",
-      "developer": "WPS SOFTWARE PTE. LTD.",
-      "icon_url": "https://play-lh.googleusercontent.com/IrviqpGmCduI8CYHUyUVPa2V4a8e1FOxO8tYCUUvaYSHGhih4BdPyjtInBf8SZokbpT6-NImQP6-BM2rQu_UgA",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 15,
-      "app_id": "ai.note.notepad.memo.journal.freenote",
-      "app_name": "Freenotes - Notes Taking & PDF",
-      "developer": "Freenotes Inc",
-      "icon_url": "https://play-lh.googleusercontent.com/64-ooxh5sssePwSeHT2Sxbr1t1R7vrI28sp5WNA5EaB9EYFRI1KoUUlk7fCbY2tn6C53gpXxs9ZG9mqpHAsURg",
-      "installs": "",
-      "rating": 4.0,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 16,
-      "app_id": "com.ss.android.tt.creator",
-      "app_name": "TikTok Studio",
-      "developer": "TikTok Pte. Ltd.",
-      "icon_url": "https://play-lh.googleusercontent.com/IKt9PFmV1dzLC1oQ2MtM1Hf6fDp3XMsr3aW2SiyVnKx8Mzf1hmA-QvBBm8IgNNJTj-ASprZo0x77sCtlPvUFt84",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 17,
-      "app_id": "com.storymatrix.drama",
-      "app_name": "DramaBox - Stream Drama Shorts",
-      "developer": "STORYMATRIX",
-      "icon_url": "https://play-lh.googleusercontent.com/GGi0g65ySR86svFuxny2J2FgfkTZuFlJcftmeAZ_bZ7sM86XfwUNL1h9omSyoRKha1c1-_BoFkUbyJz2VSXI",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 18,
-      "app_id": "com.zzkko",
-      "app_name": "SHEIN-Shopping Online",
-      "developer": "Roadget Business PTE. LTD.",
-      "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphaugTROo5z1rtXn9TrUphTqcvKJBsqi8YiIXYjSjQdO8Ux7FoV-vbkg5GmdAMQ4fNVq5EVR7wgD_LbRis11De48KNhpuc0",
+      "app_id": "com.education.android.h.intelligence",
+      "app_name": "Gauth: AI Study Companion",
+      "developer": "GauthTech Pte. Ltd.",
+      "icon_url": "https://play-lh.googleusercontent.com/SKrS44-rkgMEf8bQbukXbaTlV8ia7EwixIdWDbAG90AxzZoPv6xbj7S-80rB3r03nUYVfKrMe1EshJSOeCcC8g",
       "installs": "",
       "rating": 4.8,
       "rating_count": 0,
@@ -218,28 +170,76 @@
       "change_val": 0
     },
     {
-      "rank": 19,
-      "app_id": "com.audible.application",
-      "app_name": "Audible: Audiobooks & Podcasts",
-      "developer": "Audible, Inc.",
-      "icon_url": "https://play-lh.googleusercontent.com/LrA0bv-RgOlwONOM-yNHiQQJncEsOlQCLjMEOQTMNUw1gbbLBq92gVcr3SSoVNl5WKFw-3JeJFaKWVcYYvE6",
+      "rank": 15,
+      "app_id": "com.zzkko",
+      "app_name": "SHEIN-Shopping Online",
+      "developer": "Roadget Business PTE. LTD.",
+      "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphaugTROo5z1rtXn9TrUphTqcvKJBsqi8YiIXYjSjQdO8Ux7FoV-vbkg5GmdAMQ4fNVq5EVR7wgD_LbRis11De48KNhpuc0",
       "installs": "",
-      "rating": 4.6,
+      "rating": 4.8,
+      "rating_count": 0,
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 16,
+      "app_id": "com.camerasideas.instashot",
+      "app_name": "Video Editor & Maker - InShot",
+      "developer": "InShot Video Editor",
+      "icon_url": "https://play-lh.googleusercontent.com/SwG0XbEyZC-fh5codVCcC1c-Vw6G-Ap7BDLPO5LYgeGPaYYBzPFcGgfIllbo-uS63gB2hPbFCFEb-YB4bW5OEg",
+      "installs": "",
+      "rating": 4.8,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
     },
     {
-      "rank": 20,
-      "app_id": "com.crunchyroll.crunchyroid",
-      "app_name": "Crunchyroll: Anime Streaming",
-      "developer": "Crunchyroll, LLC",
-      "icon_url": "https://play-lh.googleusercontent.com/FUEOotGzxEZqItvGGov0YBiOhZBCACxCM6kF37OtpWrCG9H6EyxSeY2G8PDXQGueLxlxtL3Xr0fbkvXaQ67NLg",
+      "rank": 17,
+      "app_id": "cn.wps.moffice_eng",
+      "app_name": "WPS Office-PDF, Word, Sheet",
+      "developer": "WPS SOFTWARE PTE. LTD.",
+      "icon_url": "https://play-lh.googleusercontent.com/IrviqpGmCduI8CYHUyUVPa2V4a8e1FOxO8tYCUUvaYSHGhih4BdPyjtInBf8SZokbpT6-NImQP6-BM2rQu_UgA",
       "installs": "",
-      "rating": 4.7,
+      "rating": 4.4,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "-3",
+      "change_val": -3
+    },
+    {
+      "rank": 18,
+      "app_id": "com.discord",
+      "app_name": "Discord - Talk, Play, Hang Out",
+      "developer": "Discord Inc.",
+      "icon_url": "https://play-lh.googleusercontent.com/w2DdjDHGSj3DQElQQM0_J3PsNsALS-WD3CBeH0aXOYceR-F3aT02gFonhoFzz-Tc9ec8Dx9cLqh48-tzIFcP",
+      "installs": "",
+      "rating": 4.3,
+      "rating_count": 0,
+      "change": "-5",
+      "change_val": -5
+    },
+    {
+      "rank": 19,
+      "app_id": "com.openai.chatgpt",
+      "app_name": "ChatGPT",
+      "developer": "OpenAI",
+      "icon_url": "https://play-lh.googleusercontent.com/T9J8e9oxxPd600j_KPM4KK2GHfNpUpGBdTy8lHPXBXpOUfGusRuZXj0UMgFNrP8we6LVt9V-AibEgcLootE6VK4",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 0,
+      "change": "-13",
+      "change_val": -13
+    },
+    {
+      "rank": 20,
+      "app_id": "ai.note.notepad.memo.journal.freenote",
+      "app_name": "Freenotes - Notes Taking & PDF",
+      "developer": "Freenotes Inc",
+      "icon_url": "https://play-lh.googleusercontent.com/64-ooxh5sssePwSeHT2Sxbr1t1R7vrI28sp5WNA5EaB9EYFRI1KoUUlk7fCbY2tn6C53gpXxs9ZG9mqpHAsURg",
+      "installs": "",
+      "rating": 4.0,
+      "rating_count": 0,
+      "change": "-5",
+      "change_val": -5
     }
   ]
 }
