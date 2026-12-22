@@ -22,8 +22,8 @@
       "installs": "",
       "rating": 4.3,
       "rating_count": 16389,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 3,
@@ -34,8 +34,8 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 16823,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 4,
@@ -82,8 +82,8 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 2934,
-      "change": "+3",
-      "change_val": 3
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 8,
@@ -94,11 +94,23 @@
       "installs": "",
       "rating": 3.9,
       "rating_count": 4214,
+      "change": "=",
+      "change_val": 0
+    },
+    {
+      "rank": 9,
+      "app_id": "1500855883",
+      "app_name": "CapCut: Video & Photo Editor",
+      "developer": "Bytedance Pte. Ltd",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/48/2d/d4482d7c-f7a5-766b-2a1f-44eca137af13/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 94591,
       "change": "+1",
       "change_val": 1
     },
     {
-      "rank": 9,
+      "rank": 10,
       "app_id": "6463031298",
       "app_name": "Trendyol Go: Food & Groceries",
       "developer": "TYG TURKEY ELEKTRONIK TICARET HIZMETLERI VE YATIRIMLARI ANONIM SIRKETI",
@@ -106,35 +118,11 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 454486,
-      "change": "-2",
-      "change_val": -2
-    },
-    {
-      "rank": 10,
-      "app_id": "1500855883",
-      "app_name": "CapCut: Video & Photo Editor",
-      "developer": "Bytedance Pte. Ltd",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/5d/1c/725d1c54-a7c4-931a-8728-b78120a643d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 94591,
-      "change": "+2",
-      "change_val": 2
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 11,
-      "app_id": "1364478029",
-      "app_name": "Kahve Dünyası – Çekirdek Kazan",
-      "developer": "Altınkılıçlar Kahve Kakao Ürünleri Ticaret Ve Sanayi A.Ş.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/6b/82/2f6b8222-304e-5c56-60a2-9ddacac680f6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 6022,
-      "change": "-3",
-      "change_val": -3
-    },
-    {
-      "rank": 12,
       "app_id": "6821907819",
       "app_name": "Shell Türkiye",
       "developer": "SHELL & TURCAS PETROL ANONIM SIRKETI",
@@ -142,6 +130,18 @@
       "installs": "",
       "rating": 3.1,
       "rating_count": 195,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 12,
+      "app_id": "1364478029",
+      "app_name": "Kahve Dünyası – Çekirdek Kazan",
+      "developer": "Altınkılıçlar Kahve Kakao Ürünleri Ticaret Ve Sanayi A.Ş.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/6b/82/2f6b8222-304e-5c56-60a2-9ddacac680f6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 6022,
       "change": "-1",
       "change_val": -1
     },
@@ -154,8 +154,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 547945,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 14,
@@ -166,8 +166,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 1971661,
-      "change": "+3",
-      "change_val": 3
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 15,
@@ -178,11 +178,23 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 178744,
-      "change": "-2",
-      "change_val": -2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 16,
+      "app_id": "472650686",
+      "app_name": "Yandex Go: Taxi Food Delivery",
+      "developer": "Mikromobilnost doo",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/8d/59/558d59f3-18f9-44a5-a195-8cd45502a5ea/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 183167,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 17,
       "app_id": "373034841",
       "app_name": "Yemeksepeti: Food & Grocery",
       "developer": "YEMEK SEPETI ELEKTRONIK ILETISIM PERAKENDE GIDA LOJISTIK ANONIM SIRKETI",
@@ -194,18 +206,6 @@
       "change_val": -1
     },
     {
-      "rank": 17,
-      "app_id": "472650686",
-      "app_name": "Yandex Go: Taxi Food Delivery",
-      "developer": "Mikromobilnost doo",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/8d/59/558d59f3-18f9-44a5-a195-8cd45502a5ea/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 183167,
-      "change": "+2",
-      "change_val": 2
-    },
-    {
       "rank": 18,
       "app_id": "6738967378",
       "app_name": "Edits: Video Editor",
@@ -214,7 +214,7 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 22509,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
@@ -226,20 +226,20 @@
       "installs": "",
       "rating": 3.3,
       "rating_count": 9820,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 20,
-      "app_id": "1644664646",
-      "app_name": "A101: Tek Uygulama",
-      "developer": "YENİ MAĞAZACILIK ANONİM ŞİRKETİ",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/dc/f0/54dcf003-bad7-9eb2-ba07-a423336ad8f2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "app_id": "6825611661",
+      "app_name": "Google Antigravity",
+      "developer": "Google",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/d3/14/fdd31434-e5f3-08fa-eb59-f39ab460125c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.5,
-      "rating_count": 23347,
-      "change": "-2",
-      "change_val": -2
+      "rating": 0,
+      "rating_count": 0,
+      "change": "new",
+      "change_val": 0
     }
   ]
 }

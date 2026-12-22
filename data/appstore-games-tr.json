@@ -34,8 +34,8 @@
       "installs": "",
       "rating": 3,
       "rating_count": 9,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 4,
@@ -46,8 +46,8 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 3941,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 5,
@@ -70,8 +70,8 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 1943609,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 7,
@@ -82,20 +82,20 @@
       "installs": "",
       "rating": 4.0,
       "rating_count": 979,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 8,
       "app_id": "6746743297",
       "app_name": "Bus Fever Party!",
       "developer": "Lumi Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/09/67/1b096730-8c59-87b0-4a93-cdfa573f962c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/cd/27/83cd2789-dde0-e7f1-d134-b128d8c697cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.5,
       "rating_count": 3349,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 9,
@@ -106,20 +106,20 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 63328,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 10,
-      "app_id": "6449182990",
-      "app_name": "Hırtiye Simulator : Oto Yıkama",
-      "developer": "Ugur lker Kar",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/0b/3e/a10b3e15-262e-76c9-43a2-0e02110e9db0/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "app_id": "6838203800",
+      "app_name": "Yarn Sort Craze!",
+      "developer": "Brave HK Limited",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/3e/38/063e3870-2e77-c5fb-0a4b-6f1f24b343fb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 3.4,
-      "rating_count": 5,
-      "change": "+8",
-      "change_val": 8
+      "rating": 4.6,
+      "rating_count": 41,
+      "change": "+3",
+      "change_val": 3
     },
     {
       "rank": 11,
@@ -130,8 +130,8 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 2252,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 12,
@@ -142,20 +142,20 @@
       "installs": "",
       "rating": 4.4,
       "rating_count": 3322,
-      "change": "+3",
-      "change_val": 3
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 13,
-      "app_id": "6838203800",
-      "app_name": "Yarn Sort Craze!",
-      "developer": "Brave HK Limited",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/3e/38/063e3870-2e77-c5fb-0a4b-6f1f24b343fb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "6449182990",
+      "app_name": "Hırtiye Simulator : Oto Yıkama",
+      "developer": "Ugur lker Kar",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/0b/3e/a10b3e15-262e-76c9-43a2-0e02110e9db0/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
       "installs": "",
-      "rating": 4.6,
-      "rating_count": 41,
-      "change": "=",
-      "change_val": 0
+      "rating": 3.4,
+      "rating_count": 5,
+      "change": "-3",
+      "change_val": -3
     },
     {
       "rank": 14,
@@ -166,23 +166,11 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 108027,
-      "change": "-3",
-      "change_val": -3
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 15,
-      "app_id": "6755455500",
-      "app_name": "Hollywood Merge",
-      "developer": "VoyagerOne",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/e8/f0/dbe8f04e-e172-a8ee-6142-9e6b9cc01b9d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 7027,
-      "change": "-3",
-      "change_val": -3
-    },
-    {
-      "rank": 16,
       "app_id": "512939461",
       "app_name": "Subway Surfers",
       "developer": "Sybo Games ApS",
@@ -190,8 +178,20 @@
       "installs": "",
       "rating": 4.4,
       "rating_count": 353079,
-      "change": "-2",
-      "change_val": -2
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 16,
+      "app_id": "6755455500",
+      "app_name": "Hollywood Merge",
+      "developer": "VoyagerOne",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/e8/f0/dbe8f04e-e172-a8ee-6142-9e6b9cc01b9d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 7027,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 17,
@@ -202,11 +202,23 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 4883,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 18,
+      "app_id": "6756782953",
+      "app_name": "LegitLaser: AR Laser Tag",
+      "developer": "NoMail",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/99/eb/6f99eb0e-7d86-fbeb-2ba4-a0ca1b907e2f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4,
+      "rating_count": 1,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 19,
       "app_id": "1330123889",
       "app_name": "PUBG MOBILE",
       "developer": "Tencent Mobile International Limited",
@@ -216,18 +228,6 @@
       "rating_count": 707200,
       "change": "-1",
       "change_val": -1
-    },
-    {
-      "rank": 19,
-      "app_id": "6756782953",
-      "app_name": "LegitLaser: AR Laser Tag",
-      "developer": "NoMail",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/99/eb/6f99eb0e-7d86-fbeb-2ba4-a0ca1b907e2f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4,
-      "rating_count": 1,
-      "change": "new",
-      "change_val": 0
     },
     {
       "rank": 20,
