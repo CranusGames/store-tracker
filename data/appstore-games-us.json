@@ -39,6 +39,18 @@
     },
     {
       "rank": 4,
+      "app_id": "6849102977",
+      "app_name": "Light Wars AR Laser Tag Party",
+      "developer": "MagicLabSolutions",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.2,
+      "rating_count": 24,
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 5,
       "app_id": "6797715356",
       "app_name": "Base Demolish",
       "developer": "Voodoo",
@@ -46,11 +58,11 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 9558,
-      "change": "+1",
-      "change_val": 1
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 5,
+      "rank": 6,
       "app_id": "329218549",
       "app_name": "Chess.com - Play and Learn",
       "developer": "Chess.com",
@@ -62,18 +74,6 @@
       "change_val": -1
     },
     {
-      "rank": 6,
-      "app_id": "6849102977",
-      "app_name": "Light Wars AR Laser Tag Party",
-      "developer": "MagicLabSolutions",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.2,
-      "rating_count": 24,
-      "change": "+7",
-      "change_val": 7
-    },
-    {
       "rank": 7,
       "app_id": "6812166638",
       "app_name": "Sort Streak: Color Puzzle",
@@ -82,8 +82,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 90328,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 8,
@@ -94,8 +94,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 798326,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 9,
@@ -130,11 +130,23 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 1890309,
-      "change": "-3",
-      "change_val": -3
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 12,
+      "app_id": "6744975195",
+      "app_name": "Sled Surfers",
+      "developer": "Crazy Labs",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/71/fb/7971fbb7-fd91-b674-0ad4-e165b1346a59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 108030,
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 13,
       "app_id": "6818054527",
       "app_name": "Slice Away! - Physics Puzzle",
       "developer": "Pickcel Games",
@@ -146,7 +158,7 @@
       "change_val": -1
     },
     {
-      "rank": 13,
+      "rank": 14,
       "app_id": "6746743297",
       "app_name": "Bus Fever Party!",
       "developer": "Lumi Games",
@@ -156,18 +168,6 @@
       "rating_count": 41386,
       "change": "-1",
       "change_val": -1
-    },
-    {
-      "rank": 14,
-      "app_id": "6744975195",
-      "app_name": "Sled Surfers",
-      "developer": "Crazy Labs",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/71/fb/7971fbb7-fd91-b674-0ad4-e165b1346a59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 108030,
-      "change": "=",
-      "change_val": 0
     },
     {
       "rank": 15,
@@ -190,8 +190,8 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 2946017,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 17,
@@ -202,8 +202,8 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 141178,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 18,
@@ -219,6 +219,18 @@
     },
     {
       "rank": 19,
+      "app_id": "1423046460",
+      "app_name": "Paper.io 2",
+      "developer": "Voodoo",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/27/5e/a1275efb-3217-0fb4-d71a-0b1da66cdfeb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 3134555,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 20,
       "app_id": "6757350661",
       "app_name": "Police Chief",
       "developer": "VoyagerOne",
@@ -226,20 +238,8 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 54174,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 20,
-      "app_id": "6747492600",
-      "app_name": "Mahjong Blast",
-      "developer": "Nebula Studio",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/6b/4d/0d6b4d5c-e06d-702f-a405-559e71d11781/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 734524,
-      "change": "=",
-      "change_val": 0
+      "change": "-1",
+      "change_val": -1
     }
   ]
 }
