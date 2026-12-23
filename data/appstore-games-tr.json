@@ -3,18 +3,6 @@
   "rankings": [
     {
       "rank": 1,
-      "app_id": "6831317859",
-      "app_name": "Tidy Room!",
-      "developer": "Circle Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/00/82/130082ce-f6e1-7f34-5dee-0a41784d39c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.3,
-      "rating_count": 3369,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 2,
       "app_id": "6835729470",
       "app_name": "CRUSH Land",
       "developer": "ETL Records",
@@ -22,8 +10,20 @@
       "installs": "",
       "rating": 0,
       "rating_count": 0,
-      "change": "=",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 2,
+      "app_id": "6831317859",
+      "app_name": "Tidy Room!",
+      "developer": "Circle Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/00/82/130082ce-f6e1-7f34-5dee-0a41784d39c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.3,
+      "rating_count": 3571,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 3,
@@ -32,8 +32,8 @@
       "developer": "Emre Pece",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/5a/4b/455a4b94-ef82-3c8b-03de-b3e2e2ce849f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 3.2,
-      "rating_count": 13,
+      "rating": 2.9,
+      "rating_count": 15,
       "change": "=",
       "change_val": 0
     },
@@ -44,8 +44,8 @@
       "developer": "MagicLabSolutions",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 0,
-      "rating_count": 0,
+      "rating": 3.7,
+      "rating_count": 3,
       "change": "=",
       "change_val": 0
     },
@@ -57,33 +57,33 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/0d/01/0c0d014c-752e-65b4-27b7-c2d9b324dce6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.7,
-      "rating_count": 7250,
+      "rating_count": 7322,
       "change": "=",
       "change_val": 0
     },
     {
       "rank": 6,
-      "app_id": "6848654139",
-      "app_name": "AR Warzone: Laser Tag",
-      "developer": "Turbine Apps",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/cf/3f/63cf3ff4-b492-6068-8299-0aff9fa5e630/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 1,
-      "rating_count": 1,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 7,
       "app_id": "6449182990",
       "app_name": "Hırtiye Simulator : Oto Yıkama",
       "developer": "Ugur lker Kar",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/0b/3e/a10b3e15-262e-76c9-43a2-0e02110e9db0/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
       "installs": "",
-      "rating": 2.8,
-      "rating_count": 12,
-      "change": "+4",
-      "change_val": 4
+      "rating": 2.3,
+      "rating_count": 34,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 7,
+      "app_id": "6848654139",
+      "app_name": "AR Warzone: Laser Tag",
+      "developer": "Turbine Apps",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/cf/3f/63cf3ff4-b492-6068-8299-0aff9fa5e630/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 3.8,
+      "rating_count": 6,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 8,
@@ -93,9 +93,9 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/fa/1e/8afa1ef4-ab96-4f93-f319-3ef1c7c4b741/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.0,
-      "rating_count": 1004,
-      "change": "-1",
-      "change_val": -1
+      "rating_count": 1021,
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 9,
@@ -105,117 +105,117 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/54/01/af54015c-e5c2-a8fd-dbbf-cd353acd8767/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
-      "rating_count": 1943712,
-      "change": "+1",
-      "change_val": 1
+      "rating_count": 1943787,
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 10,
-      "app_id": "6756782953",
-      "app_name": "LegitLaser: AR Laser Tag",
-      "developer": "NoMail",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/c8/4f/f3c84fa3-8ba1-a0d8-48cb-fe45cb3588f0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4,
-      "rating_count": 1,
-      "change": "-2",
-      "change_val": -2
-    },
-    {
-      "rank": 11,
       "app_id": "6744975195",
       "app_name": "Sled Surfers",
       "developer": "Crazy Labs",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/7b/92/ef7b9256-4125-07ab-3131-5e266e4fbc26/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.4,
-      "rating_count": 5417,
-      "change": "-2",
-      "change_val": -2
+      "rating_count": 5445,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 11,
+      "app_id": "6756782953",
+      "app_name": "LegitLaser: AR Laser Tag",
+      "developer": "NoMail",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/c8/4f/f3c84fa3-8ba1-a0d8-48cb-fe45cb3588f0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 19,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 12,
-      "app_id": "6848676204",
-      "app_name": "Live War: AR Shooter",
-      "developer": "Idriscan Ocakdan",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/0b/75/a90b751f-4f73-5fe0-a5a2-6ba4948a4748/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 3.4,
-      "rating_count": 7,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 13,
       "app_id": "329218549",
       "app_name": "Chess.com - Play and Learn",
       "developer": "Chess.com",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/b1/60/ecb1601a-78f4-6fee-b8a4-861da7490450/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.7,
-      "rating_count": 63453,
+      "rating_count": 63565,
       "change": "+1",
       "change_val": 1
     },
     {
-      "rank": 14,
-      "app_id": "1617391485",
-      "app_name": "Block Blast!",
-      "developer": "Hungry Studio",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/40/a8/c540a897-9319-d281-4520-9889f6216818/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
+      "rank": 13,
+      "app_id": "6848676204",
+      "app_name": "Live War: AR Laser Tag",
+      "developer": "Idriscan Ocakdan",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/94/df/f194dff5-f064-7c60-abc2-08c6d59733b8/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.7,
-      "rating_count": 108083,
+      "rating": 3.8,
+      "rating_count": 13,
       "change": "-1",
       "change_val": -1
     },
     {
-      "rank": 15,
-      "app_id": "6823609114",
-      "app_name": "Island 17: Merge & Build",
-      "developer": "Erdi Yapim Filmcilik Limited Sirketi",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/66/8d/6e668df3-6c71-e276-55c8-260952b83769/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 4175,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 16,
-      "app_id": "6746743297",
-      "app_name": "Bus Fever Party!",
-      "developer": "Lumi Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/cd/27/83cd2789-dde0-e7f1-d134-b128d8c697cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 3370,
-      "change": "+2",
-      "change_val": 2
-    },
-    {
-      "rank": 17,
-      "app_id": "6838123861",
-      "app_name": "Galeri Simülatörü",
-      "developer": "ArcByte Interactive",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/b6/2d/b3b62ddd-655c-25e2-9a10-41296fbf676a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 2354,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 18,
+      "rank": 14,
       "app_id": "6838203800",
       "app_name": "Yarn Sort Craze!",
       "developer": "Brave HK Limited",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/92/48/0c9248fe-7368-4008-bb11-4f199c5b8472/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.6,
-      "rating_count": 41,
+      "rating_count": 43,
+      "change": "+4",
+      "change_val": 4
+    },
+    {
+      "rank": 15,
+      "app_id": "6746743297",
+      "app_name": "Bus Fever Party!",
+      "developer": "Lumi Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/cd/27/83cd2789-dde0-e7f1-d134-b128d8c697cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 3376,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 16,
+      "app_id": "6823609114",
+      "app_name": "Island 17: Merge & Build",
+      "developer": "Erdi Yapim Filmcilik Limited Sirketi",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/66/8d/6e668df3-6c71-e276-55c8-260952b83769/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 4335,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 17,
+      "app_id": "1617391485",
+      "app_name": "Block Blast!",
+      "developer": "Hungry Studio",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/c4/50/26c450cf-41a3-3132-2097-cfb8f864140e/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 108120,
       "change": "-3",
       "change_val": -3
+    },
+    {
+      "rank": 18,
+      "app_id": "6838123861",
+      "app_name": "Galeri Simülatörü",
+      "developer": "ArcByte Interactive",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/b6/2d/b3b62ddd-655c-25e2-9a10-41296fbf676a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 2399,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 19,
@@ -225,7 +225,7 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/51/c2/d451c25f-9e58-9c72-5fb7-9319832f55ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.4,
-      "rating_count": 3348,
+      "rating_count": 3380,
       "change": "=",
       "change_val": 0
     },
@@ -237,8 +237,8 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/42/ee/9b42eec4-85fb-57f5-32b0-dd3016d0e1f9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.7,
-      "rating_count": 602112,
-      "change": "new",
+      "rating_count": 602169,
+      "change": "=",
       "change_val": 0
     }
   ]
