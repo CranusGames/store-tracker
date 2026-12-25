@@ -1,20 +1,8 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "rankings": [
     {
       "rank": 1,
-      "app_id": "6847774985",
-      "app_name": "HIRT HAYATI: Sıfırdan Zengin",
-      "developer": "Emre Pece",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/f7/0c/a8f70cc6-5346-0c47-0569-f8f958a55b1c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 3.4,
-      "rating_count": 47,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 2,
       "app_id": "6831317859",
       "app_name": "Tidy Room!",
       "developer": "Circle Games",
@@ -22,6 +10,18 @@
       "installs": "",
       "rating": 4.3,
       "rating_count": 4104,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 2,
+      "app_id": "6847774985",
+      "app_name": "HIRT HAYATI: Sıfırdan Zengin",
+      "developer": "Emre Pece",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/f7/0c/a8f70cc6-5346-0c47-0569-f8f958a55b1c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 3.4,
+      "rating_count": 47,
       "change": "-1",
       "change_val": -1
     },
@@ -34,11 +34,23 @@
       "installs": "",
       "rating": 3.4,
       "rating_count": 14,
+      "change": "=",
+      "change_val": 0
+    },
+    {
+      "rank": 4,
+      "app_id": "6761760135",
+      "app_name": "Meowdoku!",
+      "developer": "Oakever Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/0d/01/0c0d014c-752e-65b4-27b7-c2d9b324dce6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 7486,
       "change": "+1",
       "change_val": 1
     },
     {
-      "rank": 4,
+      "rank": 5,
       "app_id": "6835729470",
       "app_name": "CRUSH Land",
       "developer": "ETL Records",
@@ -48,18 +60,6 @@
       "rating_count": 158,
       "change": "-1",
       "change_val": -1
-    },
-    {
-      "rank": 5,
-      "app_id": "6761760135",
-      "app_name": "Meowdoku!",
-      "developer": "Oakever Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/0d/01/0c0d014c-752e-65b4-27b7-c2d9b324dce6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 7486,
-      "change": "=",
-      "change_val": 0
     },
     {
       "rank": 6,
@@ -75,18 +75,6 @@
     },
     {
       "rank": 7,
-      "app_id": "6744975195",
-      "app_name": "Sled Surfers",
-      "developer": "Crazy Labs",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/71/fb/7971fbb7-fd91-b674-0ad4-e165b1346a59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 5510,
-      "change": "+3",
-      "change_val": 3
-    },
-    {
-      "rank": 8,
       "app_id": "649260774",
       "app_name": "101 YüzBir Okey Plus",
       "developer": "Zynga Inc.",
@@ -94,11 +82,11 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 1943985,
-      "change": "-1",
-      "change_val": -1
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 9,
+      "rank": 8,
       "app_id": "329218549",
       "app_name": "Chess.com - Play and Learn",
       "developer": "Chess.com",
@@ -106,11 +94,11 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 63891,
-      "change": "=",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 10,
+      "rank": 9,
       "app_id": "6838123861",
       "app_name": "Galeri Simülatörü",
       "developer": "ArcByte Interactive",
@@ -122,16 +110,28 @@
       "change_val": 1
     },
     {
-      "rank": 11,
-      "app_id": "6840003543",
-      "app_name": "Bi Çay?: Çay Ocağı Simülatörü",
-      "developer": "ARCINTL",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/d7/f4/02d7f446-994c-7dc8-3be0-ab9a77e2e3d7/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "rank": 10,
+      "app_id": "6744975195",
+      "app_name": "Sled Surfers",
+      "developer": "Crazy Labs",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/71/fb/7971fbb7-fd91-b674-0ad4-e165b1346a59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.0,
-      "rating_count": 1081,
+      "rating": 4.4,
+      "rating_count": 5510,
       "change": "-3",
       "change_val": -3
+    },
+    {
+      "rank": 11,
+      "app_id": "6848676204",
+      "app_name": "Live War: AR Laser Tag",
+      "developer": "Idriscan Ocakdan",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/95/1f/fe951f0d-e7ec-926d-c033-7227d58e712f/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.2,
+      "rating_count": 53,
+      "change": "+6",
+      "change_val": 6
     },
     {
       "rank": 12,
@@ -142,20 +142,20 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 108278,
-      "change": "+3",
-      "change_val": 3
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 13,
-      "app_id": "6747033069",
-      "app_name": "Shoot & Hide",
-      "developer": "Crazy Labs",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/a9/eb/60a9eb21-2a82-ffeb-3879-39de02054743/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "6840003543",
+      "app_name": "Bi Çay?: Çay Ocağı Simülatörü",
+      "developer": "ARCINTL",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/d7/f4/02d7f446-994c-7dc8-3be0-ab9a77e2e3d7/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.3,
-      "rating_count": 1621,
-      "change": "+1",
-      "change_val": 1
+      "rating": 4.0,
+      "rating_count": 1081,
+      "change": "-2",
+      "change_val": -2
     },
     {
       "rank": 14,
@@ -166,47 +166,23 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 63,
-      "change": "-2",
-      "change_val": -2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 15,
-      "app_id": "6755455500",
-      "app_name": "Hollywood Merge",
-      "developer": "VoyagerOne",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/e8/f0/dbe8f04e-e172-a8ee-6142-9e6b9cc01b9d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "6747033069",
+      "app_name": "Shoot & Hide",
+      "developer": "Crazy Labs",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/a9/eb/60a9eb21-2a82-ffeb-3879-39de02054743/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.5,
-      "rating_count": 7176,
+      "rating": 4.3,
+      "rating_count": 1621,
       "change": "-2",
       "change_val": -2
     },
     {
       "rank": 16,
-      "app_id": "512939461",
-      "app_name": "Subway Surfers",
-      "developer": "Sybo Games ApS",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/bf/10/4cbf1024-3a28-cb55-3074-910201b14456/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 353406,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 17,
-      "app_id": "6848676204",
-      "app_name": "Live War: AR Laser Tag",
-      "developer": "Idriscan Ocakdan",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/95/1f/fe951f0d-e7ec-926d-c033-7227d58e712f/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.2,
-      "rating_count": 53,
-      "change": "+2",
-      "change_val": 2
-    },
-    {
-      "rank": 18,
       "app_id": "1369521645",
       "app_name": "Words of Wonders: Crossword",
       "developer": "FUGO BILISIM TEKNOLOJILERI VE YAZILIM TICARET ANONIM SIRKETI",
@@ -214,11 +190,47 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 602313,
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 17,
+      "app_id": "512939461",
+      "app_name": "Subway Surfers",
+      "developer": "Sybo Games ApS",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/bf/10/4cbf1024-3a28-cb55-3074-910201b14456/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 353406,
       "change": "-1",
       "change_val": -1
     },
     {
+      "rank": 18,
+      "app_id": "6755455500",
+      "app_name": "Hollywood Merge",
+      "developer": "VoyagerOne",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/e8/f0/dbe8f04e-e172-a8ee-6142-9e6b9cc01b9d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 7176,
+      "change": "-3",
+      "change_val": -3
+    },
+    {
       "rank": 19,
+      "app_id": "6740699102",
+      "app_name": "Hole It 3D",
+      "developer": "SUPERSONIC STUDIOS LTD",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/51/c2/d451c25f-9e58-9c72-5fb7-9319832f55ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 3447,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 20,
       "app_id": "6849517924",
       "app_name": "Bi Dolmuş: Minibus Simulator",
       "developer": "ARCINTL",
@@ -228,18 +240,6 @@
       "rating_count": 14,
       "change": "-1",
       "change_val": -1
-    },
-    {
-      "rank": 20,
-      "app_id": "1330123889",
-      "app_name": "PUBG MOBILE",
-      "developer": "Tencent Mobile International Limited",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/1a/dc/0c1adcc0-b63f-6bdb-3cba-d74161aad06a/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.2,
-      "rating_count": 707471,
-      "change": "new",
-      "change_val": 0
     }
   ]
 }
