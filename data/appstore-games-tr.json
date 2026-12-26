@@ -3,18 +3,6 @@
   "rankings": [
     {
       "rank": 1,
-      "app_id": "6831317859",
-      "app_name": "Tidy Room!",
-      "developer": "Circle Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/00/82/130082ce-f6e1-7f34-5dee-0a41784d39c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.3,
-      "rating_count": 4730,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 2,
       "app_id": "6847774985",
       "app_name": "HIRT HAYATI: Sıfırdan Zengin",
       "developer": "Emre Pece",
@@ -22,8 +10,20 @@
       "installs": "",
       "rating": 3.2,
       "rating_count": 97,
-      "change": "=",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 2,
+      "app_id": "6831317859",
+      "app_name": "Tidy Room!",
+      "developer": "Circle Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/00/82/130082ce-f6e1-7f34-5dee-0a41784d39c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.3,
+      "rating_count": 4730,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 3,
@@ -51,18 +51,6 @@
     },
     {
       "rank": 5,
-      "app_id": "6756782953",
-      "app_name": "LegitLaser: AR Laser Tag",
-      "developer": "NoMail",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/cd/a3/9bcda311-b436-ff52-0097-469df97a5ab3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.3,
-      "rating_count": 58,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 6,
       "app_id": "6849517924",
       "app_name": "Bi Dolmuş: Minibus Simulator",
       "developer": "ARCINTL",
@@ -70,19 +58,31 @@
       "installs": "",
       "rating": 3.7,
       "rating_count": 43,
-      "change": "=",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 6,
+      "app_id": "6756782953",
+      "app_name": "LegitLaser: AR Laser Tag",
+      "developer": "NoMail",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/cd/a3/9bcda311-b436-ff52-0097-469df97a5ab3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.3,
+      "rating_count": 58,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 7,
-      "app_id": "649260774",
-      "app_name": "101 YüzBir Okey Plus",
-      "developer": "Zynga Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/54/01/af54015c-e5c2-a8fd-dbbf-cd353acd8767/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "6850826004",
+      "app_name": "Light Wars AR: Paintball",
+      "developer": "Sunbird Creative Labs LLC",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/55/00/ac5500f2-e724-adfb-0143-f319624a933e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.8,
-      "rating_count": 1944182,
-      "change": "=",
+      "rating": 5,
+      "rating_count": 8,
+      "change": "new",
       "change_val": 0
     },
     {
@@ -99,15 +99,15 @@
     },
     {
       "rank": 9,
-      "app_id": "6838203800",
-      "app_name": "Yarn Sort Craze!",
-      "developer": "Brave HK Limited",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/04/04/48040483-3962-e4bc-c4b2-2970478d7579/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "1617391485",
+      "app_name": "Block Blast!",
+      "developer": "Hungry Studio",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/c4/50/26c450cf-41a3-3132-2097-cfb8f864140e/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.6,
-      "rating_count": 104,
-      "change": "+6",
-      "change_val": 6
+      "rating": 4.7,
+      "rating_count": 108436,
+      "change": "+3",
+      "change_val": 3
     },
     {
       "rank": 10,
@@ -118,47 +118,11 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 602488,
-      "change": "+4",
-      "change_val": 4
-    },
-    {
-      "rank": 11,
-      "app_id": "6837317440",
-      "app_name": "Mesai: Istanbul Delivery",
-      "developer": "IBRAHIM OZCAN",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/fe/b8/66feb8ad-73d8-28f7-575b-1c16fe10e97b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.2,
-      "rating_count": 508,
       "change": "=",
       "change_val": 0
     },
     {
-      "rank": 12,
-      "app_id": "1617391485",
-      "app_name": "Block Blast!",
-      "developer": "Hungry Studio",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/c4/50/26c450cf-41a3-3132-2097-cfb8f864140e/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 108436,
-      "change": "-3",
-      "change_val": -3
-    },
-    {
-      "rank": 13,
-      "app_id": "6838123861",
-      "app_name": "Galeri Simülatörü",
-      "developer": "ArcByte Interactive",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/b6/2d/b3b62ddd-655c-25e2-9a10-41296fbf676a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 2497,
-      "change": "-3",
-      "change_val": -3
-    },
-    {
-      "rank": 14,
+      "rank": 11,
       "app_id": "6744975195",
       "app_name": "Sled Surfers",
       "developer": "Crazy Labs",
@@ -166,23 +130,47 @@
       "installs": "",
       "rating": 4.4,
       "rating_count": 5569,
-      "change": "-2",
-      "change_val": -2
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 12,
+      "app_id": "649260774",
+      "app_name": "101 YüzBir Okey Plus",
+      "developer": "Zynga Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/54/01/af54015c-e5c2-a8fd-dbbf-cd353acd8767/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 1944182,
+      "change": "-5",
+      "change_val": -5
+    },
+    {
+      "rank": 13,
+      "app_id": "6468921495",
+      "app_name": "Vita Mahjong",
+      "developer": "Vita Studio",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/27/e8/6427e82e-96e5-8601-8ba2-66e668da00da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 52216,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 14,
+      "app_id": "6837317440",
+      "app_name": "Mesai: Istanbul Delivery",
+      "developer": "IBRAHIM OZCAN",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/fe/b8/66feb8ad-73d8-28f7-575b-1c16fe10e97b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.2,
+      "rating_count": 508,
+      "change": "-3",
+      "change_val": -3
     },
     {
       "rank": 15,
-      "app_id": "6848676204",
-      "app_name": "Live War: AR Laser Tag",
-      "developer": "Idriscan Ocakdan",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/a4/76/98a476c8-f554-064d-d8ef-46e1c00ac426/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.3,
-      "rating_count": 91,
-      "change": "-2",
-      "change_val": -2
-    },
-    {
-      "rank": 16,
       "app_id": "512939461",
       "app_name": "Subway Surfers",
       "developer": "Sybo Games ApS",
@@ -194,28 +182,40 @@
       "change_val": 1
     },
     {
-      "rank": 17,
-      "app_id": "6847707831",
-      "app_name": "Keko Simulator Mobile",
-      "developer": "ibrahim yuce",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/0f/38/d60f38b2-4176-5434-1e2f-50e40733510a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rank": 16,
+      "app_id": "6838203800",
+      "app_name": "Yarn Sort Craze!",
+      "developer": "Brave HK Limited",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/04/04/48040483-3962-e4bc-c4b2-2970478d7579/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.5,
-      "rating_count": 85,
-      "change": "+2",
-      "change_val": 2
+      "rating": 4.6,
+      "rating_count": 104,
+      "change": "-7",
+      "change_val": -7
+    },
+    {
+      "rank": 17,
+      "app_id": "6747033069",
+      "app_name": "Shoot & Hide",
+      "developer": "Crazy Labs",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/a9/eb/60a9eb21-2a82-ffeb-3879-39de02054743/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.3,
+      "rating_count": 1664,
+      "change": "new",
+      "change_val": 0
     },
     {
       "rank": 18,
-      "app_id": "6835729470",
-      "app_name": "CRUSH Land",
-      "developer": "ETL Records",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/bc/e0/f0bce083-30a2-61da-6d69-190c39c1ed7e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "app_id": "6838123861",
+      "app_name": "Galeri Simülatörü",
+      "developer": "ArcByte Interactive",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/b6/2d/b3b62ddd-655c-25e2-9a10-41296fbf676a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.3,
-      "rating_count": 197,
-      "change": "-2",
-      "change_val": -2
+      "rating": 4.6,
+      "rating_count": 2497,
+      "change": "-5",
+      "change_val": -5
     },
     {
       "rank": 19,
@@ -226,20 +226,20 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 161709,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 20,
-      "app_id": "1330123889",
-      "app_name": "PUBG MOBILE",
-      "developer": "Tencent Mobile International Limited",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/1a/dc/0c1adcc0-b63f-6bdb-3cba-d74161aad06a/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "app_id": "6847707831",
+      "app_name": "Keko Simulator Mobile",
+      "developer": "ibrahim yuce",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/0f/38/d60f38b2-4176-5434-1e2f-50e40733510a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.2,
-      "rating_count": 707597,
-      "change": "-2",
-      "change_val": -2
+      "rating": 4.5,
+      "rating_count": 85,
+      "change": "-3",
+      "change_val": -3
     }
   ]
 }

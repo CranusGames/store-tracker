@@ -22,8 +22,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 312929,
-      "change": "+2",
-      "change_val": 2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 3,
@@ -34,8 +34,8 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 1320850,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 4,
@@ -46,35 +46,11 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 118787,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 5,
-      "app_id": "990062908",
-      "app_name": "Aura Frames",
-      "developer": "Aura Home, Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/31/10/4a311032-f6ea-c752-9064-c21d45455e19/Aura-icon-ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 29403,
-      "change": "+2",
-      "change_val": 2
-    },
-    {
-      "rank": 6,
-      "app_id": "1504496868",
-      "app_name": "tonies",
-      "developer": "tonies GmbH",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/8b/9c/628b9c95-fda0-8628-623f-c05d0c3f2e73/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 10433,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 7,
       "app_id": "6741796873",
       "app_name": "TikTok Pro - Events",
       "developer": "TikTok Ltd.",
@@ -86,6 +62,30 @@
       "change_val": 2
     },
     {
+      "rank": 6,
+      "app_id": "990062908",
+      "app_name": "Aura Frames",
+      "developer": "Aura Home, Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/31/10/4a311032-f6ea-c752-9064-c21d45455e19/Aura-icon-ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 29403,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 7,
+      "app_id": "1504496868",
+      "app_name": "tonies",
+      "developer": "tonies GmbH",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/8b/9c/628b9c95-fda0-8628-623f-c05d0c3f2e73/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 10433,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
       "rank": 8,
       "app_id": "1558240027",
       "app_name": "Meta AI",
@@ -94,8 +94,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 333324,
-      "change": "-2",
-      "change_val": -2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 9,
@@ -106,8 +106,8 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 472419,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 10,
@@ -118,8 +118,8 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 339287,
-      "change": "-2",
-      "change_val": -2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 11,
@@ -135,18 +135,6 @@
     },
     {
       "rank": 12,
-      "app_id": "1438779037",
-      "app_name": "Skylight App",
-      "developer": "Skylight Frame",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/90/ef/6990ef2f-2d65-046d-efe1-848fe29d231b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 53200,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 13,
       "app_id": "944011620",
       "app_name": "Amazon Alexa",
       "developer": "AMZN Mobile LLC",
@@ -154,6 +142,18 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 6010055,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 13,
+      "app_id": "1438779037",
+      "app_name": "Skylight App",
+      "developer": "Skylight Frame",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/90/ef/6990ef2f-2d65-046d-efe1-848fe29d231b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 53200,
       "change": "-1",
       "change_val": -1
     },
@@ -166,8 +166,8 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 40882,
-      "change": "+2",
-      "change_val": 2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 15,
@@ -178,23 +178,11 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 187175,
-      "change": "+2",
-      "change_val": 2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 16,
-      "app_id": "1054033219",
-      "app_name": "VIZIO Remote (Official)",
-      "developer": "VIZIO",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/02/b5/3e02b5c6-0c89-5ce9-c69c-0c6268557112/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 77444,
-      "change": "+3",
-      "change_val": 3
-    },
-    {
-      "rank": 17,
       "app_id": "632064380",
       "app_name": "Vinted: Pre-loved marketplace",
       "developer": "Vinted Limited",
@@ -202,23 +190,23 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 1123762,
-      "change": "new",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 17,
+      "app_id": "1054033219",
+      "app_name": "VIZIO Remote (Official)",
+      "developer": "VIZIO",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/02/b5/3e02b5c6-0c89-5ce9-c69c-0c6268557112/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 77444,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 18,
-      "app_id": "583446403",
-      "app_name": "Garmin Connect™",
-      "developer": "Garmin",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/0a/7c/f30a7c88-0601-b61b-49c4-ed49d7e3898e/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 60794,
-      "change": "-4",
-      "change_val": -4
-    },
-    {
-      "rank": 19,
       "app_id": "1666653815",
       "app_name": "HBO Max: Stream Movies & TV",
       "developer": "WarnerMedia Global Digital Services, LLC",
@@ -226,20 +214,32 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 6007156,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 19,
+      "app_id": "6754134922",
+      "app_name": "PineDrama - Short Dramas",
+      "developer": "TikTok Ltd.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/32/35/f8323549-b5a5-eaf7-e04b-3177e485a992/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 320074,
       "change": "new",
       "change_val": 0
     },
     {
       "rank": 20,
-      "app_id": "6741686691",
-      "app_name": "Tin Can - Companion App",
-      "developer": "Tin Can",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/b8/df/0db8dfe3-7b82-b83c-c5c9-4eef99148740/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "6473753684",
+      "app_name": "Claude by Anthropic",
+      "developer": "Anthropic PBC",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/0b/08/c50b0874-fc39-c053-d8b2-746cdf69d982/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.1,
-      "rating_count": 334,
-      "change": "-5",
-      "change_val": -5
+      "rating": 4.8,
+      "rating_count": 393923,
+      "change": "new",
+      "change_val": 0
     }
   ]
 }
