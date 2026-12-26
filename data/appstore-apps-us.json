@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "rankings": [
     {
       "rank": 1,
@@ -9,7 +9,7 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/23/10/8c2310d3-525e-eb9e-078d-133eb2ba93cc/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
-      "rating_count": 36945,
+      "rating_count": 37521,
       "change": "=",
       "change_val": 0
     },
@@ -21,9 +21,9 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/12/34/93123493-6c45-4597-fb82-2ac462a0cf41/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
-      "rating_count": 1292249,
-      "change": "+1",
-      "change_val": 1
+      "rating_count": 1307534,
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 3,
@@ -33,9 +33,9 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/b6/e5/d1b6e56e-2572-85a1-5f58-f2bd0190f7c9/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.9,
-      "rating_count": 113876,
-      "change": "-1",
-      "change_val": -1
+      "rating_count": 117150,
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 4,
@@ -45,7 +45,7 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/27/cf/5027cffb-9e65-52c1-b04d-334beae082f4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.7,
-      "rating_count": 309011,
+      "rating_count": 309536,
       "change": "=",
       "change_val": 0
     },
@@ -57,9 +57,9 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/8b/9c/628b9c95-fda0-8628-623f-c05d0c3f2e73/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.6,
-      "rating_count": 10283,
-      "change": "+13",
-      "change_val": 13
+      "rating_count": 10337,
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 6,
@@ -69,60 +69,108 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/49/31/854931ef-1b30-53e4-fcc6-cf9ff099bfd1/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.7,
-      "rating_count": 331974,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 7,
-      "app_id": "1043837948",
-      "app_name": "Oura",
-      "developer": "Oura Health Oy",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/fc/48/e2fc4862-7d03-4e52-2ab9-2907cf21bef0/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 339042,
-      "change": "new",
+      "rating_count": 332629,
+      "change": "=",
       "change_val": 0
     },
     {
-      "rank": 8,
-      "app_id": "6741796873",
-      "app_name": "TikTok Pro - Events",
-      "developer": "TikTok Ltd.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/8f/db/f18fdb3d-aa88-26ab-f13e-201ed55732d7/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 174582,
-      "change": "-3",
-      "change_val": -3
-    },
-    {
-      "rank": 9,
+      "rank": 7,
       "app_id": "990062908",
       "app_name": "Aura Frames",
       "developer": "Aura Home, Inc.",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/31/10/4a311032-f6ea-c752-9064-c21d45455e19/Aura-icon-ios-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
-      "rating_count": 28887,
-      "change": "+1",
-      "change_val": 1
+      "rating_count": 29181,
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 8,
+      "app_id": "1043837948",
+      "app_name": "Oura",
+      "developer": "Oura Health Oy",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/fc/48/e2fc4862-7d03-4e52-2ab9-2907cf21bef0/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 339234,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 9,
+      "app_id": "6741796873",
+      "app_name": "TikTok Pro - Events",
+      "developer": "TikTok Ltd.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/8f/db/f18fdb3d-aa88-26ab-f13e-201ed55732d7/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 175022,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 10,
+      "app_id": "1179744119",
+      "app_name": "Frameo",
+      "developer": "Frameo A/S",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/f2/55/d7f25550-0384-4953-6c4d-fd11eff37bec/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 471935,
+      "change": "+4",
+      "change_val": 4
+    },
+    {
+      "rank": 11,
       "app_id": "6448311069",
       "app_name": "ChatGPT",
       "developer": "OpenAI OpCo, LLC",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/d5/73/79d57389-3bdc-2667-60a5-bdbfe128f6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
-      "rating_count": 13450097,
-      "change": "-4",
-      "change_val": -4
+      "rating_count": 13462998,
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 11,
+      "rank": 12,
+      "app_id": "944011620",
+      "app_name": "Amazon Alexa",
+      "developer": "AMZN Mobile LLC",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/b8/ed/a1b8ed18-a0ca-954f-5be7-2d9cf1311dec/AppIconRelease-0-1x_U007epad-0-0-0-10-0-0-0-85-220-0.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 6009218,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 13,
+      "app_id": "1438779037",
+      "app_name": "Skylight App",
+      "developer": "Skylight Frame",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/90/ef/6990ef2f-2d65-046d-efe1-848fe29d231b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 53201,
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 14,
+      "app_id": "583446403",
+      "app_name": "Garmin Connect™",
+      "developer": "Garmin",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/0a/7c/f30a7c88-0601-b61b-49c4-ed49d7e3898e/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 60788,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 15,
       "app_id": "6741686691",
       "app_name": "Tin Can - Companion App",
       "developer": "Tin Can",
@@ -130,116 +178,68 @@
       "installs": "",
       "rating": 4.1,
       "rating_count": 334,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 12,
-      "app_id": "583446403",
-      "app_name": "Garmin Connect™",
-      "developer": "Garmin",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/0a/7c/f30a7c88-0601-b61b-49c4-ed49d7e3898e/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 60781,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 13,
-      "app_id": "944011620",
-      "app_name": "Amazon Alexa",
-      "developer": "AMZN Mobile LLC",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/b8/ed/a1b8ed18-a0ca-954f-5be7-2d9cf1311dec/AppIconRelease-0-1x_U007epad-0-0-0-10-0-0-0-85-220-0.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 6008456,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 14,
-      "app_id": "1179744119",
-      "app_name": "Frameo",
-      "developer": "Frameo A/S",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/f2/55/d7f25550-0384-4953-6c4d-fd11eff37bec/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 471512,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 15,
-      "app_id": "1364986984",
-      "app_name": "Bose",
-      "developer": "Bose Corporation",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/2b/c7/672bc773-64f6-bcad-72b6-2780feb24b1f/ProdRelease-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 187075,
-      "change": "new",
-      "change_val": 0
+      "change": "-4",
+      "change_val": -4
     },
     {
       "rank": 16,
-      "app_id": "1438779037",
-      "app_name": "Skylight App",
-      "developer": "Skylight Frame",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/90/ef/6990ef2f-2d65-046d-efe1-848fe29d231b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 53192,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 17,
       "app_id": "1625671285",
       "app_name": "Bambu Handy",
       "developer": "上海轮廓科技有限公司",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/1d/ff/771dff45-14cb-8134-3090-247e7088d9b9/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
-      "rating_count": 40827,
+      "rating_count": 40848,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 17,
+      "app_id": "1364986984",
+      "app_name": "Bose",
+      "developer": "Bose Corporation",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/2b/c7/672bc773-64f6-bcad-72b6-2780feb24b1f/ProdRelease-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 187113,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 18,
+      "app_id": "363590051",
+      "app_name": "Netflix",
+      "developer": "Netflix, Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/ae/ba/e0aebafc-ce8d-c03a-24e2-4170b869db28/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 7843763,
       "change": "new",
       "change_val": 0
     },
     {
-      "rank": 18,
-      "app_id": "6473753684",
-      "app_name": "Claude by Anthropic",
-      "developer": "Anthropic PBC",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/0b/08/c50b0874-fc39-c053-d8b2-746cdf69d982/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 392672,
-      "change": "-10",
-      "change_val": -10
-    },
-    {
       "rank": 19,
-      "app_id": "6754134922",
-      "app_name": "PineDrama - Short Dramas",
-      "developer": "TikTok Ltd.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/32/35/f8323549-b5a5-eaf7-e04b-3177e485a992/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 317593,
-      "change": "-10",
-      "change_val": -10
-    },
-    {
-      "rank": 20,
       "app_id": "1054033219",
       "app_name": "VIZIO Remote (Official)",
       "developer": "VIZIO",
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/02/b5/3e02b5c6-0c89-5ce9-c69c-0c6268557112/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.6,
-      "rating_count": 77364,
-      "change": "=",
-      "change_val": 0
+      "rating_count": 77403,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 20,
+      "app_id": "6473753684",
+      "app_name": "Claude by Anthropic",
+      "developer": "Anthropic PBC",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/0b/08/c50b0874-fc39-c053-d8b2-746cdf69d982/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 393303,
+      "change": "-2",
+      "change_val": -2
     }
   ]
 }
