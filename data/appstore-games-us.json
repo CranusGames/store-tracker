@@ -18,7 +18,7 @@
       "app_id": "6761760135",
       "app_name": "Meowdoku!",
       "developer": "Oakever Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/0d/01/0c0d014c-752e-65b4-27b7-c2d9b324dce6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/1a/2f/cc1a2f64-b4d7-bfe8-3f32-eba771163c15/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
       "rating_count": 543795,
@@ -51,18 +51,6 @@
     },
     {
       "rank": 5,
-      "app_id": "431946152",
-      "app_name": "Roblox",
-      "developer": "Roblox Corporation",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/c1/fd/02c1fd54-5fed-f825-0c62-6a5095301157/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 21266113,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 6,
       "app_id": "6829605223",
       "app_name": "Tidy House: Clean Room Sort",
       "developer": "Shycheese",
@@ -70,11 +58,11 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 18731,
-      "change": "=",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 7,
+      "rank": 6,
       "app_id": "6468921495",
       "app_name": "Vita Mahjong",
       "developer": "Vita Studio",
@@ -86,7 +74,7 @@
       "change_val": 1
     },
     {
-      "rank": 8,
+      "rank": 7,
       "app_id": "6752672568",
       "app_name": "Block Out! - Color Sort Puzzle",
       "developer": "Grand Games A.Ş.",
@@ -94,11 +82,11 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 449089,
-      "change": "-1",
-      "change_val": -1
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 9,
+      "rank": 8,
       "app_id": "329218549",
       "app_name": "Chess.com - Play and Learn",
       "developer": "Chess.com",
@@ -106,47 +94,23 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 1036260,
-      "change": "=",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 9,
+      "app_id": "431946152",
+      "app_name": "Roblox",
+      "developer": "Roblox Corporation",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/c1/fd/02c1fd54-5fed-f825-0c62-6a5095301157/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 21266113,
+      "change": "-4",
+      "change_val": -4
     },
     {
       "rank": 10,
-      "app_id": "6797715356",
-      "app_name": "Base Demolish",
-      "developer": "Voodoo",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/ed/6d/aded6d12-1b53-66d8-4110-7d560cc39fb0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 29195,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 11,
-      "app_id": "1617391485",
-      "app_name": "Block Blast！",
-      "developer": "Hungry Studio",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/01/a3/be01a347-4637-76da-4b8b-c2672f753380/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 2972956,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 12,
-      "app_id": "6744975195",
-      "app_name": "Sled Surfers",
-      "developer": "Crazy Labs",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/71/fb/7971fbb7-fd91-b674-0ad4-e165b1346a59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 112461,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 13,
       "app_id": "638689075",
       "app_name": "Township",
       "developer": "Playrix",
@@ -154,35 +118,47 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 2266421,
-      "change": "=",
-      "change_val": 0
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 11,
+      "app_id": "6797715356",
+      "app_name": "Base Demolish",
+      "developer": "Voodoo",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/ed/6d/aded6d12-1b53-66d8-4110-7d560cc39fb0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 29195,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 12,
+      "app_id": "1617391485",
+      "app_name": "Block Blast！",
+      "developer": "Hungry Studio",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/01/a3/be01a347-4637-76da-4b8b-c2672f753380/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 2972956,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 13,
+      "app_id": "6744975195",
+      "app_name": "Sled Surfers",
+      "developer": "Crazy Labs",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/71/fb/7971fbb7-fd91-b674-0ad4-e165b1346a59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 112461,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 14,
-      "app_id": "6747033069",
-      "app_name": "Shoot & Hide",
-      "developer": "Crazy Labs",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/a9/eb/60a9eb21-2a82-ffeb-3879-39de02054743/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 21240,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 15,
-      "app_id": "6818054527",
-      "app_name": "Slice Away! - Physics Puzzle",
-      "developer": "Pickcel Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/92/f2/7092f27d-aa72-12a8-05fe-0559a879790e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 16795,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 16,
       "app_id": "6746743297",
       "app_name": "Bus Fever Party!",
       "developer": "Lumi Games",
@@ -190,32 +166,56 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 43045,
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 15,
+      "app_id": "6747033069",
+      "app_name": "Shoot & Hide",
+      "developer": "Crazy Labs",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/a9/eb/60a9eb21-2a82-ffeb-3879-39de02054743/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 21240,
       "change": "-1",
       "change_val": -1
     },
     {
-      "rank": 17,
-      "app_id": "1366478176",
-      "app_name": "Meta Horizon",
-      "developer": "Meta Platforms, Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/16/3e/22163ebc-422b-d353-2e54-0dd84db8d3df/AppIcon-MetaHorizon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rank": 16,
+      "app_id": "6820968108",
+      "app_name": "Hexa Word!",
+      "developer": "Agave Plus",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/08/5d/b7085d4f-2cad-4f5d-2423-ffed0cd3e153/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.6,
-      "rating_count": 254414,
-      "change": "=",
+      "rating": 4.9,
+      "rating_count": 27976,
+      "change": "new",
       "change_val": 0
     },
     {
-      "rank": 18,
-      "app_id": "1423046460",
-      "app_name": "Paper.io 2",
-      "developer": "Voodoo",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/27/5e/a1275efb-3217-0fb4-d71a-0b1da66cdfeb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rank": 17,
+      "app_id": "6818054527",
+      "app_name": "Slice Away! - Physics Puzzle",
+      "developer": "Pickcel Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/37/74/4637740c-76d0-9b4b-025d-461a4f58118a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.6,
-      "rating_count": 3168671,
-      "change": "+2",
-      "change_val": 2
+      "rating": 4.9,
+      "rating_count": 16795,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 18,
+      "app_id": "6783815362",
+      "app_name": "Word Tiles - Relaxing Puzzle",
+      "developer": "Agave Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/ab/7d/6cab7d88-2a17-060a-dce4-34bc5bdaa65c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 154841,
+      "change": "new",
+      "change_val": 0
     },
     {
       "rank": 19,
@@ -231,15 +231,15 @@
     },
     {
       "rank": 20,
-      "app_id": "6850826004",
-      "app_name": "Light Wars AR: Paintball",
-      "developer": "Sunbird Creative Labs LLC",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/55/00/ac5500f2-e724-adfb-0143-f319624a933e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "6761757565",
+      "app_name": "Colorever: Gem Art Puzzle",
+      "developer": "Oakever Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/82/48/cd82488c-523d-9701-cf9c-c8ddaebcc2e2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.5,
-      "rating_count": 1164,
-      "change": "-2",
-      "change_val": -2
+      "rating": 4.9,
+      "rating_count": 11901,
+      "change": "new",
+      "change_val": 0
     }
   ]
 }
