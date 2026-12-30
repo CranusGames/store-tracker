@@ -3,30 +3,6 @@
   "rankings": [
     {
       "rank": 1,
-      "app_id": "com.zhiliaoapp.musically",
-      "app_name": "TikTok - Videos, Shop & LIVE",
-      "developer": "TikTok Pte. Ltd.",
-      "icon_url": "https://play-lh.googleusercontent.com/2o7iuqPe-0msP3DvNhzoOgNo4eZ6GkL_RtGVeKyBn5UBQAW5cw-GW5V3wDOHB1yTQuqWzrFLFOv2u4_5ea1uhg",
-      "installs": "",
-      "rating": 3.9,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 2,
-      "app_id": "com.ss.android.ugc.tiktok.pro",
-      "app_name": "TikTok Pro - Events",
-      "developer": "TikTok Pte. Ltd.",
-      "icon_url": "https://play-lh.googleusercontent.com/PKSZ5KxriEBiLm1_LyNrOMANu7sI59pfIxwzmv2-9NXqf3IaK1kRW13rj_J8PtrW72dcDdN9BzYsjs02Tge0OA",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 3,
       "app_id": "com.einnovation.temu",
       "app_name": "Temu: Shop Like a Billionaire",
       "developer": "Temu",
@@ -34,35 +10,11 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+2",
+      "change_val": 2
     },
     {
-      "rank": 4,
-      "app_id": "video.like",
-      "app_name": "Likee-Live, Chat & Party Games",
-      "developer": "Likeme Pte. Ltd.",
-      "icon_url": "https://play-lh.googleusercontent.com/5kFm2Or1bHsU_OEZWkrWPWTBol5V5lMYbZieFg8E_8iXjuarqkb6PEQnKW84nD6KPGvLySi_XZfY90dA0aFL",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 0,
-      "change": "-3",
-      "change_val": -3
-    },
-    {
-      "rank": 5,
-      "app_id": "com.facebook.lite",
-      "app_name": "Facebook Lite",
-      "developer": "Meta Platforms, Inc.",
-      "icon_url": "https://play-lh.googleusercontent.com/HWNSz5n5jIISnAJDfnReYsNN565LJlEBfg8GoCsGWpS-rbt9txAwXCQCSJkpl8UObQLRqrGx2xi50epl1JfKP4o",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 6,
+      "rank": 2,
       "app_id": "com.lemon.lvoverseas",
       "app_name": "CapCut - Video Editor",
       "developer": "Bytedance Pte. Ltd.",
@@ -70,11 +22,11 @@
       "installs": "",
       "rating": 3.5,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+4",
+      "change_val": 4
     },
     {
-      "rank": 7,
+      "rank": 3,
       "app_id": "com.UCMobile.intl",
       "app_name": "UC Browser-Safe, Fast, Private",
       "developer": "UCWeb Singapore Pte. Ltd.",
@@ -82,11 +34,23 @@
       "installs": "",
       "rating": 4.4,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+4",
+      "change_val": 4
     },
     {
-      "rank": 8,
+      "rank": 4,
+      "app_id": "com.facebook.lite",
+      "app_name": "Facebook Lite",
+      "developer": "Meta Platforms, Inc.",
+      "icon_url": "https://play-lh.googleusercontent.com/HWNSz5n5jIISnAJDfnReYsNN565LJlEBfg8GoCsGWpS-rbt9txAwXCQCSJkpl8UObQLRqrGx2xi50epl1JfKP4o",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 0,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 5,
       "app_id": "com.reddit.frontpage",
       "app_name": "Reddit",
       "developer": "reddit Inc.",
@@ -94,11 +58,23 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 0,
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 6,
+      "app_id": "com.enflick.android.TextNow",
+      "app_name": "TextNow: Call + Text Unlimited",
+      "developer": "TextNow, Inc.",
+      "icon_url": "https://play-lh.googleusercontent.com/dhPBaff_7shT1IF0fV0P1R0psaYknV9ppvu1IyNrj3f1uXET9F56C_7w5OvfT16nKdKIGJG8Q86QI0YsjU6tIA",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 0,
       "change": "new",
       "change_val": 0
     },
     {
-      "rank": 9,
+      "rank": 7,
       "app_id": "com.strava",
       "app_name": "Strava: Run, Bike, Walk",
       "developer": "Strava Inc.",
@@ -106,11 +82,23 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 0,
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 8,
+      "app_id": "pilatesworkout.yogaworkout.loseweight.workoutapps",
+      "app_name": "Pilates Workout at Home",
+      "developer": "EZ Health",
+      "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphZFZIzFng2FyvoidR2Ty6TrqMShaNJI7Ed_jZh6rcl9k-1wzdEiLQwVbD-WwhfP58LC4Bc7VZgiiYAw-cXmR0r8J8pkpDM",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 0,
       "change": "new",
       "change_val": 0
     },
     {
-      "rank": 10,
+      "rank": 9,
       "app_id": "com.facebook.katana",
       "app_name": "Facebook",
       "developer": "Meta Platforms, Inc.",
@@ -118,35 +106,11 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 0,
-      "change": "-7",
-      "change_val": -7
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 11,
-      "app_id": "com.instagram.android",
-      "app_name": "Instagram",
-      "developer": "Instagram",
-      "icon_url": "https://play-lh.googleusercontent.com/yHi59jmO_lVamcyJ1i3rM1_E8bAiAspShnGjjURq05ipQQSUksO3QVEsXTegRSqul038-4YNA7O644XAcx251Q",
-      "installs": "",
-      "rating": 4.0,
-      "rating_count": 0,
-      "change": "-7",
-      "change_val": -7
-    },
-    {
-      "rank": 12,
-      "app_id": "com.intsig.camscanner",
-      "app_name": "CamScanner- scanner, PDF maker",
-      "developer": "INTSIG PTE",
-      "icon_url": "https://play-lh.googleusercontent.com/XSoqEDquJuenUosbMN_EA2n2U5lsomPEUdCKj4j9bUdPfdWMCtRqXlyPgQ6zxQxWaDFIXrqbqyFjwXQ5FMYubw",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 13,
+      "rank": 10,
       "app_id": "com.snapchat.android",
       "app_name": "Snapchat",
       "developer": "Snap Inc",
@@ -154,11 +118,35 @@
       "installs": "",
       "rating": 4.1,
       "rating_count": 0,
-      "change": "-8",
-      "change_val": -8
+      "change": "+3",
+      "change_val": 3
     },
     {
-      "rank": 14,
+      "rank": 11,
+      "app_id": "com.intsig.camscanner",
+      "app_name": "CamScanner- scanner, PDF maker",
+      "developer": "INTSIG PTE",
+      "icon_url": "https://play-lh.googleusercontent.com/XSoqEDquJuenUosbMN_EA2n2U5lsomPEUdCKj4j9bUdPfdWMCtRqXlyPgQ6zxQxWaDFIXrqbqyFjwXQ5FMYubw",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 0,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 12,
+      "app_id": "com.zzkko",
+      "app_name": "SHEIN-Shopping Online",
+      "developer": "Roadget Business PTE. LTD.",
+      "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphaugTROo5z1rtXn9TrUphTqcvKJBsqi8YiIXYjSjQdO8Ux7FoV-vbkg5GmdAMQ4fNVq5EVR7wgD_LbRis11De48KNhpuc0",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 0,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 13,
       "app_id": "com.whatsapp",
       "app_name": "WhatsApp",
       "developer": "WhatsApp LLC",
@@ -166,11 +154,11 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 15,
+      "rank": 14,
       "app_id": "com.wondershare.filmorago",
       "app_name": "Filmora: AI Video Editor&Maker",
       "developer": "Wondershare Filmora",
@@ -178,15 +166,27 @@
       "installs": "",
       "rating": 3.9,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 16,
+      "rank": 15,
       "app_id": "com.meitu.wink",
       "app_name": "Wink: Video Enhancer & Editor",
       "developer": "Meitu (China) Limited",
       "icon_url": "https://play-lh.googleusercontent.com/cshtf7MBtmCo5hOjigtUOLgpCcx-ZkQ_eisfmSvK0QZBKSG5bp4MEIH9iqdGYWnUK0B1bEc6iQ10p7WVZYVW7A",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 0,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 16,
+      "app_id": "jp.ne.ibis.ibispaintx.app",
+      "app_name": "ibis Paint X",
+      "developer": "ibis inc.",
+      "icon_url": "https://play-lh.googleusercontent.com/OCUAuT3z9O_YGN6LX3fBIS4S2sv1ArhtMO1PRYqoyDRqEJnILt_rIvfsjYakxRnuc9mAtDwbBYUb4r2h2ubvzrc",
       "installs": "",
       "rating": 4.4,
       "rating_count": 0,
@@ -202,17 +202,17 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 18,
-      "app_id": "com.adobe.lrmobile",
-      "app_name": "Lightroom Photo Editor & Video",
-      "developer": "Adobe",
-      "icon_url": "https://play-lh.googleusercontent.com/ALv_YzwUQTXc17qvu2oy7JTl8Qn-zm22M4FoZKVv2Ru541nDa2EltKPSlv_KyQGacLdpHLotR9Z98bamyEd9rKc",
+      "app_id": "com.whaledream.novel",
+      "app_name": "JoyRead – Novels & Dramas",
+      "developer": "JoyJoyTeam",
+      "icon_url": "https://play-lh.googleusercontent.com/j3BBueZ8NRONFPydsdw_wOd3heLihhKgTMcOBNYy6sIHz3qDfKP_yxuXpbP7I-S7SAZAC-z4xn-Mn037PqDsHA",
       "installs": "",
-      "rating": 4.5,
+      "rating": 3.7,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
@@ -226,17 +226,17 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 20,
-      "app_id": "com.novelago.android.app",
-      "app_name": "NovelaGo - Read Novels & Books",
-      "developer": "Readink",
-      "icon_url": "https://play-lh.googleusercontent.com/DQZeO3yTxMObmDUTftGFYlrFRX2f5kPEC1X91Z8Xf44odDFlb16kB57ISkfYNUQ0sh-Bf9QZrR70IB186iQuw3k",
+      "app_id": "com.amazon.mp3",
+      "app_name": "Amazon Music: Songs & Podcasts",
+      "developer": "Amazon Mobile LLC",
+      "icon_url": "https://play-lh.googleusercontent.com/9v2z1-7g8pWbxek8IW3Q9gGsAqD-YkTvy_rmyd4Cfb-OkpVR2T6jt-Ev2eKDcvx72njhCQ_4fEd9qg8-T9AaDA",
       "installs": "",
-      "rating": 4.6,
+      "rating": 4.7,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
