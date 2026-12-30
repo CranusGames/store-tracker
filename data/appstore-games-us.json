@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "rankings": [
     {
       "rank": 1,
@@ -9,7 +9,7 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/00/82/130082ce-f6e1-7f34-5dee-0a41784d39c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.7,
-      "rating_count": 108626,
+      "rating_count": 104366,
       "change": "=",
       "change_val": 0
     },
@@ -21,7 +21,7 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/1a/2f/cc1a2f64-b4d7-bfe8-3f32-eba771163c15/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.8,
-      "rating_count": 543795,
+      "rating_count": 547730,
       "change": "=",
       "change_val": 0
     },
@@ -39,18 +39,6 @@
     },
     {
       "rank": 4,
-      "app_id": "6499209744",
-      "app_name": "Magic Sort!",
-      "developer": "Grand Games A.Ş.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/90/1d/a6901d04-e436-5202-a1f5-d48e134f2070/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 808041,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 5,
       "app_id": "6468921495",
       "app_name": "Vita Mahjong",
       "developer": "Vita Studio",
@@ -62,6 +50,18 @@
       "change_val": 1
     },
     {
+      "rank": 5,
+      "app_id": "6499209744",
+      "app_name": "Magic Sort!",
+      "developer": "Grand Games A.Ş.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/90/1d/a6901d04-e436-5202-a1f5-d48e134f2070/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 808041,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
       "rank": 6,
       "app_id": "6829605223",
       "app_name": "Tidy House: Clean Room Sort",
@@ -70,8 +70,8 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 19574,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 7,
@@ -90,7 +90,7 @@
       "app_id": "431946152",
       "app_name": "Roblox",
       "developer": "Roblox Corporation",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/c1/fd/02c1fd54-5fed-f825-0c62-6a5095301157/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/78/36/6b783672-cb80-8caa-54d7-2def83f5d14c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.5,
       "rating_count": 21284262,
@@ -111,18 +111,6 @@
     },
     {
       "rank": 10,
-      "app_id": "638689075",
-      "app_name": "Township",
-      "developer": "Playrix",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/20/7e/df207eb8-50ed-9c49-7e46-c35de6e3f1a6/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 2267189,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 11,
       "app_id": "1617391485",
       "app_name": "Block Blast！",
       "developer": "Hungry Studio",
@@ -130,8 +118,20 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 2976366,
-      "change": "=",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 11,
+      "app_id": "638689075",
+      "app_name": "Township",
+      "developer": "Playrix",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/20/7e/df207eb8-50ed-9c49-7e46-c35de6e3f1a6/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 2267189,
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 12,
@@ -142,8 +142,8 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 113051,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 13,
@@ -154,8 +154,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 31507,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 14,
@@ -165,36 +165,12 @@
       "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/cd/27/83cd2789-dde0-e7f1-d134-b128d8c697cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.7,
-      "rating_count": 43045,
+      "rating_count": 43327,
       "change": "=",
       "change_val": 0
     },
     {
       "rank": 15,
-      "app_id": "6747033069",
-      "app_name": "Shoot & Hide",
-      "developer": "Crazy Labs",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/a9/eb/60a9eb21-2a82-ffeb-3879-39de02054743/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 21620,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 16,
-      "app_id": "6760530627",
-      "app_name": "Mahjong Clash: Win Real Cash",
-      "developer": "Aviagames Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/1d/2d/d71d2d22-adc2-5fa8-5987-482bf00f0d1b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 49679,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 17,
       "app_id": "1423046460",
       "app_name": "Paper.io 2",
       "developer": "Voodoo",
@@ -202,8 +178,32 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 3173279,
-      "change": "new",
-      "change_val": 0
+      "change": "+2",
+      "change_val": 2
+    },
+    {
+      "rank": 16,
+      "app_id": "6820968108",
+      "app_name": "Hexa Word!",
+      "developer": "Agave Plus",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/08/5d/b7085d4f-2cad-4f5d-2423-ffed0cd3e153/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 29184,
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 17,
+      "app_id": "6747033069",
+      "app_name": "Shoot & Hide",
+      "developer": "Crazy Labs",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/a9/eb/60a9eb21-2a82-ffeb-3879-39de02054743/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 21620,
+      "change": "-2",
+      "change_val": -2
     },
     {
       "rank": 18,
@@ -219,25 +219,25 @@
     },
     {
       "rank": 19,
-      "app_id": "6820968108",
-      "app_name": "Hexa Word!",
-      "developer": "Agave Plus",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/08/5d/b7085d4f-2cad-4f5d-2423-ffed0cd3e153/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "6760530627",
+      "app_name": "Mahjong Clash: Win Real Cash",
+      "developer": "Aviagames Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/1d/2d/d71d2d22-adc2-5fa8-5987-482bf00f0d1b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.9,
-      "rating_count": 29184,
+      "rating_count": 49679,
       "change": "-3",
       "change_val": -3
     },
     {
       "rank": 20,
-      "app_id": "6767834940",
-      "app_name": "Top Lords",
-      "developer": "GAME SPARK PTE. LTD.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/99/ad/6899ad01-d559-838b-0040-eabeb2ffd18d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "6783815362",
+      "app_name": "Word Tiles - Relaxing Puzzle",
+      "developer": "Agave Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/ab/7d/6cab7d88-2a17-060a-dce4-34bc5bdaa65c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.8,
-      "rating_count": 24536,
+      "rating": 4.9,
+      "rating_count": 154841,
       "change": "new",
       "change_val": 0
     }

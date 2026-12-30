@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "rankings": [
     {
       "rank": 1,
@@ -18,7 +18,7 @@
       "app_id": "6847774985",
       "app_name": "HIRT HAYATI: Sıfırdan Zengin",
       "developer": "Emre Pece",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/b8/6a/3ab86ad4-0080-c120-e014-1ae3e9d9bf83/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/05/cc/a905ccd9-4494-5e65-f083-dcb00be6b938/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 3.5,
       "rating_count": 315,
@@ -34,8 +34,8 @@
       "installs": "",
       "rating": 2.4,
       "rating_count": 5,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 4,
@@ -46,8 +46,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 8521,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 5,
@@ -63,6 +63,18 @@
     },
     {
       "rank": 6,
+      "app_id": "6849195853",
+      "app_name": "Revora Moto",
+      "developer": "Ramazan KIRAN",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/26/e5/7926e52d-7db4-f1c8-8588-1d1389524eb7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.1,
+      "rating_count": 70,
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 7,
       "app_id": "6849517924",
       "app_name": "Bi Dolmuş: Minibus Simulator",
       "developer": "ARCINTL",
@@ -70,20 +82,8 @@
       "installs": "",
       "rating": 3.6,
       "rating_count": 160,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 7,
-      "app_id": "6849195853",
-      "app_name": "Revora Moto",
-      "developer": "Ramazan KIRAN",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/01/04/b6010438-637d-ea78-85f3-f01d57798fd2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.1,
-      "rating_count": 70,
-      "change": "+6",
-      "change_val": 6
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 8,
@@ -94,35 +94,23 @@
       "installs": "",
       "rating": 4.2,
       "rating_count": 597,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 9,
-      "app_id": "6449182990",
-      "app_name": "Hırt iye Simulator :Oto Yıkama",
-      "developer": "Ugur lker Kar",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/7f/fb/f07ffbea-dc9f-6d06-d889-7cdfd2edcdcc/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "installs": "",
-      "rating": 2.3,
-      "rating_count": 135,
       "change": "=",
       "change_val": 0
     },
     {
-      "rank": 10,
-      "app_id": "329218549",
-      "app_name": "Chess.com - Play and Learn",
-      "developer": "Chess.com",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/b1/60/ecb1601a-78f4-6fee-b8a4-861da7490450/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "rank": 9,
+      "app_id": "6838203800",
+      "app_name": "Yarn Sort Craze!",
+      "developer": "Brave HK Limited",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/60/5f/9d605f28-f2c7-daff-5a6b-0c3ab6a1a2b5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.7,
-      "rating_count": 65063,
-      "change": "+4",
-      "change_val": 4
+      "rating": 4.5,
+      "rating_count": 204,
+      "change": "+3",
+      "change_val": 3
     },
     {
-      "rank": 11,
+      "rank": 10,
       "app_id": "649260774",
       "app_name": "101 YüzBir Okey Plus",
       "developer": "Zynga Inc.",
@@ -130,35 +118,23 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 1944763,
-      "change": "+6",
-      "change_val": 6
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 12,
-      "app_id": "6838203800",
-      "app_name": "Yarn Sort Craze!",
-      "developer": "Brave HK Limited",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/aa/ca/52aacae0-4de6-cec0-5609-f171328a4661/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rank": 11,
+      "app_id": "329218549",
+      "app_name": "Chess.com - Play and Learn",
+      "developer": "Chess.com",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/b1/60/ecb1601a-78f4-6fee-b8a4-861da7490450/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.5,
-      "rating_count": 204,
+      "rating": 4.7,
+      "rating_count": 65063,
       "change": "-1",
       "change_val": -1
     },
     {
-      "rank": 13,
-      "app_id": "6473058122",
-      "app_name": "Charades: Guess Word · Guessly",
-      "developer": "smak apps",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/9d/b7/ec9db724-6b62-5652-acbd-ca6aae4f7980/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.1,
-      "rating_count": 197,
-      "change": "+2",
-      "change_val": 2
-    },
-    {
-      "rank": 14,
+      "rank": 12,
       "app_id": "1617391485",
       "app_name": "Block Blast!",
       "developer": "Hungry Studio",
@@ -170,7 +146,19 @@
       "change_val": 2
     },
     {
-      "rank": 15,
+      "rank": 13,
+      "app_id": "6449182990",
+      "app_name": "Hırt iye Simulator :Oto Yıkama",
+      "developer": "Ugur lker Kar",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/7f/fb/f07ffbea-dc9f-6d06-d889-7cdfd2edcdcc/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "installs": "",
+      "rating": 2.3,
+      "rating_count": 135,
+      "change": "-4",
+      "change_val": -4
+    },
+    {
+      "rank": 14,
       "app_id": "1369521645",
       "app_name": "Words of Wonders: Crossword",
       "developer": "FUGO BILISIM TEKNOLOJILERI VE YAZILIM TICARET ANONIM SIRKETI",
@@ -178,8 +166,20 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 603058,
-      "change": "-5",
-      "change_val": -5
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 15,
+      "app_id": "6473058122",
+      "app_name": "Charades: Guess Word · Guessly",
+      "developer": "smak apps",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/9d/b7/ec9db724-6b62-5652-acbd-ca6aae4f7980/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.1,
+      "rating_count": 197,
+      "change": "-2",
+      "change_val": -2
     },
     {
       "rank": 16,
@@ -190,8 +190,8 @@
       "installs": "",
       "rating": 4.4,
       "rating_count": 5767,
-      "change": "-4",
-      "change_val": -4
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 17,
@@ -202,23 +202,11 @@
       "installs": "",
       "rating": 4.4,
       "rating_count": 72,
-      "change": "-9",
-      "change_val": -9
-    },
-    {
-      "rank": 18,
-      "app_id": "6828662274",
-      "app_name": "Minibüs Simülasyonu: Türkiye",
-      "developer": "Oznur Arslan",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/56/e8/f256e84f-e11c-20c4-a33c-1b064b4d446b/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 27,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
-      "rank": 19,
+      "rank": 18,
       "app_id": "6843911913",
       "app_name": "Pluck & Relax: Hair ASMR",
       "developer": "Phung Trung",
@@ -226,20 +214,32 @@
       "installs": "",
       "rating": 3,
       "rating_count": 1,
-      "change": "-1",
-      "change_val": -1
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 19,
+      "app_id": "6838123861",
+      "app_name": "Galeri Simülatörü",
+      "developer": "ArcByte Interactive",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/b6/2d/b3b62ddd-655c-25e2-9a10-41296fbf676a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.6,
+      "rating_count": 2585,
+      "change": "new",
+      "change_val": 0
     },
     {
       "rank": 20,
-      "app_id": "6847707831",
-      "app_name": "Keko Simulator Mobile",
-      "developer": "ibrahim yuce",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/c4/cd/38c4cd0f-f6e7-1547-42c3-9d55bf8d10db/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "app_id": "6828662274",
+      "app_name": "Minibüs Simülasyonu: Türkiye",
+      "developer": "Oznur Arslan",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/56/e8/f256e84f-e11c-20c4-a33c-1b064b4d446b/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
       "installs": "",
       "rating": 4.4,
-      "rating_count": 104,
-      "change": "new",
-      "change_val": 0
+      "rating_count": 27,
+      "change": "-2",
+      "change_val": -2
     }
   ]
 }
