@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rankings": [
     {
       "rank": 1,
@@ -10,8 +10,8 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 18286,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 2,
@@ -22,8 +22,8 @@
       "installs": "",
       "rating": 4.2,
       "rating_count": 7480,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 3,
@@ -34,8 +34,8 @@
       "installs": "",
       "rating": 1.7,
       "rating_count": 10313,
-      "change": "+3",
-      "change_val": 3
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 4,
@@ -46,8 +46,8 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 566301,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 5,
@@ -58,8 +58,8 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 1410657,
-      "change": "+2",
-      "change_val": 2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 6,
@@ -70,8 +70,8 @@
       "installs": "",
       "rating": 4.3,
       "rating_count": 16570,
-      "change": "-2",
-      "change_val": -2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 7,
@@ -82,8 +82,8 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 94743,
-      "change": "+1",
-      "change_val": 1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 8,
@@ -94,8 +94,8 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 94688,
-      "change": "-3",
-      "change_val": -3
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 9,
@@ -106,8 +106,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 474270,
-      "change": "+3",
-      "change_val": 3
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 10,
@@ -123,6 +123,18 @@
     },
     {
       "rank": 11,
+      "app_id": "6738967378",
+      "app_name": "Edits: Video Editor",
+      "developer": "Instagram, Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/9e/ff/8b9effc0-2461-9a1b-98b6-8813718540bd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 23160,
+      "change": "+8",
+      "change_val": 8
+    },
+    {
+      "rank": 12,
       "app_id": "976505454",
       "app_name": "e-Devlet",
       "developer": "T.C. CUMHURBAŞKANLIĞI SİBER GÜVENLİK BAŞKANLIĞI",
@@ -130,11 +142,11 @@
       "installs": "",
       "rating": 3.3,
       "rating_count": 9842,
-      "change": "+5",
-      "change_val": 5
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 12,
+      "rank": 13,
       "app_id": "521117624",
       "app_name": "Garanti BBVA Mobile",
       "developer": "T. Garanti Bankasi A.S.",
@@ -142,11 +154,11 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 2312302,
-      "change": "+5",
-      "change_val": 5
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 13,
+      "rank": 14,
       "app_id": "585027354",
       "app_name": "Google Maps",
       "developer": "Google",
@@ -154,11 +166,11 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 179157,
-      "change": "+1",
-      "change_val": 1
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 14,
+      "rank": 15,
       "app_id": "373034841",
       "app_name": "Yemeksepeti: Food & Grocery",
       "developer": "YEMEK SEPETI ELEKTRONIK ILETISIM PERAKENDE GIDA LOJISTIK ANONIM SIRKETI",
@@ -166,20 +178,8 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 1918620,
-      "change": "+5",
-      "change_val": 5
-    },
-    {
-      "rank": 15,
-      "app_id": "6754770310",
-      "app_name": "ANPA GROSS APP",
-      "developer": "dMags Network",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/89/a7/b889a7fa-d2bd-412a-32cd-bcde30832814/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 10,
-      "change": "new",
-      "change_val": 0
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 16,
@@ -190,8 +190,8 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 54330,
-      "change": "-7",
-      "change_val": -7
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 17,
@@ -202,11 +202,35 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 188445,
+      "change": "=",
+      "change_val": 0
+    },
+    {
+      "rank": 18,
+      "app_id": "6758681200",
+      "app_name": "Mimi – Canlı Yayın Platformu",
+      "developer": "BURAKLAR OTOMOTIV INSAAT TURIZM TICARET LIMITED SIRKETI",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/61/07/ce610712-31f1-bc87-7406-2dc16951cec3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 35,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 19,
+      "app_id": "6754770310",
+      "app_name": "ANPA GROSS APP",
+      "developer": "dMags Network",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/89/a7/b889a7fa-d2bd-412a-32cd-bcde30832814/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 10,
       "change": "-4",
       "change_val": -4
     },
     {
-      "rank": 18,
+      "rank": 20,
       "app_id": "397585390",
       "app_name": "Migros: Food & Groceries",
       "developer": "MigrosOne",
@@ -214,32 +238,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 391672,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 19,
-      "app_id": "6738967378",
-      "app_name": "Edits: Video Editor",
-      "developer": "Instagram, Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/9e/ff/8b9effc0-2461-9a1b-98b6-8813718540bd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 23160,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 20,
-      "app_id": "422689480",
-      "app_name": "Gmail - Email by Google",
-      "developer": "Google",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/e8/97/1ce897e9-f41e-1997-be2c-7e59182a76ea/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 86703,
-      "change": "new",
-      "change_val": 0
+      "change": "-2",
+      "change_val": -2
     }
   ]
 }
