@@ -94,23 +94,11 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 50538,
-      "change": "+2",
-      "change_val": 2
-    },
-    {
-      "rank": 9,
-      "app_id": "6473753684",
-      "app_name": "Claude by Anthropic",
-      "developer": "Anthropic PBC",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/b3/d4/c0b3d4bb-9a5d-5eac-e53d-a957dfa9e49f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 403456,
       "change": "=",
       "change_val": 0
     },
     {
-      "rank": 10,
+      "rank": 9,
       "app_id": "1500855883",
       "app_name": "CapCut: Video & Photo Editor",
       "developer": "Bytedance Pte. Ltd",
@@ -118,20 +106,32 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 1132926,
-      "change": "+2",
-      "change_val": 2
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 10,
+      "app_id": "1289057196",
+      "app_name": "SCRL: Photo Collage Maker",
+      "developer": "SCRL AB",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/01/91/5d0191fa-2e4d-5d05-b533-86df6c7b67e2/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 133156,
+      "change": "+4",
+      "change_val": 4
     },
     {
       "rank": 11,
-      "app_id": "6447582581",
-      "app_name": "Netflix Game Controller",
-      "developer": "Netflix, Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/27/cf/5027cffb-9e65-52c1-b04d-334beae082f4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "app_id": "6473753684",
+      "app_name": "Claude by Anthropic",
+      "developer": "Anthropic PBC",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/b3/d4/c0b3d4bb-9a5d-5eac-e53d-a957dfa9e49f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.7,
-      "rating_count": 330673,
-      "change": "-3",
-      "change_val": -3
+      "rating": 4.8,
+      "rating_count": 403456,
+      "change": "-2",
+      "change_val": -2
     },
     {
       "rank": 12,
@@ -142,11 +142,23 @@
       "installs": "",
       "rating": 4.9,
       "rating_count": 342367,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 13,
+      "app_id": "6447582581",
+      "app_name": "Netflix Game Controller",
+      "developer": "Netflix, Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/27/cf/5027cffb-9e65-52c1-b04d-334beae082f4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 330673,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 14,
       "app_id": "6839538233",
       "app_name": "Playout: Get Rewarded",
       "developer": "TesterMAX",
@@ -154,20 +166,8 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 20743,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 14,
-      "app_id": "1289057196",
-      "app_name": "SCRL: Photo Collage Maker",
-      "developer": "SCRL AB",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/01/91/5d0191fa-2e4d-5d05-b533-86df6c7b67e2/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 133156,
-      "change": "new",
-      "change_val": 0
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 15,
@@ -178,11 +178,23 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 1154022,
-      "change": "-1",
-      "change_val": -1
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 16,
+      "app_id": "6738967378",
+      "app_name": "Edits: Video Editor",
+      "developer": "Instagram, Inc.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/9e/ff/8b9effc0-2461-9a1b-98b6-8813718540bd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.8,
+      "rating_count": 119629,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 17,
       "app_id": "6477489729",
       "app_name": "Google Gemini",
       "developer": "Google",
@@ -190,20 +202,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 2636884,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 17,
-      "app_id": "1666653815",
-      "app_name": "HBO Max: Stream Movies & TV",
-      "developer": "WarnerMedia Global Digital Services, LLC",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/06/36/9f0636f9-2a00-d362-c93b-7bd6429f32d5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 6041754,
-      "change": "-2",
-      "change_val": -2
+      "change": "-1",
+      "change_val": -1
     },
     {
       "rank": 18,
@@ -219,13 +219,13 @@
     },
     {
       "rank": 19,
-      "app_id": "6446901002",
-      "app_name": "Threads",
-      "developer": "Instagram, Inc.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/1a/48/1f1a484a-80ae-2fc4-d834-035e704f0164/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "app_id": "585027354",
+      "app_name": "Google Maps",
+      "developer": "Google",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/e9/65/c6e9659d-5554-35a8-5b67-d500214c93c3/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.6,
-      "rating_count": 2468271,
+      "rating": 4.7,
+      "rating_count": 7531059,
       "change": "new",
       "change_val": 0
     },
@@ -238,8 +238,8 @@
       "installs": "",
       "rating": 4.8,
       "rating_count": 24000201,
-      "change": "-3",
-      "change_val": -3
+      "change": "=",
+      "change_val": 0
     }
   ]
 }

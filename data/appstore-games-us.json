@@ -51,18 +51,6 @@
     },
     {
       "rank": 5,
-      "app_id": "6499209744",
-      "app_name": "Magic Sort!",
-      "developer": "Grand Games A.Ş.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/90/1d/a6901d04-e436-5202-a1f5-d48e134f2070/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 811517,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 6,
       "app_id": "6752672568",
       "app_name": "Block Out! - Color Sort Puzzle",
       "developer": "Grand Games A.Ş.",
@@ -70,11 +58,11 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 454448,
-      "change": "=",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 7,
+      "rank": 6,
       "app_id": "431946152",
       "app_name": "Roblox",
       "developer": "Roblox Corporation",
@@ -82,8 +70,20 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 21316024,
-      "change": "=",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 7,
+      "app_id": "6499209744",
+      "app_name": "Magic Sort!",
+      "developer": "Grand Games A.Ş.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/a9/63/9da9638a-f4d7-f2e5-4f64-6b0ad4984d9a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 811517,
+      "change": "-2",
+      "change_val": -2
     },
     {
       "rank": 8,
@@ -142,47 +142,11 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 889078,
-      "change": "+2",
-      "change_val": 2
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 13,
-      "app_id": "6820968108",
-      "app_name": "Hexa Word!",
-      "developer": "Agave Plus",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/08/5d/b7085d4f-2cad-4f5d-2423-ffed0cd3e153/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 32264,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 14,
-      "app_id": "6783815362",
-      "app_name": "Word Tiles - Relaxing Puzzle",
-      "developer": "Agave Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/ab/7d/6cab7d88-2a17-060a-dce4-34bc5bdaa65c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.9,
-      "rating_count": 162154,
-      "change": "-1",
-      "change_val": -1
-    },
-    {
-      "rank": 15,
-      "app_id": "6767834940",
-      "app_name": "Top Lords",
-      "developer": "GAME SPARK PTE. LTD.",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/20/41/8b20416d-0866-0798-dfbd-de3954e9de41/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 25538,
-      "change": "+4",
-      "change_val": 4
-    },
-    {
-      "rank": 16,
       "app_id": "1423046460",
       "app_name": "Paper.io 2",
       "developer": "Voodoo",
@@ -190,23 +154,23 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 3185289,
-      "change": "-1",
-      "change_val": -1
+      "change": "+3",
+      "change_val": 3
     },
     {
-      "rank": 17,
-      "app_id": "6746743297",
-      "app_name": "Bus Fever Party!",
-      "developer": "Lumi Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/cd/27/83cd2789-dde0-e7f1-d134-b128d8c697cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rank": 14,
+      "app_id": "6767834940",
+      "app_name": "Top Lords",
+      "developer": "GAME SPARK PTE. LTD.",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/20/41/8b20416d-0866-0798-dfbd-de3954e9de41/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.7,
-      "rating_count": 43962,
+      "rating": 4.8,
+      "rating_count": 25538,
       "change": "+1",
       "change_val": 1
     },
     {
-      "rank": 18,
+      "rank": 15,
       "app_id": "6744975195",
       "app_name": "Sled Surfers",
       "developer": "Crazy Labs",
@@ -214,11 +178,35 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 114340,
+      "change": "+3",
+      "change_val": 3
+    },
+    {
+      "rank": 16,
+      "app_id": "6783815362",
+      "app_name": "Word Tiles - Relaxing Puzzle",
+      "developer": "Agave Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/ab/7d/6cab7d88-2a17-060a-dce4-34bc5bdaa65c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 162154,
       "change": "-2",
       "change_val": -2
     },
     {
-      "rank": 19,
+      "rank": 17,
+      "app_id": "6820968108",
+      "app_name": "Hexa Word!",
+      "developer": "Agave Plus",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/08/5d/b7085d4f-2cad-4f5d-2423-ffed0cd3e153/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.9,
+      "rating_count": 32264,
+      "change": "-4",
+      "change_val": -4
+    },
+    {
+      "rank": 18,
       "app_id": "6760530627",
       "app_name": "Mahjong Clash: Win Real Cash",
       "developer": "Aviagames Inc.",
@@ -230,6 +218,18 @@
       "change_val": 1
     },
     {
+      "rank": 19,
+      "app_id": "6746743297",
+      "app_name": "Bus Fever Party!",
+      "developer": "Lumi Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/cd/27/83cd2789-dde0-e7f1-d134-b128d8c697cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 43962,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
       "rank": 20,
       "app_id": "6797715356",
       "app_name": "Base Demolish",
@@ -238,8 +238,8 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 36439,
-      "change": "-3",
-      "change_val": -3
+      "change": "=",
+      "change_val": 0
     }
   ]
 }

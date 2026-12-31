@@ -3,18 +3,6 @@
   "rankings": [
     {
       "rank": 1,
-      "app_id": "6831317859",
-      "app_name": "Tidy Room!",
-      "developer": "Circle Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/00/82/130082ce-f6e1-7f34-5dee-0a41784d39c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.3,
-      "rating_count": 6845,
-      "change": "=",
-      "change_val": 0
-    },
-    {
-      "rank": 2,
       "app_id": "6852779596",
       "app_name": "Ekmek Parası",
       "developer": "Ubeydullah Gunaydin",
@@ -26,16 +14,28 @@
       "change_val": 1
     },
     {
-      "rank": 3,
-      "app_id": "6761760135",
-      "app_name": "Meowdoku!",
-      "developer": "Oakever Games",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/1a/2f/cc1a2f64-b4d7-bfe8-3f32-eba771163c15/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "rank": 2,
+      "app_id": "6831317859",
+      "app_name": "Tidy Room!",
+      "developer": "Circle Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/00/82/130082ce-f6e1-7f34-5dee-0a41784d39c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "installs": "",
-      "rating": 4.7,
-      "rating_count": 8764,
-      "change": "+2",
-      "change_val": 2
+      "rating": 4.3,
+      "rating_count": 6845,
+      "change": "-1",
+      "change_val": -1
+    },
+    {
+      "rank": 3,
+      "app_id": "6475003879",
+      "app_name": "Tabu Kelime 2026",
+      "developer": "Yavuz Selim Yildirim",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/bb/b5/59bbb5dd-509d-18f6-f71e-94018114296a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.3,
+      "rating_count": 629,
+      "change": "new",
+      "change_val": 0
     },
     {
       "rank": 4,
@@ -46,11 +46,23 @@
       "installs": "",
       "rating": 2.2,
       "rating_count": 13,
+      "change": "=",
+      "change_val": 0
+    },
+    {
+      "rank": 5,
+      "app_id": "6761760135",
+      "app_name": "Meowdoku!",
+      "developer": "Oakever Games",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/1a/2f/cc1a2f64-b4d7-bfe8-3f32-eba771163c15/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 8764,
       "change": "-2",
       "change_val": -2
     },
     {
-      "rank": 5,
+      "rank": 6,
       "app_id": "6847774985",
       "app_name": "HIRT HAYATI: Sıfırdan Zengin",
       "developer": "Emre Pece",
@@ -62,7 +74,7 @@
       "change_val": -1
     },
     {
-      "rank": 6,
+      "rank": 7,
       "app_id": "6850826004",
       "app_name": "Light Wars AR: Paintball",
       "developer": "Sunbird Creative Labs LLC",
@@ -70,11 +82,11 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 352,
-      "change": "+1",
-      "change_val": 1
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 7,
+      "rank": 8,
       "app_id": "6473058122",
       "app_name": "Charades: Guess Word · Guessly",
       "developer": "smak apps",
@@ -82,11 +94,23 @@
       "installs": "",
       "rating": 4.2,
       "rating_count": 228,
-      "change": "+2",
-      "change_val": 2
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "app_id": "329218549",
+      "app_name": "Chess.com - Play and Learn",
+      "developer": "Chess.com",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/78/42/c3784262-0910-24b4-6889-3559bbedbdab/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.7,
+      "rating_count": 65361,
+      "change": "=",
+      "change_val": 0
+    },
+    {
+      "rank": 10,
       "app_id": "6849195853",
       "app_name": "Revora Moto",
       "developer": "Ramazan KIRAN",
@@ -98,19 +122,7 @@
       "change_val": -2
     },
     {
-      "rank": 9,
-      "app_id": "329218549",
-      "app_name": "Chess.com - Play and Learn",
-      "developer": "Chess.com",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/78/42/c3784262-0910-24b4-6889-3559bbedbdab/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.7,
-      "rating_count": 65361,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 10,
+      "rank": 11,
       "app_id": "6849517924",
       "app_name": "Bi Dolmuş: Minibus Simulator",
       "developer": "ARCINTL",
@@ -118,11 +130,11 @@
       "installs": "",
       "rating": 3.6,
       "rating_count": 201,
-      "change": "-2",
-      "change_val": -2
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 11,
+      "rank": 12,
       "app_id": "1617391485",
       "app_name": "Block Blast!",
       "developer": "Hungry Studio",
@@ -130,18 +142,6 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 109213,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 12,
-      "app_id": "6838203800",
-      "app_name": "Yarn Sort Craze!",
-      "developer": "Brave HK Limited",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/60/5f/9d605f28-f2c7-daff-5a6b-0c3ab6a1a2b5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 254,
       "change": "-1",
       "change_val": -1
     },
@@ -159,6 +159,18 @@
     },
     {
       "rank": 14,
+      "app_id": "6838203800",
+      "app_name": "Yarn Sort Craze!",
+      "developer": "Brave HK Limited",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/60/5f/9d605f28-f2c7-daff-5a6b-0c3ab6a1a2b5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 254,
+      "change": "-2",
+      "change_val": -2
+    },
+    {
+      "rank": 15,
       "app_id": "1369521645",
       "app_name": "Words of Wonders: Crossword",
       "developer": "FUGO BILISIM TEKNOLOJILERI VE YAZILIM TICARET ANONIM SIRKETI",
@@ -166,11 +178,47 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 603232,
-      "change": "+1",
-      "change_val": 1
+      "change": "-1",
+      "change_val": -1
     },
     {
-      "rank": 15,
+      "rank": 16,
+      "app_id": "1229016807",
+      "app_name": "Brawl Stars",
+      "developer": "Supercell",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/d5/b9/a9d5b9d4-4f5f-a5c1-b501-8e33022ceae5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.5,
+      "rating_count": 896977,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 17,
+      "app_id": "6449182990",
+      "app_name": "Hırt iye Simulator :Oto Yıkama",
+      "developer": "Ugur lker Kar",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/7f/fb/f07ffbea-dc9f-6d06-d889-7cdfd2edcdcc/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "installs": "",
+      "rating": 2.4,
+      "rating_count": 146,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 18,
+      "app_id": "512939461",
+      "app_name": "Subway Surfers",
+      "developer": "Sybo Games ApS",
+      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/bf/10/4cbf1024-3a28-cb55-3074-910201b14456/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 354434,
+      "change": "new",
+      "change_val": 0
+    },
+    {
+      "rank": 19,
       "app_id": "6757154702",
       "app_name": "Time Surfer Evolution",
       "developer": "Crazy Labs",
@@ -178,23 +226,11 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 93,
-      "change": "+5",
-      "change_val": 5
+      "change": "-4",
+      "change_val": -4
     },
     {
-      "rank": 16,
-      "app_id": "6468921495",
-      "app_name": "Vita Mahjong",
-      "developer": "Vita Studio",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/8d/70/0c8d705c-fe3d-cc29-3faa-22e408e4b5c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.8,
-      "rating_count": 52663,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 17,
+      "rank": 20,
       "app_id": "6837317440",
       "app_name": "Mesai: Istanbul Delivery",
       "developer": "IBRAHIM OZCAN",
@@ -204,42 +240,6 @@
       "rating_count": 630,
       "change": "-3",
       "change_val": -3
-    },
-    {
-      "rank": 18,
-      "app_id": "6755455500",
-      "app_name": "Hollywood Merge",
-      "developer": "VoyagerOne",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/c9/77/78c977e1-a555-5c81-56e0-7297f10e851c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.5,
-      "rating_count": 7545,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 19,
-      "app_id": "6843911913",
-      "app_name": "Pluck & Relax: Hair ASMR",
-      "developer": "Phung Trung",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/68/5e/13685e95-c1cb-df18-3cb0-dc91c70e1958/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.1,
-      "rating_count": 28,
-      "change": "-3",
-      "change_val": -3
-    },
-    {
-      "rank": 20,
-      "app_id": "6744975195",
-      "app_name": "Sled Surfers",
-      "developer": "Crazy Labs",
-      "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/71/fb/7971fbb7-fd91-b674-0ad4-e165b1346a59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 5839,
-      "change": "new",
-      "change_val": 0
     }
   ]
 }
