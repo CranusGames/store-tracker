@@ -10,35 +10,11 @@
       "installs": "",
       "rating": 4.4,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 2,
-      "app_id": "com.snapchat.android",
-      "app_name": "Snapchat",
-      "developer": "Snap Inc",
-      "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphatba67TG6R9zz09NhNZYaAV7jg38VqeYBg6Rnp0LpyVzr27DgoU3Sdle99_8Od_g6hxRkO9bvW5PkzPjeWKU6Gh6CaOGL1",
-      "installs": "",
-      "rating": 4.1,
-      "rating_count": 0,
-      "change": "+1",
-      "change_val": 1
-    },
-    {
-      "rank": 3,
-      "app_id": "com.UCMobile.intl",
-      "app_name": "UC Browser-Safe, Fast, Private",
-      "developer": "UCWeb Singapore Pte. Ltd.",
-      "icon_url": "https://play-lh.googleusercontent.com/afU1NqJY2fhNFsFs5PWZ6BdJ0Z0j6UWGLIDiXBu5fHQDySUWwMrvKP-oPXXlFFUUPOBCQsLBKaXy0dO0DE6INA",
-      "installs": "",
-      "rating": 4.4,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 4,
       "app_id": "com.duolingo",
       "app_name": "Duolingo: Learn Languages",
       "developer": "Duolingo",
@@ -46,11 +22,11 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+2",
+      "change_val": 2
     },
     {
-      "rank": 5,
+      "rank": 3,
       "app_id": "com.facebook.lite",
       "app_name": "Facebook Lite",
       "developer": "Meta Platforms, Inc.",
@@ -58,11 +34,23 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+2",
+      "change_val": 2
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "app_id": "com.truecaller",
+      "app_name": "Truecaller: Spam Call Blocker",
+      "developer": "Truecaller",
+      "icon_url": "https://play-lh.googleusercontent.com/kVMxXC3fV4cyG56MZunYS2-HYaHh3eM3YTWoDbYaN5-G9xIU2k235hHVQmRrm79tzBSzt0cZ6GsBbzGzGbbMwg",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 0,
+      "change": "+5",
+      "change_val": 5
+    },
+    {
+      "rank": 5,
       "app_id": "com.einnovation.temu",
       "app_name": "Temu: Shop Like a Billionaire",
       "developer": "Temu",
@@ -70,8 +58,20 @@
       "installs": "",
       "rating": 4.5,
       "rating_count": 0,
-      "change": "-5",
-      "change_val": -5
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 6,
+      "app_id": "com.UCMobile.intl",
+      "app_name": "UC Browser-Safe, Fast, Private",
+      "developer": "UCWeb Singapore Pte. Ltd.",
+      "icon_url": "https://play-lh.googleusercontent.com/afU1NqJY2fhNFsFs5PWZ6BdJ0Z0j6UWGLIDiXBu5fHQDySUWwMrvKP-oPXXlFFUUPOBCQsLBKaXy0dO0DE6INA",
+      "installs": "",
+      "rating": 4.4,
+      "rating_count": 0,
+      "change": "-3",
+      "change_val": -3
     },
     {
       "rank": 7,
@@ -82,44 +82,44 @@
       "installs": "",
       "rating": 3.9,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 8,
-      "app_id": "com.apple.android.music",
-      "app_name": "Apple Music",
-      "developer": "Apple",
-      "icon_url": "https://play-lh.googleusercontent.com/KvngbEdIpmKyn-6C1pKfZBBs_3mwS1lUfvZf6LxOg2p4ZLqAdKy9WTGSUIUR5DT4LdMkdwvqzng2rxNpLa5c",
+      "app_id": "com.intsig.camscanner",
+      "app_name": "CamScanner- scanner, PDF maker",
+      "developer": "INTSIG PTE",
+      "icon_url": "https://play-lh.googleusercontent.com/XSoqEDquJuenUosbMN_EA2n2U5lsomPEUdCKj4j9bUdPfdWMCtRqXlyPgQ6zxQxWaDFIXrqbqyFjwXQ5FMYubw",
       "installs": "",
-      "rating": 4.5,
+      "rating": 4.6,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
     },
     {
       "rank": 9,
-      "app_id": "com.truecaller",
-      "app_name": "Truecaller: Spam Call Blocker",
-      "developer": "Truecaller",
-      "icon_url": "https://play-lh.googleusercontent.com/kVMxXC3fV4cyG56MZunYS2-HYaHh3eM3YTWoDbYaN5-G9xIU2k235hHVQmRrm79tzBSzt0cZ6GsBbzGzGbbMwg",
+      "app_id": "com.canva.editor",
+      "app_name": "Canva: AI Photo & Video Editor",
+      "developer": "Canva",
+      "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphZdaj33YA2y0x4UMwV49HJg0DET4Q8zLHpf7DZc0bVFyzpu6e3I_9k9WXysw1ilzWdUmnlY02X2yrhkJCVf5M3YFRgtRs8",
       "installs": "",
-      "rating": 4.4,
+      "rating": 4.8,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
     },
     {
       "rank": 10,
-      "app_id": "wp.wattpad",
-      "app_name": "Wattpad - Read & Write Stories",
-      "developer": "Wattpad.com",
-      "icon_url": "https://play-lh.googleusercontent.com/oTgNY0uhLlzHhjLDjfGF-cOQUREyoOuJktjdUPgZgjzdoV1-TkTLFV-yRChWjmpAbZexGTR32YGBxJpj9SfNrQ",
+      "app_id": "com.wondershare.filmorago",
+      "app_name": "Filmora: AI Video Editor&Maker",
+      "developer": "Wondershare Filmora",
+      "icon_url": "https://play-lh.googleusercontent.com/6C9etLjvOfTu6zwO0-X7mmGKv2H9fsMVmv7Qb1WGbeIthx_eV8EtO5sH1xC3nHva9f4JrtTkc5xcTc3orSen",
       "installs": "",
-      "rating": 3.6,
+      "rating": 3.9,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+2",
+      "change_val": 2
     },
     {
       "rank": 11,
@@ -130,35 +130,23 @@
       "installs": "",
       "rating": 4.0,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 12,
-      "app_id": "com.wondershare.filmorago",
-      "app_name": "Filmora: AI Video Editor&Maker",
-      "developer": "Wondershare Filmora",
-      "icon_url": "https://play-lh.googleusercontent.com/6C9etLjvOfTu6zwO0-X7mmGKv2H9fsMVmv7Qb1WGbeIthx_eV8EtO5sH1xC3nHva9f4JrtTkc5xcTc3orSen",
+      "app_id": "com.snapchat.android",
+      "app_name": "Snapchat",
+      "developer": "Snap Inc",
+      "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphatba67TG6R9zz09NhNZYaAV7jg38VqeYBg6Rnp0LpyVzr27DgoU3Sdle99_8Od_g6hxRkO9bvW5PkzPjeWKU6Gh6CaOGL1",
       "installs": "",
-      "rating": 3.9,
+      "rating": 4.1,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "-10",
+      "change_val": -10
     },
     {
       "rank": 13,
-      "app_id": "com.instagram.airwave",
-      "app_name": "Instagram",
-      "developer": "Instagram",
-      "icon_url": "https://play-lh.googleusercontent.com/bh871pyeIpMnJxGYKmTJCm-5VwIYrPUYhHQcCky0B-DpsMoPCWVSDKz0Ic7MLsGuLmS4F_-iE6BilqsUM2DloA",
-      "installs": "",
-      "rating": 4.6,
-      "rating_count": 0,
-      "change": "new",
-      "change_val": 0
-    },
-    {
-      "rank": 14,
       "app_id": "com.whatsapp",
       "app_name": "WhatsApp",
       "developer": "WhatsApp LLC",
@@ -166,11 +154,11 @@
       "installs": "",
       "rating": 4.6,
       "rating_count": 0,
-      "change": "-10",
-      "change_val": -10
+      "change": "+1",
+      "change_val": 1
     },
     {
-      "rank": 15,
+      "rank": 14,
       "app_id": "net.zedge.android",
       "app_name": "Zedge™ Wallpapers & Ringtones",
       "developer": "Zedge",
@@ -178,8 +166,20 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 0,
-      "change": "new",
-      "change_val": 0
+      "change": "+1",
+      "change_val": 1
+    },
+    {
+      "rank": 15,
+      "app_id": "ai.note.notepad.memo.journal.freenote",
+      "app_name": "Freenotes - Notes Taking & PDF",
+      "developer": "Freenotes Inc",
+      "icon_url": "https://play-lh.googleusercontent.com/64-ooxh5sssePwSeHT2Sxbr1t1R7vrI28sp5WNA5EaB9EYFRI1KoUUlk7fCbY2tn6C53gpXxs9ZG9mqpHAsURg",
+      "installs": "",
+      "rating": 3.9,
+      "rating_count": 0,
+      "change": "+2",
+      "change_val": 2
     },
     {
       "rank": 16,
@@ -190,32 +190,32 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 0,
-      "change": "new",
+      "change": "=",
       "change_val": 0
     },
     {
       "rank": 17,
-      "app_id": "ai.note.notepad.memo.journal.freenote",
-      "app_name": "Freenotes - Notes Taking & PDF",
-      "developer": "Freenotes Inc",
-      "icon_url": "https://play-lh.googleusercontent.com/64-ooxh5sssePwSeHT2Sxbr1t1R7vrI28sp5WNA5EaB9EYFRI1KoUUlk7fCbY2tn6C53gpXxs9ZG9mqpHAsURg",
+      "app_id": "com.zzkko",
+      "app_name": "SHEIN-Shopping Online",
+      "developer": "Roadget Business PTE. LTD.",
+      "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphaugTROo5z1rtXn9TrUphTqcvKJBsqi8YiIXYjSjQdO8Ux7FoV-vbkg5GmdAMQ4fNVq5EVR7wgD_LbRis11De48KNhpuc0",
       "installs": "",
-      "rating": 3.9,
+      "rating": 4.8,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
     },
     {
       "rank": 18,
-      "app_id": "com.viki.android",
-      "app_name": "Viki: Asian Dramas & Movies",
-      "developer": "Viki, Inc",
-      "icon_url": "https://play-lh.googleusercontent.com/UEsYcM2VWWJOW1GfrzMPVVReav7gf2TKQVYPr_H-rAKc8FPv0DrxVYGAk-4M3aQ_BXrwg0gRaoFK6dT_BOU_tQ",
+      "app_id": "pdf.tap.scanner",
+      "app_name": "PDF Scanner app - TapScanner",
+      "developer": "Tap AI",
+      "icon_url": "https://play-lh.googleusercontent.com/w5nVUzOJWTv6sDvs_WKv6tO5cyJwUGnXq9cYJHe4hQ0ShPAsVzv57QyJqbuk7X8HHpCBlGlhJ6Vzi1q4xNhF8w",
       "installs": "",
-      "rating": 4.7,
+      "rating": 4.6,
       "rating_count": 0,
-      "change": "-8",
-      "change_val": -8
+      "change": "new",
+      "change_val": 0
     },
     {
       "rank": 19,
@@ -226,17 +226,17 @@
       "installs": "",
       "rating": 4.7,
       "rating_count": 0,
-      "change": "-13",
-      "change_val": -13
+      "change": "=",
+      "change_val": 0
     },
     {
       "rank": 20,
-      "app_id": "com.whaledream.novel",
-      "app_name": "JoyRead – Novels & Dramas",
-      "developer": "JoyJoyTeam",
-      "icon_url": "https://play-lh.googleusercontent.com/j3BBueZ8NRONFPydsdw_wOd3heLihhKgTMcOBNYy6sIHz3qDfKP_yxuXpbP7I-S7SAZAC-z4xn-Mn037PqDsHA",
+      "app_id": "easynotes.notes.notepad.notebook.privatenotes.note",
+      "app_name": "EasyNotes: Notes, Memo & Lists",
+      "developer": "Gulooloo Tech Co., Ltd.",
+      "icon_url": "https://play-lh.googleusercontent.com/zypSRW6cwIHO6iD-HsFpFFc3mJyKdPlcWGGA81dfPFsaRrAAAXO80408Ia1kK7cWYL0pYJYBQEq0Vm8AuQIE8A",
       "installs": "",
-      "rating": 3.7,
+      "rating": 4.7,
       "rating_count": 0,
       "change": "new",
       "change_val": 0
